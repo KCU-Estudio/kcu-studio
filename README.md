@@ -58,7 +58,7 @@ O Editor trata dos recursos, da cor e dos títulos dos vídeos. Os Ebooks servem
 
 Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As vossas ideias decidem o que melhora a seguir: deixa-as nas [Discussions](https://github.com/orgs/KCUServices/discussions/categories/ideas).
 
-Queres saber quando abre a mais pessoas? Segue-nos no Instagram [@kcu.services](https://www.instagram.com/kcu.services).
+Já está à venda na [loja KCU Services](https://whop.com/kcu-services/). As novidades saem primeiro no Instagram [@kcu.services](https://www.instagram.com/kcu.services).
 
 ## Licença e marca
 
