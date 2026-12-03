@@ -24,6 +24,9 @@ jobs:
           fi
           # So mostra o ficheiro e a linha: o conteudo encontrado nunca vai para o registo publico.
           git grep -I -n -i -E "$PADROES" -- . ':!*.png' ':!*.jpg' ':!*.webp' ':!Cargo.lock' > /tmp/achados || true
+          # Os links das paginas de vendas (lab./services.) sao publicos de proposito; o resto da linha continua a ser verificado.
+          sed -E 's#https://(lab|services)[.]gguerreiro232[.]com/[^ )"<]*##g' /tmp/achados | grep -i -E "$PADROES" > /tmp/achados2 || true
+          mv /tmp/achados2 /tmp/achados
           if [ -s /tmp/achados ]; then
             echo "::error::Ha dados que nao podem ser publicos nestes ficheiros:"
             cut -d: -f1,2 /tmp/achados
