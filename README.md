@@ -51,7 +51,7 @@ O Editor trata dos recursos, da cor e dos títulos dos vídeos. Os Ebooks servem
 ## Porque o fizemos
 
 - **Uma ferramenta em vez de dez.** Edição, legendas, vozes, pesquisa de virais, títulos: tudo no mesmo sítio.
-- **Corre em casa.** A IA pesada (voz, imagem, vídeo, transcrição) corre no nosso PC. Ver o [kcu-stack](https://github.com/KCUServices/kcu-stack).
+- **Corre em casa.** A IA pesada (voz, imagem, vídeo, transcrição) corre no nosso PC. Ver o [kcu-stack](https://github.com/KCUuLAB/kcu-stack).
 - **Honesto.** Avisa quando uma ideia pode prejudicar o teu canal, em vez de te deixar descobrir da pior maneira.
 
 ## Vê-lo a trabalhar
