@@ -6,7 +6,7 @@
 >
 > *Our AI video studio, running on our own PC. This page is a showcase only; the code is not public. (In Portuguese.)*
 
-**[🛒 Ver os planos na loja do KCU Estúdio](https://whop.com/kcu-estudio-8e1c/)**
+**[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)**
 
 ![Início do KCU Estúdio](img/inicio.png)
 
@@ -69,7 +69,7 @@ Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As 
 
 Há quatro planos: **Pessoal**, **Copy & Paste**, **Dark** e **Completo**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos.
 
-Preços e tudo o que cada plano traz na **[loja do KCU Estúdio](https://whop.com/kcu-estudio-8e1c/)**. As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
+Preços e tudo o que cada plano traz na **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos)**, de onde segues para a compra. As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
 
 ## Licença e marca
 
