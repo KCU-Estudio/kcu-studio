@@ -6,6 +6,8 @@
 >
 > *Our AI video studio, running on our own PC. This page is a showcase only; the code is not public. (In Portuguese.)*
 
+**[🛒 Ver os planos na loja do KCU Estúdio](https://whop.com/kcu-estudio-8e1c/)**
+
 ![Início do KCU Estúdio](img/inicio.png)
 
 ## Como funciona
@@ -42,8 +44,13 @@ Tu gravas e o Estúdio edita com o **teu molde**: corta as pausas, põe legendas
 
 ![Estúdio Pessoal](img/pessoal.png)
 
-### ✂️ Editor e 📚 Ebooks
-O Editor trata dos recursos, da cor e dos títulos dos vídeos. Os Ebooks servem para escrever e vender.
+### ✂️ Editor: incluído em todos os planos
+Um editor de linha do tempo dentro do Estúdio: cortes, cor, legendas animadas e títulos 3D e de vidro, sem sair para outra app.
+
+![Editor do KCU Estúdio](img/editor.webp)
+
+### 📚 Ebooks
+Para escrever e vender os teus ebooks.
 
 ### Em breve
 **Imagem**, **Sites** e **Vídeos 3D**.
@@ -56,10 +63,14 @@ O Editor trata dos recursos, da cor e dos títulos dos vídeos. Os Ebooks servem
 
 ## Vê-lo a trabalhar
 
-Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As vossas ideias decidem o que melhora a seguir: deixa-as nas [Discussions](https://github.com/orgs/KCUServices/discussions/categories/ideas).
+Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As vossas ideias decidem o que melhora a seguir: deixa-as nas [Discussions](https://github.com/orgs/KCUuLAB/discussions/categories/ideas).
 
-Já está à venda na [loja KCU Services](https://whop.com/kcu-services/). As novidades saem primeiro no Instagram [@kcu.services](https://www.instagram.com/kcu.services).
+## Planos
+
+Há quatro planos: **Pessoal**, **Copy & Paste**, **Dark** e **Completo**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos.
+
+Preços e tudo o que cada plano traz na **[loja do KCU Estúdio](https://whop.com/kcu-estudio-8e1c/)**. As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
 
 ## Licença e marca
 
-O KCU Estúdio **não é código aberto**: esta página é só uma montra. O nome KCU, os logótipos e todas as imagens desta página (os prints do Estúdio incluídos) são da KCU Services, com **todos os direitos reservados**. Não podem ser copiados nem usados noutros produtos, páginas ou anúncios. Ver [MARCA.md](MARCA.md).
+O KCU Estúdio **não é código aberto**: esta página é só uma montra. O nome KCU, os logótipos e todas as imagens desta página (os prints do Estúdio incluídos) são do KCU Lab, com **todos os direitos reservados**. Não podem ser copiados nem usados noutros produtos, páginas ou anúncios. Ver [MARCA.md](MARCA.md).
