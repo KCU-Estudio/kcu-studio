@@ -1,5 +1,9 @@
 # KCU Estúdio 🎬
 
+<p align="center">
+  <img src=".github/capa.png" alt="KCU Estúdio" width="820">
+</p>
+
 **O nosso estúdio de vídeo com IA, a correr no nosso próprio PC.** Filmes longos, shorts, os vídeos do teu canal, ebooks: da ideia ao vídeo pronto a publicar, sem pagar mensalidades a 10 ferramentas diferentes.
 
 > Esta página é só uma montra: mostra o que o Estúdio faz e como está pensado. O código não é público.
