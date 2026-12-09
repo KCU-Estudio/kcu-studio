@@ -69,6 +69,8 @@ Para escrever e vender os teus ebooks.
 
 Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As vossas ideias decidem o que melhora a seguir: deixa-as nas [Discussions](https://github.com/orgs/KCUuLAB/discussions/categories/ideas).
 
+Queres conversar com quem também usa o Estúdio? Entra na comunidade no **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)**. Encontraste um erro? Abre uma [issue com o modelo «🐞 Erro»](https://github.com/KCUuLAB/kcu-studio/issues/new/choose).
+
 ## Planos
 
 Há quatro planos: **Pessoal**, **Copy & Paste**, **Dark** e **Completo**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos.
