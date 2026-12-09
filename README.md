@@ -15,6 +15,7 @@
 <details>
 <summary><kbd>Índice</kbd></summary>
 
+- [O que há de novo (versão 1.9)](#o-que-há-de-novo-versão-19)
 - [Como funciona](#como-funciona)
 - [Os estúdios](#os-estúdios)
 - [Porque o fizemos](#porque-o-fizemos)
@@ -35,6 +36,20 @@
 
 ![Início do KCU Estúdio](img/inicio.png)
 
+## O que há de novo (versão 1.9)
+
+- **Uma só barra para tudo.** Os separadores de cada estúdio passaram do topo da página para a barra da esquerda, por baixo do estúdio aberto. Quem prefere como estava volta a pô-los no topo na Aparência.
+- **Editor com o mesmo aspeto dos outros estúdios** nos ecrãs de projetos, exportações e créditos. O ecrã de editar continua igual.
+- **Telemóvel e tablet arrumados**, com a pesquisa e a ajuda sempre à mão, e o botão do agente a afastar-se do que estás a ler.
+- **Atividade em tempo real:** vês o que o Estúdio está a fazer, com barra e o tempo que falta.
+- **Estilos da comunidade:** estilos de vídeo criados por quem usa o Estúdio, com o nome de quem os fez. [Cria o teu](https://github.com/KCUuLAB/kcu-estudio-comunidade).
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## Como funciona
 
 ```mermaid
@@ -45,6 +60,7 @@ flowchart LR
     estudio --> copy["🔁 Copy & Paste<br/>virais refeitos<br/>com a tua marca"]
     estudio --> pessoal["🙋 Pessoal<br/>tu gravas, ele edita<br/>com o teu molde"]
     estudio --> ebooks["📚 Ebooks<br/>escrever e vender"]
+    estudio --> imagens["🖼️ Imagens<br/>carrosséis e stories"]
 
     dark & copy & pessoal --> editor["✂️ Editor<br/>cortes, legendas,<br/>cor e títulos"]
     editor --> pronto["📤 Pronto a publicar"]
@@ -81,10 +97,17 @@ Um editor de linha do tempo dentro do Estúdio: cortes, cor, legendas animadas e
 ![Editor do KCU Estúdio](img/editor.webp)
 
 ### 📚 Ebooks
-Para escrever e vender os teus ebooks.
+Dás o tema; o agente escreve o livro, e o Estúdio faz a capa e o PDF pronto a vender.
+
+![Estúdio Ebooks](img/ebooks.png)
+
+### 🖼️ Imagens: carrosséis e stories
+Carrosséis e stories para as tuas redes: escolhes um modelo, o agente escreve e tu acertas cada slide.
+
+![Estúdio Imagens](img/imagens.png)
 
 ### Em breve
-**Imagem**, **Sites** e **Vídeos 3D**.
+**Sites**.
 
 <div align="right">
 
@@ -135,6 +158,7 @@ Preços e tudo o que cada plano traz na **[página do KCU Estúdio](https://lab.
 | 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)** | Conversa, tira dúvidas e pede ajuda privada por ticket. |
 | 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
 | ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
+| 🧩 **[Comunidade de estilos](https://github.com/KCUuLAB/kcu-estudio-comunidade)** | Cria estilos de vídeo para o Estúdio, com o teu nome nos créditos. |
 
 <div align="right">
 
