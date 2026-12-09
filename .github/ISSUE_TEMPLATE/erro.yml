@@ -1,0 +1,42 @@
+name: "🐞 Erro"
+description: Algo no KCU Estúdio não funciona como devia.
+title: "[Erro] "
+labels: ["erro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudares a melhorar o KCU Estúdio! Não escrevas aqui a tua chave de licença, palavras-passe nem dados pessoais: esta página é pública.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Estúdio
+      description: Está em Conta › Sobre.
+      placeholder: "1.8.30"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Onde aconteceu?
+      options: ["Editor", "Imagens", "Vídeo (Pessoal, Copy & Paste, Dark)", "Instalação ou atualização", "Conta e planos", "Outro"]
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que fizeste?
+      description: Os passos, um por linha.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que esperavas e o que aconteceu?
+    validations:
+      required: true
+  - type: textarea
+    id: imagens
+    attributes:
+      label: Imagens ou vídeo (opcional)
+      description: Arrasta para aqui um print do erro.
