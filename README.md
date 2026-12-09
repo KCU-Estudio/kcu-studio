@@ -1,8 +1,29 @@
-# KCU Estúdio 🎬
+<div align="center"><a name="readme-top"></a>
 
-<p align="center">
-  <img src=".github/capa.png" alt="KCU Estúdio" width="820">
-</p>
+<img src=".github/capa.png" alt="KCU Estúdio" width="100%">
+
+# KCU Estúdio
+
+**O estúdio de vídeo com IA que corre no teu PC.**
+
+[▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideias](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
+
+[![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
+
+</div>
+
+<details>
+<summary><kbd>Índice</kbd></summary>
+
+- [Como funciona](#como-funciona)
+- [Os estúdios](#os-estúdios)
+- [Porque o fizemos](#porque-o-fizemos)
+- [Vê-lo a trabalhar](#vê-lo-a-trabalhar)
+- [Planos](#planos)
+- [💬 Comunidade](#-comunidade)
+- [Licença e marca](#licença-e-marca)
+
+</details>
 
 **O nosso estúdio de vídeo com IA, a correr no nosso próprio PC.** Filmes longos, shorts, os vídeos do teu canal, ebooks: da ideia ao vídeo pronto a publicar, sem pagar mensalidades a 10 ferramentas diferentes.
 
@@ -30,6 +51,12 @@ flowchart LR
 
     ia["🤖 IA local<br/>voz, imagem, vídeo,<br/>transcrição"] -. "tudo em casa" .-> estudio
 ```
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
 
 ## Os estúdios
 
@@ -59,11 +86,23 @@ Para escrever e vender os teus ebooks.
 ### Em breve
 **Imagem**, **Sites** e **Vídeos 3D**.
 
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## Porque o fizemos
 
 - **Uma ferramenta em vez de dez.** Edição, legendas, vozes, pesquisa de virais, títulos: tudo no mesmo sítio.
 - **Corre em casa.** A IA pesada (voz, imagem, vídeo, transcrição) corre no nosso PC. Ver o [kcu-stack](https://github.com/KCUuLAB/kcu-stack).
 - **Honesto.** Avisa quando uma ideia pode prejudicar o teu canal, em vez de te deixar descobrir da pior maneira.
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
 
 ## Vê-lo a trabalhar
 
@@ -71,12 +110,57 @@ Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As 
 
 Queres conversar com quem também usa o Estúdio? Entra na comunidade no **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)**. Encontraste um erro? Abre uma [issue com o modelo «🐞 Erro»](https://github.com/KCUuLAB/kcu-studio/issues/new/choose).
 
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## Planos
 
 Há quatro planos: **Pessoal**, **Copy & Paste**, **Dark** e **Completo**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos.
 
 Preços e tudo o que cada plano traz na **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos)**, de onde segues para a compra. As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
 
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
+## 💬 Comunidade
+
+| | |
+|---|---|
+| 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)** | Conversa, tira dúvidas e pede ajuda privada por ticket. |
+| 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
+| ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## Licença e marca
 
 O KCU Estúdio **não é código aberto**: esta página é só uma montra. O nome KCU, os logótipos e todas as imagens desta página (os prints do Estúdio incluídos) são do KCU Lab, com **todos os direitos reservados**. Não podem ser copiados nem usados noutros produtos, páginas ou anúncios. Ver [MARCA.md](MARCA.md).
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
+
+[voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
+[discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[discord-link]: https://discord.gg/PB48nVT9Ze
+[instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
+[instagram-link]: https://www.instagram.com/kcuu.lab/
+[youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
+[youtube-link]: https://www.youtube.com/@KCUuLab
+[loja]: https://img.shields.io/badge/Loja-Whop-FA4616?style=flat-square&labelColor=black
+[loja-link]: https://whop.com/kcu-services/
+[licenca]: https://img.shields.io/badge/licença-PolyForm_NC_1.0-E2B04A?style=flat-square&labelColor=black
+[commit]: https://img.shields.io/github/last-commit/KCUuLAB/kcu-studio?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
