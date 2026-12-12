@@ -20,7 +20,9 @@
 - [Os estúdios](#os-estúdios)
 - [Porque o fizemos](#porque-o-fizemos)
 - [Vê-lo a trabalhar](#vê-lo-a-trabalhar)
+- [Experimentar grátis (em breve)](#experimentar-grátis-em-breve)
 - [Planos](#planos)
+- [Ganhar com o Estúdio](#ganhar-com-o-estúdio)
 - [💬 Comunidade](#-comunidade)
 - [Licença e marca](#licença-e-marca)
 
@@ -42,6 +44,7 @@
 - **Editor com o mesmo aspeto dos outros estúdios** nos ecrãs de projetos, exportações e créditos. O ecrã de editar continua igual.
 - **Telemóvel e tablet arrumados**, com a pesquisa e a ajuda sempre à mão, e o botão do agente a afastar-se do que estás a ler.
 - **Atividade em tempo real:** vês o que o Estúdio está a fazer, com barra e o tempo que falta.
+- **Relatórios de erros com o teu sim:** quando algo falha, podes mandar um resumo técnico para ser corrigido mais depressa. Só vai se aceitares.
 - **Estilos da comunidade:** estilos de vídeo criados por quem usa o Estúdio, com o nome de quem os fez. [Cria o teu](https://github.com/KCUuLAB/kcu-estudio-comunidade).
 
 <div align="right">
@@ -139,11 +142,42 @@ Queres conversar com quem também usa o Estúdio? Entra na comunidade no **[Disc
 
 </div>
 
+## Experimentar grátis (em breve)
+
+Estamos a acabar de testar **3 horas grátis** num estúdio à tua escolha. O tempo só conta enquanto usas o Estúdio. Vai funcionar assim:
+
+1. Pedes o teste na Whop, a 0 €.
+2. Copias o código que aparece na tua conta da Whop.
+3. Abres o instalador (Windows 10 ou 11).
+4. Metes o código.
+5. Escolhes um estúdio: Pessoal, Copy & Paste ou Dark.
+
+Uma vez por pessoa e por PC. Queres saber quando abre? Pede o aviso na **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#gratis)** ou entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## Planos
 
-Há quatro planos: **Pessoal**, **Copy & Paste**, **Dark** e **Completo**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos.
+Há cinco planos: **Pessoal**, **Copy & Paste**, **Dark**, **Completo** e **só o Editor**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos. Para o agente trabalhar contigo precisas de uma conta Claude (Pro ou Max), paga à parte.
 
 Preços e tudo o que cada plano traz na **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos)**, de onde segues para a compra. As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
+## Ganhar com o Estúdio
+
+Para quem já tem um plano:
+
+- **40 % do primeiro pagamento** de cada amigo que compre pelo teu link. Só há comissão quando há venda, e o teu amigo tem 10 % de desconto.
+- **100 pontos por cada venda paga**, para trocar na loja do Estúdio por packs, dias grátis, descontos ou dinheiro.
 
 <div align="right">
 
@@ -156,6 +190,8 @@ Preços e tudo o que cada plano traz na **[página do KCU Estúdio](https://lab.
 | | |
 |---|---|
 | 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)** | Conversa, tira dúvidas e pede ajuda privada por ticket. |
+| 🛒 **[KCU Estúdio na Whop](https://whop.com/kcu-estudio-8e1c/)** | Planos, novidades e a tua chave. |
+| 📸 **[Instagram @kcuu.lab](https://www.instagram.com/kcuu.lab/)** | As novidades saem primeiro aqui. |
 | 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
 | ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
 | 🧩 **[Comunidade de estilos](https://github.com/KCUuLAB/kcu-estudio-comunidade)** | Cria estilos de vídeo para o Estúdio, com o teu nome nos créditos. |
@@ -165,6 +201,8 @@ Preços e tudo o que cada plano traz na **[página do KCU Estúdio](https://lab.
 [![][voltar]](#readme-top)
 
 </div>
+
+Gostas do que estamos a fazer? Deixa uma ⭐ neste repositório. Ajuda outras pessoas a encontrar o Estúdio.
 
 ## Licença e marca
 
