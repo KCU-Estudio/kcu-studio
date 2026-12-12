@@ -73,6 +73,10 @@ Da ideia ao envio em **14 etapas**, e cada etapa só fecha com prova real. Há m
 
 ![Estúdio Dark](img/dark.png)
 
+Já traz modelos prontos, da história sombria ao crime real:
+
+![Modelos prontos do Dark](img/dark-modelos.webp)
+
 ### 🔁 Copy & Paste: virais refeitos
 Cola uma página do YouTube, TikTok ou Instagram. O Estúdio encontra os vídeos que mais rebentaram e ajuda-te a refazê-los **com a tua marca**: título novo, cortes, legendas e a tua voz. E diz-te a verdade: um vídeo quase igual ao original pode custar-te o canal.
 
@@ -87,9 +91,6 @@ Tu gravas e o Estúdio edita com o **teu molde**: corta as pausas, põe legendas
 Um editor de linha do tempo dentro do Estúdio: cortes, cor, legendas animadas e títulos 3D e de vidro, sem sair para outra app.
 
 ![Editor do KCU Estúdio](img/editor.webp)
-
-### Em breve
-**Sites**.
 
 ## Porque o fizemos
 
@@ -145,6 +146,8 @@ Para quem já tem um plano:
 
 - **40 % do primeiro pagamento** de cada amigo que compre pelo teu link. Só há comissão quando há venda, e o teu amigo tem 10 % de desconto.
 - **100 pontos por cada venda paga**, para trocar na loja do Estúdio por packs, dias grátis, descontos ou dinheiro.
+
+![Convida e ganha no KCU Estúdio](img/convida.webp)
 
 ## 💬 Comunidade
 
