@@ -21,6 +21,7 @@
 - [Porque o fizemos](#porque-o-fizemos)
 - [Vê-lo a trabalhar](#vê-lo-a-trabalhar)
 - [Experimentar grátis (em breve)](#experimentar-grátis-em-breve)
+- [Instalar](#instalar)
 - [Planos](#planos)
 - [Ganhar com o Estúdio](#ganhar-com-o-estúdio)
 - [💬 Comunidade](#-comunidade)
@@ -148,11 +149,23 @@ Estamos a acabar de testar **3 horas grátis** num estúdio à tua escolha. O te
 
 1. Pedes o teste na Whop, a 0 €.
 2. Copias o código que aparece na tua conta da Whop.
-3. Abres o instalador (Windows 10 ou 11).
+3. Abres o [instalador](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta) (Windows 10 ou 11).
 4. Metes o código.
 5. Escolhes um estúdio: Pessoal, Copy & Paste ou Dark.
 
 Uma vez por pessoa e por PC. Queres saber quando abre? Entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
+## Instalar
+
+**[⬇️ Descarregar o instalador para Windows (beta)](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta)**
+
+Para Windows 10 ou 11. Precisas da tua key da Whop. Os códigos das 3 horas grátis ainda não estão abertos.
 
 <div align="right">
 
