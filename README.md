@@ -152,7 +152,7 @@ Estamos a acabar de testar **3 horas grátis** num estúdio à tua escolha. O te
 4. Metes o código.
 5. Escolhes um estúdio: Pessoal, Copy & Paste ou Dark.
 
-Uma vez por pessoa e por PC. Queres saber quando abre? Pede o aviso na **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#gratis)** ou entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
+Uma vez por pessoa e por PC. Queres saber quando abre? Entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
 
 <div align="right">
 
