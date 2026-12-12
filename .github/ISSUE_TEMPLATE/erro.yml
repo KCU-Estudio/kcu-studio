@@ -12,14 +12,14 @@ body:
     attributes:
       label: Versão do Estúdio
       description: Está em Conta › Sobre.
-      placeholder: "1.8.30"
+      placeholder: "1.9.3"
     validations:
       required: true
   - type: dropdown
     id: area
     attributes:
       label: Onde aconteceu?
-      options: ["Editor", "Imagens", "Vídeo (Pessoal, Copy & Paste, Dark)", "Instalação ou atualização", "Conta e planos", "Outro"]
+      options: ["Editor", "Imagens", "Ebooks", "Vídeo (Pessoal, Copy & Paste, Dark)", "Instalador (.exe)", "Instalação ou atualização", "Conta e planos", "Outro"]
     validations:
       required: true
   - type: textarea
