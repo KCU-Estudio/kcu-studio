@@ -31,11 +31,13 @@
 
 **O nosso estúdio de vídeo com IA, a correr no nosso próprio PC.** Filmes longos, shorts, os vídeos do teu canal, ebooks: da ideia ao vídeo pronto a publicar, sem pagar mensalidades a 10 ferramentas diferentes.
 
-> Esta página é só uma montra: mostra o que o Estúdio faz e como está pensado. O código não é público.
+> Aqui vês o que o Estúdio faz e descarregas o instalador. O código não é público.
 >
-> *Our AI video studio, running on our own PC. This page is a showcase only; the code is not public. (In Portuguese.)*
+> *Our AI video studio, running on our own PC. Here you can see what it does and download the installer; the code is not public. (In Portuguese.)*
 
-**[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)**
+**[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta)**
+
+Versão atual: **1.9.3** · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
 
 ![Início do KCU Estúdio](img/inicio.png)
 
@@ -47,12 +49,6 @@
 - **Atividade em tempo real:** vês o que o Estúdio está a fazer, com barra e o tempo que falta.
 - **Relatórios de erros com o teu sim:** quando algo falha, podes mandar um resumo técnico para ser corrigido mais depressa. Só vai se aceitares.
 - **Estilos da comunidade:** estilos de vídeo criados por quem usa o Estúdio, com o nome de quem os fez. [Cria o teu](https://github.com/KCUuLAB/kcu-estudio-comunidade).
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
 
 ## Como funciona
 
@@ -71,12 +67,6 @@ flowchart LR
 
     ia["🤖 IA local<br/>voz, imagem, vídeo,<br/>transcrição"] -. "tudo em casa" .-> estudio
 ```
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
 
 ## Os estúdios
 
@@ -113,12 +103,6 @@ Carrosséis e stories para as tuas redes: escolhes um modelo, o agente escreve e
 ### Em breve
 **Sites**.
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## Porque o fizemos
 
 - **Uma ferramenta em vez de dez.** Edição, legendas, vozes, pesquisa de virais, títulos: tudo no mesmo sítio.
@@ -137,12 +121,6 @@ Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As 
 
 Queres conversar com quem também usa o Estúdio? Entra na comunidade no **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)**. Encontraste um erro? Abre uma [issue com o modelo «🐞 Erro»](https://github.com/KCUuLAB/kcu-studio/issues/new/choose).
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## Experimentar grátis (em breve)
 
 Estamos a acabar de testar **3 horas grátis** num estúdio à tua escolha. O tempo só conta enquanto usas o Estúdio. Vai funcionar assim:
@@ -155,23 +133,11 @@ Estamos a acabar de testar **3 horas grátis** num estúdio à tua escolha. O te
 
 Uma vez por pessoa e por PC. Queres saber quando abre? Entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## Instalar
 
 **[⬇️ Descarregar o instalador para Windows (beta)](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta)**
 
 Para Windows 10 ou 11. Precisas da tua key da Whop. Os códigos das 3 horas grátis ainda não estão abertos.
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
 
 ## Planos
 
@@ -192,12 +158,6 @@ Para quem já tem um plano:
 - **40 % do primeiro pagamento** de cada amigo que compre pelo teu link. Só há comissão quando há venda, e o teu amigo tem 10 % de desconto.
 - **100 pontos por cada venda paga**, para trocar na loja do Estúdio por packs, dias grátis, descontos ou dinheiro.
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## 💬 Comunidade
 
 | | |
@@ -209,24 +169,17 @@ Para quem já tem um plano:
 | ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
 | 🧩 **[Comunidade de estilos](https://github.com/KCUuLAB/kcu-estudio-comunidade)** | Cria estilos de vídeo para o Estúdio, com o teu nome nos créditos. |
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 Gostas do que estamos a fazer? Deixa uma ⭐ neste repositório. Ajuda outras pessoas a encontrar o Estúdio.
 
 ## Licença e marca
 
-O KCU Estúdio **não é código aberto**: esta página é só uma montra. O nome KCU, os logótipos e todas as imagens desta página (os prints do Estúdio incluídos) são do KCU Lab, com **todos os direitos reservados**. Não podem ser copiados nem usados noutros produtos, páginas ou anúncios. Ver [MARCA.md](MARCA.md).
+O KCU Estúdio **não é código aberto**: aqui estão só a apresentação e o instalador. O nome KCU, os logótipos e todas as imagens desta página (os prints do Estúdio incluídos) são do KCU Lab, com **todos os direitos reservados**. Não podem ser copiados nem usados noutros produtos, páginas ou anúncios. Ver [MARCA.md](MARCA.md).
 
 <div align="right">
 
 [![][voltar]](#readme-top)
 
 </div>
-
 
 [voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
 [discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
