@@ -19,7 +19,7 @@ body:
     id: area
     attributes:
       label: Onde aconteceu?
-      options: ["Editor", "Imagens", "Ebooks", "Vídeo (Pessoal, Copy & Paste, Dark)", "Instalador (.exe)", "Instalação ou atualização", "Conta e planos", "Outro"]
+      options: ["Editor", "Vídeo (Pessoal, Copy & Paste, Dark)", "Instalador (.exe)", "Instalação ou atualização", "Conta e planos", "Outro"]
     validations:
       required: true
   - type: textarea

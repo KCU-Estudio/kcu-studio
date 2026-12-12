@@ -29,7 +29,7 @@
 
 </details>
 
-**O nosso estúdio de vídeo com IA, a correr no nosso próprio PC.** Filmes longos, shorts, os vídeos do teu canal, ebooks: da ideia ao vídeo pronto a publicar, sem pagar mensalidades a 10 ferramentas diferentes.
+**O nosso estúdio de vídeo com IA, a correr no nosso próprio PC.** Filmes longos, shorts e os vídeos do teu canal: da ideia ao vídeo pronto a publicar, sem pagar mensalidades a 10 ferramentas diferentes.
 
 > Aqui vês o que o Estúdio faz e descarregas o instalador. O código não é público.
 >
@@ -59,8 +59,6 @@ flowchart LR
     estudio --> dark["🌑 Dark<br/>filmes longos<br/>14 etapas"]
     estudio --> copy["🔁 Copy & Paste<br/>virais refeitos<br/>com a tua marca"]
     estudio --> pessoal["🙋 Pessoal<br/>tu gravas, ele edita<br/>com o teu molde"]
-    estudio --> ebooks["📚 Ebooks<br/>escrever e vender"]
-    estudio --> imagens["🖼️ Imagens<br/>carrosséis e stories"]
 
     dark & copy & pessoal --> editor["✂️ Editor<br/>cortes, legendas,<br/>cor e títulos"]
     editor --> pronto["📤 Pronto a publicar"]
@@ -89,16 +87,6 @@ Tu gravas e o Estúdio edita com o **teu molde**: corta as pausas, põe legendas
 Um editor de linha do tempo dentro do Estúdio: cortes, cor, legendas animadas e títulos 3D e de vidro, sem sair para outra app.
 
 ![Editor do KCU Estúdio](img/editor.webp)
-
-### 📚 Ebooks
-Dás o tema; o agente escreve o livro, e o Estúdio faz a capa e o PDF pronto a vender.
-
-![Estúdio Ebooks](img/ebooks.png)
-
-### 🖼️ Imagens: carrosséis e stories
-Carrosséis e stories para as tuas redes: escolhes um modelo, o agente escreve e tu acertas cada slide.
-
-![Estúdio Imagens](img/imagens.png)
 
 ### Em breve
 **Sites**.
