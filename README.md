@@ -20,7 +20,7 @@
 - [Os estúdios](#os-estúdios)
 - [Porque o fizemos](#porque-o-fizemos)
 - [Vê-lo a trabalhar](#vê-lo-a-trabalhar)
-- [Experimentar grátis](#experimentar-grátis)
+- [Experimentar grátis (em breve)](#experimentar-grátis-em-breve)
 - [Instalar](#instalar)
 - [Planos](#planos)
 - [Ganhar com o Estúdio](#ganhar-com-o-estúdio)
@@ -48,7 +48,7 @@ Versão atual: **1.9.5** (13/12/2026) · Windows 10 ou 11 · em beta, com atuali
 - **Ecrã «Resultados»:** o antes e o depois de cada modelo, com o tempo poupado.
 - **Legendas e voz no teu PC:** sem custo por uso e sem Internet (descarregam só quando carregas no botão).
 - **O Editor passa a contar horas:** sem limite no Editor e no Completo (acima de 300 horas num mês só aparece um aviso); o Pessoal, o Copy & Paste e o Dark mostram as horas que tens.
-- **3 horas grátis** para experimentar, se nunca compraste nenhum plano, e **+30 minutos** por cada amigo que convidares.
+- **3 horas grátis** para experimentar e **+30 minutos** por cada amigo que convidares: em breve.
 - **Dinheiro › Monetizar:** catálogo por estúdio, com o guia do Editor.
 
 ### Na versão 1.9
@@ -120,9 +120,9 @@ Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As 
 
 Queres conversar com quem também usa o Estúdio? Entra na comunidade no **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)**. Encontraste um erro? Abre uma [issue com o modelo «🐞 Erro»](https://github.com/KCUuLAB/kcu-studio/issues/new/choose).
 
-## Experimentar grátis
+## Experimentar grátis (em breve)
 
-Tens **3 horas grátis** num estúdio à tua escolha, se nunca compraste nenhum plano. O tempo só conta enquanto usas o Estúdio. Funciona assim:
+Estamos a acabar de testar **3 horas grátis** num estúdio à tua escolha. O tempo só conta enquanto usas o Estúdio. Vai funcionar assim:
 
 1. Pedes o teste na Whop, a 0 €.
 2. Copias o código que aparece na tua conta da Whop.
@@ -130,13 +130,13 @@ Tens **3 horas grátis** num estúdio à tua escolha, se nunca compraste nenhum 
 4. Metes o código.
 5. Escolhes um estúdio: Pessoal, Copy & Paste, Dark ou o Editor.
 
-Uma vez por pessoa e por PC, e tens 14 dias para as usar. Convida um amigo com o teu código: quando ele usar o Estúdio durante 30 minutos, ganhas mais 30 minutos. Dúvidas? Entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
+Uma vez por pessoa e por PC. Queres saber quando abre? Entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
 
 ## Instalar
 
 **[⬇️ Descarregar o instalador para Windows (beta)](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta)**
 
-Para Windows 10 ou 11. Precisas da tua key da Whop ou do código das 3 horas grátis.
+Para Windows 10 ou 11. Precisas da tua key da Whop. Os códigos das 3 horas grátis ainda não estão abertos.
 
 ## Planos
 
