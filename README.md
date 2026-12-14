@@ -15,7 +15,7 @@
 <details>
 <summary><kbd>Índice</kbd></summary>
 
-- [O que há de novo (versão 1.9.5)](#o-que-há-de-novo-versão-195)
+- [O que há de novo (versão 1.9.6)](#o-que-há-de-novo-versão-196)
 - [Como funciona](#como-funciona)
 - [Os estúdios](#os-estúdios)
 - [Porque o fizemos](#porque-o-fizemos)
@@ -37,11 +37,15 @@
 
 **[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta)**
 
-Versão atual: **1.9.5** (13/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
+Versão atual: **1.9.6** (14/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
 
 ![Início do KCU Estúdio](img/inicio.png)
 
-## O que há de novo (versão 1.9.5)
+## O que há de novo (versão 1.9.6)
+
+- **Preços novos, mais baixos, também dentro do Estúdio:** os ecrãs dos planos e a assinatura do Editor mostram os mesmos preços da [página](https://lab.gguerreiro232.com/estudio/#precos).
+
+### Na versão 1.9.5
 
 - **Foco no vídeo:** o Editor é o centro de tudo, com uma imagem nova, dourada, e um ícone sem fundo.
 - **Modelos prontos num clique:** Reels/TikTok, Intro de YouTube, Promoção de produto, Antes e depois, Citação e Tutorial.
