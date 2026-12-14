@@ -15,12 +15,12 @@
 <details>
 <summary><kbd>Índice</kbd></summary>
 
-- [O que há de novo (versão 1.9)](#o-que-há-de-novo-versão-19)
+- [O que há de novo (versão 1.9.5)](#o-que-há-de-novo-versão-195)
 - [Como funciona](#como-funciona)
 - [Os estúdios](#os-estúdios)
 - [Porque o fizemos](#porque-o-fizemos)
 - [Vê-lo a trabalhar](#vê-lo-a-trabalhar)
-- [Experimentar grátis (em breve)](#experimentar-grátis-em-breve)
+- [Experimentar grátis](#experimentar-grátis)
 - [Instalar](#instalar)
 - [Planos](#planos)
 - [Ganhar com o Estúdio](#ganhar-com-o-estúdio)
@@ -37,14 +37,24 @@
 
 **[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta)**
 
-Versão atual: **1.9.3** · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
+Versão atual: **1.9.5** (13/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
 
 ![Início do KCU Estúdio](img/inicio.png)
 
-## O que há de novo (versão 1.9)
+## O que há de novo (versão 1.9.5)
+
+- **Foco no vídeo:** o Editor é o centro de tudo, com uma imagem nova, dourada, e um ícone sem fundo.
+- **Modelos prontos num clique:** Reels/TikTok, Intro de YouTube, Promoção de produto, Antes e depois, Citação e Tutorial.
+- **Ecrã «Resultados»:** o antes e o depois de cada modelo, com o tempo poupado.
+- **Legendas e voz no teu PC:** sem custo por uso e sem Internet (descarregam só quando carregas no botão).
+- **O Editor passa a contar horas:** sem limite no Editor e no Completo (acima de 300 horas num mês só aparece um aviso); o Pessoal, o Copy & Paste e o Dark mostram as horas que tens.
+- **3 horas grátis** para experimentar, se nunca compraste nenhum plano, e **+30 minutos** por cada amigo que convidares.
+- **Dinheiro › Monetizar:** catálogo por estúdio, com o guia do Editor.
+
+### Na versão 1.9
 
 - **Uma só barra para tudo.** Os separadores de cada estúdio passaram do topo da página para a barra da esquerda, por baixo do estúdio aberto. Quem prefere como estava volta a pô-los no topo na Aparência.
-- **Editor com o mesmo aspeto dos outros estúdios** nos ecrãs de projetos, exportações e créditos. O ecrã de editar continua igual.
+- **Editor com o mesmo aspeto dos outros estúdios** nos ecrãs de projetos e exportações. O ecrã de editar continua igual.
 - **Telemóvel e tablet arrumados**, com a pesquisa e a ajuda sempre à mão, e o botão do agente a afastar-se do que estás a ler.
 - **Atividade em tempo real:** vês o que o Estúdio está a fazer, com barra e o tempo que falta.
 - **Relatórios de erros com o teu sim:** quando algo falha, podes mandar um resumo técnico para ser corrigido mais depressa. Só vai se aceitares.
@@ -110,27 +120,27 @@ Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As 
 
 Queres conversar com quem também usa o Estúdio? Entra na comunidade no **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)**. Encontraste um erro? Abre uma [issue com o modelo «🐞 Erro»](https://github.com/KCUuLAB/kcu-studio/issues/new/choose).
 
-## Experimentar grátis (em breve)
+## Experimentar grátis
 
-Estamos a acabar de testar **3 horas grátis** num estúdio à tua escolha. O tempo só conta enquanto usas o Estúdio. Vai funcionar assim:
+Tens **3 horas grátis** num estúdio à tua escolha, se nunca compraste nenhum plano. O tempo só conta enquanto usas o Estúdio. Funciona assim:
 
 1. Pedes o teste na Whop, a 0 €.
 2. Copias o código que aparece na tua conta da Whop.
 3. Abres o [instalador](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta) (Windows 10 ou 11).
 4. Metes o código.
-5. Escolhes um estúdio: Pessoal, Copy & Paste ou Dark.
+5. Escolhes um estúdio: Pessoal, Copy & Paste, Dark ou o Editor.
 
-Uma vez por pessoa e por PC. Queres saber quando abre? Entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
+Uma vez por pessoa e por PC, e tens 14 dias para as usar. Convida um amigo com o teu código: quando ele usar o Estúdio durante 30 minutos, ganhas mais 30 minutos. Dúvidas? Entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
 
 ## Instalar
 
 **[⬇️ Descarregar o instalador para Windows (beta)](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta)**
 
-Para Windows 10 ou 11. Precisas da tua key da Whop. Os códigos das 3 horas grátis ainda não estão abertos.
+Para Windows 10 ou 11. Precisas da tua key da Whop ou do código das 3 horas grátis.
 
 ## Planos
 
-Há cinco planos: **Pessoal**, **Copy & Paste**, **Dark**, **Completo** e **só o Editor**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos. Para o agente trabalhar contigo precisas de uma conta Claude (Pro ou Max), paga à parte.
+Há cinco planos: **Pessoal**, **Copy & Paste**, **Dark**, **Completo** e **só o Editor**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos: 10 horas por mês no Pessoal, 20 no Copy & Paste e 30 no Dark, sem limite no Completo e no plano Editor (uso justo, com aviso acima de 300 horas). As legendas e a voz são feitas no teu PC, e o assistente não tem limite: usa a tua própria conta de IA. Para o agente trabalhar contigo precisas de uma conta Claude (Pro ou Max), paga à parte.
 
 Preços e tudo o que cada plano traz na **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos)**, de onde segues para a compra. As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
 
