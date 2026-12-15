@@ -12,7 +12,7 @@ body:
     attributes:
       label: Versão do Estúdio
       description: Está em Conta › Sobre.
-      placeholder: "1.9.3"
+      placeholder: "1.9.7"
     validations:
       required: true
   - type: dropdown

@@ -113,6 +113,7 @@ O que encontras:
 - **Os teus projetos:** aquilo em que mexeste por último, em qualquer estúdio.
 - **Procurar** (Ctrl K): escreves o que queres fazer e carregas em Enter.
 - **Criar** (botão laranja em baixo): escolhes em que estúdio começa o vídeo novo.
+- **Trabalho** (desde a 1.9.7): um palco por canal, onde vês quem está a fazer cada vídeo, quem está à tua espera e quando um vídeo fica pronto.
 
 Depois do primeiro vídeo, o Início passa a mostrar os números, o que precisa de ti e os cartões de cada estúdio. No separador **Números dos canais** tens os teus canais e redes lado a lado, e em **Atividade e atalhos** a tua semana, a meta e os atalhos.
 
@@ -278,6 +279,7 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 - **Sem custo por uso** e, depois de descarregadas, **sem Internet**.
 - **Só descarregam quando carregas no botão.** O Estúdio diz o tamanho antes (as legendas são 486 MB) e confere cada ficheiro antes de o guardar.
 - Com placa gráfica são mais rápidas; sem ela, correm no processador.
+- **Mais vozes** (desde a 1.9.7): cada uma só descarrega quando carregas no botão, e antes vês o tamanho e o tempo.
 
 ## O assistente e a tua conta de IA
 
@@ -285,6 +287,7 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 - **Não tem limite do nosso lado**, porque usa a tua própria conta de IA.
 - Para o agente trabalhar contigo precisas de uma conta **Claude (Pro ou Max)**, paga à parte.
 - O que pedes ao assistente é tratado pelo serviço de IA da tua conta.
+- **Outro serviço de IA compatível** (desde a 1.9.7): endereço, chave e modelo, com «Testar ligação». A chave fica só no cofre do teu PC e só vai para o endereço onde a colaste; na Internet o endereço tem de começar por `https://`.
 
 ## Publicar e canais
 
