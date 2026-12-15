@@ -22,8 +22,12 @@
 - [Vê-lo a trabalhar](#vê-lo-a-trabalhar)
 - [Experimentar grátis (em breve)](#experimentar-grátis-em-breve)
 - [Instalar](#instalar)
+- [O teu primeiro vídeo](#o-teu-primeiro-vídeo)
+- [Legendas, voz e assistente](#legendas-voz-e-assistente)
 - [Planos](#planos)
 - [Ganhar com o Estúdio](#ganhar-com-o-estúdio)
+- [Perguntas frequentes](#perguntas-frequentes)
+- [A chegar](#a-chegar)
 - [💬 Comunidade](#-comunidade)
 - [Licença e marca](#licença-e-marca)
 
@@ -102,7 +106,7 @@ Tu gravas e o Estúdio edita com o **teu molde**: corta as pausas, põe legendas
 ![Estúdio Pessoal](img/pessoal.png)
 
 ### ✂️ Editor: incluído em todos os planos
-Um editor de linha do tempo dentro do Estúdio: cortes, cor, legendas animadas e títulos 3D e de vidro, sem sair para outra app.
+Um editor de linha do tempo dentro do Estúdio: cortes, cor, legendas animadas e títulos 3D e de vidro, sem sair para outra app. Dentro do Editor há ainda o **Realizador**, que planeia um vídeo cena a cena e só o produz depois de aprovares, e os **Cortes**.
 
 ![Editor do KCU Estúdio](img/editor.webp)
 
@@ -142,6 +146,24 @@ Uma vez por pessoa e por PC. Queres saber quando abre? Entra no **[Discord](http
 
 Para Windows 10 ou 11. Precisas da tua key da Whop. Os códigos das 3 horas grátis ainda não estão abertos.
 
+## O teu primeiro vídeo
+
+Depois de instalar, o Início mostra «O teu primeiro vídeo» com três passos. Muda conforme o estúdio por onde começas:
+
+| Começas por | 1 | 2 | 3 |
+|---|---|---|---|
+| 🙋 **Pessoal** | Envias a gravação, do telemóvel ou da webcam. O molde Básico já vem escolhido. | O Estúdio corta as pausas e põe legendas com o teu molde. | Vês, mudas o que quiseres e publicas quando disseres que sim. |
+| 🔁 **Copy & Paste** | Colas o link de uma página do YouTube, TikTok ou Instagram. | Escolhes os vídeos que queres reciclar. | Recebes os shorts com título e descrição novos. |
+| 🌑 **Dark** | Dás um título, ou escolhes uma ideia já pronta. | Aprovas cada etapa: o Estúdio mostra o que fez e espera por ti. | Recebes o filme, pronto a rever e a enviar. |
+
+No Editor montas tu: pões os teus vídeos, imagens e sons na linha do tempo e exportas no fim. Na primeira vez o Editor demora uns minutos a preparar-se.
+
+## Legendas, voz e assistente
+
+- **Legendas e voz no teu PC.** Não têm custo por uso e funcionam sem Internet. Descarregam só quando carregas no botão.
+- **Assistente sem limite.** Trabalha contigo dentro do Estúdio e usa a tua própria conta de IA. Para o agente trabalhar contigo precisas de uma conta Claude (Pro ou Max), paga à parte.
+- **Nada é publicado sem o teu sim.**
+
 ## Planos
 
 Há cinco planos: **Pessoal**, **Copy & Paste**, **Dark**, **Completo** e **só o Editor**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos: 10 horas por mês no Pessoal, 20 no Copy & Paste e 30 no Dark, sem limite no Completo e no plano Editor (uso justo, com aviso acima de 300 horas). As legendas e a voz são feitas no teu PC, e o assistente não tem limite: usa a tua própria conta de IA. Para o agente trabalhar contigo precisas de uma conta Claude (Pro ou Max), paga à parte.
@@ -163,6 +185,34 @@ Para quem já tem um plano:
 
 ![Convida e ganha no KCU Estúdio](img/convida.webp)
 
+## Perguntas frequentes
+
+**Funciona em Mac ou Linux?**
+Não. O KCU Estúdio é para Windows 10 ou 11.
+
+**Quanto custa?**
+Os preços mudam e por isso não estão aqui: vê a [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
+
+**Preciso de uma conta de IA?**
+Só para o assistente e o agente, que usam a tua conta. As legendas e a voz são feitas no teu PC.
+
+**Atualiza sozinho?**
+Sim, as atualizações automáticas estão incluídas.
+
+**O código é aberto?**
+Não. Aqui estão a apresentação e o instalador. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.com/KCUuLAB/kcu-estudio-comunidade).
+
+**Posso experimentar antes de pagar?**
+As 3 horas grátis ainda não abriram. Ver [Experimentar grátis](#experimentar-grátis-em-breve).
+
+## A chegar
+
+Em preparação, ainda sem data:
+
+- **Ecrã «Trabalho»:** em que etapa está cada vídeo de cada canal.
+- **Vozes novas.**
+- **3 horas grátis** e **+30 minutos** por cada amigo que convidares.
+
 ## 💬 Comunidade
 
 | | |
@@ -170,6 +220,7 @@ Para quem já tem um plano:
 | 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)** | Conversa, tira dúvidas e pede ajuda privada por ticket. |
 | 🛒 **[KCU Estúdio na Whop](https://whop.com/kcu-estudio-8e1c/)** | Planos, novidades e a tua chave. |
 | 📸 **[Instagram @kcuu.lab](https://www.instagram.com/kcuu.lab/)** | As novidades saem primeiro aqui. |
+| 🏠 **[KCU Estúdio no GitHub](https://github.com/KCU-Estudio)** | A organização do produto. |
 | 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
 | ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
 | 🧩 **[Comunidade de estilos](https://github.com/KCUuLAB/kcu-estudio-comunidade)** | Cria estilos de vídeo para o Estúdio, com o teu nome nos créditos. |
