@@ -47,7 +47,7 @@
 
 **[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)**
 
-Versão atual: **1.9.7** (15/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
+Versão atual: **1.9.8** (15/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
 
 ![O Editor do KCU Estúdio com um vídeo montado](docs/editor-montado.webp)
 
@@ -388,6 +388,13 @@ Em preparação, sem data:
 - **Desafios do mês.**
 
 ## O que há de novo
+
+### Versão 1.9.8 (15/12/2026)
+
+- **Letra nova** nos títulos, botões e menus: mais limpa e mais fácil de ler, no tema claro, no escuro e no telemóvel.
+- **Catálogo de estilos mais leve:** cada cartão mostra o próprio vídeo, e as ferramentas aparecem com as iniciais.
+- **Instalação e atualizações mais pequenas** e mais rápidas de descarregar.
+- Pequenas correções de segurança e de desempenho.
 
 ### Versão 1.9.7 (15/12/2026)
 
