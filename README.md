@@ -15,203 +15,399 @@
 <details>
 <summary><kbd>Índice</kbd></summary>
 
-- [O que há de novo (versão 1.9.6)](#o-que-há-de-novo-versão-196)
-- [Como funciona](#como-funciona)
-- [Os estúdios](#os-estúdios)
-- [Porque o fizemos](#porque-o-fizemos)
-- [Vê-lo a trabalhar](#vê-lo-a-trabalhar)
-- [Experimentar grátis (em breve)](#experimentar-grátis-em-breve)
+- [O que é e para quem](#o-que-é-e-para-quem)
+- [O que precisas](#o-que-precisas)
 - [Instalar](#instalar)
-- [O teu primeiro vídeo](#o-teu-primeiro-vídeo)
-- [Legendas, voz e assistente](#legendas-voz-e-assistente)
+- [A primeira abertura](#a-primeira-abertura)
+- [O Início](#o-início)
+- [🙋 Pessoal](#-pessoal)
+- [🔁 Copy & Paste](#-copy--paste)
+- [🌑 Dark](#-dark)
+- [✂️ Editor](#️-editor)
+- [Legendas e voz no teu PC](#legendas-e-voz-no-teu-pc)
+- [O assistente e a tua conta de IA](#o-assistente-e-a-tua-conta-de-ia)
+- [Publicar e canais](#publicar-e-canais)
+- [Dinheiro](#dinheiro)
 - [Planos](#planos)
-- [Ganhar com o Estúdio](#ganhar-com-o-estúdio)
+- [Atualizações](#atualizações)
+- [Privacidade](#privacidade)
 - [Perguntas frequentes](#perguntas-frequentes)
+- [Quando algo não funciona](#quando-algo-não-funciona)
+- [Pedir ajuda](#pedir-ajuda)
 - [A chegar](#a-chegar)
+- [O que há de novo](#o-que-há-de-novo)
 - [💬 Comunidade](#-comunidade)
 - [Licença e marca](#licença-e-marca)
 
 </details>
 
-**O nosso estúdio de vídeo com IA, a correr no nosso próprio PC.** Filmes longos, shorts e os vídeos do teu canal: da ideia ao vídeo pronto a publicar, sem pagar mensalidades a 10 ferramentas diferentes.
-
-> Aqui vês o que o Estúdio faz e descarregas o instalador. O código não é público.
+> Esta página é o guia do KCU Estúdio: o que cada parte faz e como se usa. O código não é público.
 >
-> *Our AI video studio, running on our own PC. Here you can see what it does and download the installer; the code is not public. (In Portuguese.)*
+> *The guide to KCU Estúdio, our AI video studio for Windows. (In Portuguese.)*
 
 **[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)**
 
 Versão atual: **1.9.6** (14/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
 
-![Início do KCU Estúdio](img/inicio.png)
+![O Editor do KCU Estúdio com um vídeo montado](docs/editor-montado.webp)
 
-## O que há de novo (versão 1.9.6)
+## O que é e para quem
 
-- **Preços novos, mais baixos, também dentro do Estúdio:** os ecrãs dos planos e a assinatura do Editor mostram os mesmos preços da [página](https://lab.gguerreiro232.com/estudio/#precos).
+O KCU Estúdio é uma aplicação para Windows que leva um vídeo da ideia ao ficheiro pronto a publicar. Junta no mesmo sítio o que costuma estar espalhado por várias ferramentas: edição, legendas, vozes, pesquisa de vídeos que resultaram e títulos.
 
-### Na versão 1.9.5
+É para quem faz vídeos para o YouTube, o TikTok ou o Instagram:
 
-- **Foco no vídeo:** o Editor é o centro de tudo, com uma imagem nova, dourada, e um ícone sem fundo.
-- **Modelos prontos num clique:** Reels/TikTok, Intro de YouTube, Promoção de produto, Antes e depois, Citação e Tutorial.
-- **Ecrã «Resultados»:** o antes e o depois de cada modelo, com o tempo poupado.
-- **Legendas e voz no teu PC:** sem custo por uso e sem Internet (descarregam só quando carregas no botão).
-- **O Editor passa a contar horas:** sem limite no Editor e no Completo (acima de 300 horas num mês só aparece um aviso); o Pessoal, o Copy & Paste e o Dark mostram as horas que tens.
-- **3 horas grátis** para experimentar e **+30 minutos** por cada amigo que convidares: em breve.
-- **Dinheiro › Monetizar:** catálogo por estúdio, com o guia do Editor.
-
-### Na versão 1.9
-
-- **Uma só barra para tudo.** Os separadores de cada estúdio passaram do topo da página para a barra da esquerda, por baixo do estúdio aberto. Quem prefere como estava volta a pô-los no topo na Aparência.
-- **Editor com o mesmo aspeto dos outros estúdios** nos ecrãs de projetos e exportações. O ecrã de editar continua igual.
-- **Telemóvel e tablet arrumados**, com a pesquisa e a ajuda sempre à mão, e o botão do agente a afastar-se do que estás a ler.
-- **Atividade em tempo real:** vês o que o Estúdio está a fazer, com barra e o tempo que falta.
-- **Relatórios de erros com o teu sim:** quando algo falha, podes mandar um resumo técnico para ser corrigido mais depressa. Só vai se aceitares.
-- **Estilos da comunidade:** estilos de vídeo criados por quem usa o Estúdio, com o nome de quem os fez. [Cria o teu](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
-
-## Como funciona
+| Se tu… | Começa por |
+|---|---|
+| gravas a falar para a câmara | 🙋 **Pessoal** |
+| queres refazer vídeos que já resultaram, com a tua marca | 🔁 **Copy & Paste** |
+| tens um canal sem rosto e queres filmes longos | 🌑 **Dark** |
+| preferes montar tudo à mão | ✂️ **Editor** |
 
 ```mermaid
 flowchart LR
     ideia["💡 Ideia, link<br/>ou gravação tua"] --> estudio{{"🎬 KCU Estúdio"}}
-
     estudio --> dark["🌑 Dark<br/>filmes longos<br/>14 etapas"]
     estudio --> copy["🔁 Copy & Paste<br/>virais refeitos<br/>com a tua marca"]
     estudio --> pessoal["🙋 Pessoal<br/>tu gravas, ele edita<br/>com o teu molde"]
-
     dark & copy & pessoal --> editor["✂️ Editor<br/>cortes, legendas,<br/>cor e títulos"]
     editor --> pronto["📤 Pronto a publicar"]
-
-    ia["🤖 IA local<br/>voz, imagem, vídeo,<br/>transcrição"] -. "tudo em casa" .-> estudio
 ```
 
-## Os estúdios
+## O que precisas
 
-### 🌑 Dark: filmes longos
-Da ideia ao envio em **14 etapas**, e cada etapa só fecha com prova real. Há modo completo, modo rápido e um banco de ideias com vídeos virais recentes.
-
-![Estúdio Dark](img/dark.png)
-
-Já traz modelos prontos, da história sombria ao crime real:
-
-![Modelos prontos do Dark](img/dark-modelos.webp)
-
-### 🔁 Copy & Paste: virais refeitos
-Cola uma página do YouTube, TikTok ou Instagram. O Estúdio encontra os vídeos que mais rebentaram e ajuda-te a refazê-los **com a tua marca**: título novo, cortes, legendas e a tua voz. E diz-te a verdade: um vídeo quase igual ao original pode custar-te o canal.
-
-![Estúdio Copy & Paste](img/copy-paste.png)
-
-### 🙋 Pessoal: o teu canal, com a tua cara
-Tu gravas e o Estúdio edita com o **teu molde**: corta as pausas, põe legendas grandes e segue o ritmo. O molde pode vir de um canal que já rebenta (o teu ou um de referência), com os números reais: ritmo dos cortes, pausas, velocidade da fala e duração.
-
-![Estúdio Pessoal](img/pessoal.png)
-
-### ✂️ Editor: incluído em todos os planos
-Um editor de linha do tempo dentro do Estúdio: cortes, cor, legendas animadas e títulos 3D e de vidro, sem sair para outra app. Dentro do Editor há ainda o **Realizador**, que planeia um vídeo cena a cena e só o produz depois de aprovares, e os **Cortes**.
-
-![Editor do KCU Estúdio](img/editor.webp)
-
-## Porque o fizemos
-
-- **Uma ferramenta em vez de dez.** Edição, legendas, vozes, pesquisa de virais, títulos: tudo no mesmo sítio.
-- **Corre em casa.** A IA pesada (voz, imagem, vídeo, transcrição) corre no nosso PC. Ver o [kcu-stack](https://github.com/KCUuLAB/kcu-stack).
-- **Honesto.** Avisa quando uma ideia pode prejudicar o teu canal, em vez de te deixar descobrir da pior maneira.
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
-## Vê-lo a trabalhar
-
-Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As vossas ideias decidem o que melhora a seguir: deixa-as nas [Discussions](https://github.com/orgs/KCUuLAB/discussions/categories/ideas).
-
-Queres conversar com quem também usa o Estúdio? Entra na comunidade no **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)**. Encontraste um erro? Abre uma [issue com o modelo «🐞 Erro»](https://github.com/KCU-Estudio/kcu-studio/issues/new/choose).
-
-## Experimentar grátis (em breve)
-
-Estamos a acabar de testar **3 horas grátis** num estúdio à tua escolha. O tempo só conta enquanto usas o Estúdio. Vai funcionar assim:
-
-1. Pedes o teste na Whop, a 0 €.
-2. Copias o código que aparece na tua conta da Whop.
-3. Abres o [instalador](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta) (Windows 10 ou 11).
-4. Metes o código.
-5. Escolhes um estúdio: Pessoal, Copy & Paste, Dark ou o Editor.
-
-Uma vez por pessoa e por PC. Queres saber quando abre? Entra no **[Discord](https://discord.gg/PB48nVT9Ze)**.
+| | |
+|---|---|
+| **Sistema** | Windows 10 ou 11. Não há versão para Mac nem para Linux. |
+| **Uma key** | A da tua compra. Os planos estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos). |
+| **Placa gráfica** | Não é obrigatória para as legendas e a voz: com placa são mais rápidas, sem placa correm no processador, mais devagar. |
+| **Espaço em disco** | As legendas no PC descarregam 486 MB, e só quando carregas no botão. |
+| **Conta de IA** | Só para o assistente e o agente: uma conta Claude (Pro ou Max), paga à parte. |
+| **Internet** | Para instalar, ativar a key, pesquisar canais, publicar e falar com o assistente. As legendas e a voz funcionam sem Internet depois de descarregadas. |
 
 ## Instalar
 
-**[⬇️ Descarregar o instalador para Windows (beta)](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)**
+1. Abre a página do **[instalador](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)** e descarrega `KCU-Estudio-Instalar.exe`.
+2. Corre o instalador e espera que acabe.
+3. Abre o KCU Estúdio. Ele abre no teu navegador, a correr no teu próprio PC.
 
-Para Windows 10 ou 11. Precisas da tua key da Whop. Os códigos das 3 horas grátis ainda não estão abertos.
+A página do instalador chama-se «1.0 (beta)», mas o Estúdio atualiza-se sozinho para a versão atual.
 
-## O teu primeiro vídeo
+## A primeira abertura
 
-Depois de instalar, o Início mostra «O teu primeiro vídeo» com três passos. Muda conforme o estúdio por onde começas:
+1. **A key.** O Estúdio pede-a logo: cola a key da tua compra (na Whop, em Encomendas).
+2. **Relatórios de erros.** Aparece a pergunta «Enviar relatórios de erros?». Escolhes sim ou não; só vão se aceitares.
+3. **A conta de IA.** Para o assistente trabalhar contigo precisas de uma conta Claude (Pro ou Max). As chaves de serviços guardam-se em **Conta & ligações › Chaves privadas**.
+4. **O primeiro vídeo.** O Início mostra o bloco «Para começar», com os passos do estúdio por onde começas.
 
-| Começas por | 1 | 2 | 3 |
-|---|---|---|---|
-| 🙋 **Pessoal** | Envias a gravação, do telemóvel ou da webcam. O molde Básico já vem escolhido. | O Estúdio corta as pausas e põe legendas com o teu molde. | Vês, mudas o que quiseres e publicas quando disseres que sim. |
-| 🔁 **Copy & Paste** | Colas o link de uma página do YouTube, TikTok ou Instagram. | Escolhes os vídeos que queres reciclar. | Recebes os shorts com título e descrição novos. |
-| 🌑 **Dark** | Dás um título, ou escolhes uma ideia já pronta. | Aprovas cada etapa: o Estúdio mostra o que fez e espera por ti. | Recebes o filme, pronto a rever e a enviar. |
+Em cada página há um **?** no canto: explica para que serve essa página em três linhas e dá uma dica.
 
-No Editor montas tu: pões os teus vídeos, imagens e sons na linha do tempo e exportas no fim. Na primeira vez o Editor demora uns minutos a preparar-se.
+## O Início
 
-## Legendas, voz e assistente
+![O Início do KCU Estúdio](docs/inicio.webp)
 
-- **Legendas e voz no teu PC.** Não têm custo por uso e funcionam sem Internet. Descarregam só quando carregas no botão.
-- **Assistente sem limite.** Trabalha contigo dentro do Estúdio e usa a tua própria conta de IA. Para o agente trabalhar contigo precisas de uma conta Claude (Pro ou Max), paga à parte.
-- **Nada é publicado sem o teu sim.**
+O que encontras:
+
+- **Novidades do Estúdio:** o que mudou em cada versão.
+- **Para começar:** os teus primeiros passos, um de cada vez, com o botão «Fazer agora».
+- **Os teus projetos:** aquilo em que mexeste por último, em qualquer estúdio.
+- **Procurar** (Ctrl K): escreves o que queres fazer e carregas em Enter.
+- **Criar** (botão laranja em baixo): escolhes em que estúdio começa o vídeo novo.
+
+Depois do primeiro vídeo, o Início passa a mostrar os números, o que precisa de ti e os cartões de cada estúdio. No separador **Números dos canais** tens os teus canais e redes lado a lado, e em **Atividade e atalhos** a tua semana, a meta e os atalhos.
+
+![Números dos canais](docs/numeros-dos-canais.webp)
+
+## 🙋 Pessoal
+
+**O que faz.** Tu gravas, o Estúdio edita com o teu molde. O molde guarda o teu estilo: cortes, ritmo, legendas e música.
+
+![Estúdio Pessoal](docs/pessoal.webp)
+
+**Como se usa**
+
+1. **Envias a gravação**, do telemóvel ou da webcam, sem cortar nada. Arrastas o vídeo ou clicas para o escolher. O molde Básico já vem escolhido.
+2. **O Estúdio edita:** corta as pausas e põe legendas com o teu molde.
+3. **Vês e publicas:** mudas o que quiseres e o vídeo sai para o teu canal quando disseres que sim.
+
+Não tens uma gravação à mão? Há um vídeo de exemplo para experimentar.
+
+**As páginas**
+
+| Página | Para quê |
+|---|---|
+| **Criar** | Novo vídeo: envias uma gravação e ela sai editada com o teu molde. |
+| **Fila** | As gravações que estão a ser editadas e as prontas a publicar. |
+| **Pesquisa** | Analisar um canal para ver o que lhe dá mais vistas e descobrir canais em alta no teu tema. |
+| **Estilos** | O teu molde de edição. Se o mudares, os vídeos já feitos ficam como estão. |
+
+**O que sai no fim.** O teu vídeo editado, pronto a rever e a publicar.
+
+## 🔁 Copy & Paste
+
+**O que faz.** Encontra os vídeos que mais rebentaram numa página e ajuda-te a refazê-los com a tua marca: título novo, cortes, legendas e a tua voz.
+
+![Estúdio Copy & Paste](docs/copy-paste.webp)
+
+> **Sê honesto contigo.** Um vídeo quase igual ao original pode custar-te o canal. O Estúdio diz-to no próprio ecrã: reciclar só resulta se o vídeo ficar mesmo diferente.
+
+**Como se usa**
+
+1. **Cola o link de uma página** do YouTube, TikTok ou Instagram. Também podes juntar vídeos que já tens no PC.
+2. **Escolhe os vídeos** que queres reciclar.
+3. **Recebe os shorts**, com título e descrição novos. Ficam na fila e saem às horas que escolheres para cada canal.
+
+**As páginas**
+
+| Página | Para quê |
+|---|---|
+| **Criar** | Escolher os vídeos, dar-lhes nome novo e prepará-los. |
+| **Fila** | Os vídeos gerados e os que estão a publicar, à hora de cada canal. |
+| **Pesquisa** | Canais virais e recentes, do mais visto ao menos visto. |
+| **Estilos** | O template que vai por cima de cada vídeo: é ele que lhes dá a tua marca. |
+| **Calendário** | O que sai em cada dia e os canais que estão a precisar de vídeos. |
+| **Referências** | Os canais e páginas que guardaste para seguir. |
+
+**O que sai no fim.** Shorts prontos, na fila de cada canal. Nada é publicado sem dizeres que sim.
+
+## 🌑 Dark
+
+**O que faz.** Filmes longos para canais sem rosto, da ideia ao envio. O filme passa por **14 etapas**, e cada etapa só fecha com prova de que ficou feita.
+
+![Criar um filme no Dark](docs/dark-criar.webp)
+
+**Como se usa**
+
+1. Em **Criar**, respondes a 5 perguntas, ou escolhes uma ideia já pronta. Há três maneiras: **Completo** (as 14 etapas), **Rápido** (escolhes um modelo e o formato, escreves uma nota e o agente faz o resto) e **Ideias** (as que guardaste para mais tarde).
+2. O Estúdio faz cada etapa, mostra o que fez e espera por ti nas que pedem a tua aprovação.
+3. Na **Fila** vês o que falta em cada filme e continuas de onde ficou.
+
+![A fila de filmes do Dark](docs/dark-fila.webp)
+
+Na barra de cada filme, cada risco é uma etapa: **verde** = feita com prova, **laranja** = à tua espera, **vermelho** = erro.
+
+**As 14 etapas**
+
+| # | Etapa | O que acontece |
+|---|---|---|
+| 1 | Guião e áudio | O guião, com gancho nos primeiros 5 segundos, e a narração. |
+| 2 | Estilo pronto | Fica fixado o estilo do filme, com uma amostra de 45 a 60 segundos. |
+| 3 | Legendas | Escolhes o estilo da legenda que fica no vídeo. O ficheiro `.srt` para o YouTube sai sempre. |
+| 4 | Cor | A cor do filme inteiro: cenas, cartões e animações iguais. |
+| 5 | Textura de filme | Grão, vinheta e a tremulação leve de projetor. |
+| 6 | Som | Voz limpa, música baixa e efeitos; o volume da voz fica normalizado. |
+| 7 | Cartões no ecrã | O que entra por cima das cenas no segundo em que a narração fala disso. |
+| 8 | Destaques de nome e número | A etiqueta que aparece quando a narração cita um lugar, uma data ou um nome. |
+| 9 | Respiro e enquadramento | Pausa no preto entre capítulos e barras de cinema. |
+| 10 | Transições nos cortes | O que acontece na troca de uma cena para a outra. |
+| 11 | Quando a transição aparece | Em todos os cortes, de tempos a tempos ou só nos capítulos. |
+| 12 | Texturas por cima | Poeira, papel, VHS ou luz por cima do filme inteiro. |
+| 13 | Render | Conferes o resumo e sai o ficheiro final, verificado. |
+| 14 | Rever e enviar | Controlo de qualidade, miniatura e agendar no YouTube pelo Estúdio. |
+
+**As páginas**
+
+| Página | Para quê |
+|---|---|
+| **Criar** | Filme novo: Completo, Rápido ou a partir das Ideias. |
+| **Fila** | Os filmes, a **Linha do tempo** (voz, legendas, cenas, cartões, destaques e transições em pistas) e **Fotos e material**. |
+| **Pesquisa** | Vídeos que explodiram em canais pequenos e sem rosto: prova de que a ideia é forte. |
+| **Estilos** | Modelos para vídeo longo (16:9) e Shorts (9:16). Escolhes um e carregas em «Usar»; também podes ensinar um estilo com um vídeo de exemplo. |
+| **Canal e estratégia** | Análise do canal com nota de 0 a 10 em cada parte, clonar o que funciona num canal de referência e o passo a passo até ao primeiro vídeo. |
+
+![A pesquisa de canais do Dark](docs/dark-pesquisa.webp)
+
+Os estilos vêm com amostra, para veres antes de escolher:
+
+![Modelos prontos do Dark](img/dark-modelos.webp)
+
+**O que sai no fim.** O filme final, as legendas em `.srt`, a miniatura e o envio agendado.
+
+## ✂️ Editor
+
+**O que faz.** Um editor de linha do tempo dentro do Estúdio. Vem em todos os planos.
+
+![O painel do Editor](docs/editor-painel.webp)
+
+**As páginas do Editor:** Painel, Projetos, Realizador, Cortes, Biblioteca, Exportações e Horas e uso.
+
+### A linha do tempo
+
+![A linha do tempo do Editor, com os modelos de título](docs/editor-linha-do-tempo.webp)
+
+1. Abre ou cria um projeto em **Projetos**. Escolhes o formato (por exemplo 9:16).
+2. À esquerda tens o que podes pôr no vídeo: **Multimédia, Áudio, Texto, Legendas, Elementos, Efeitos, Transições e Filtros**.
+3. Arrastas para a linha do tempo, acertas nas propriedades à direita e vês o resultado ao centro.
+4. O botão **Assistente** ajuda a montar. No fim, **Exportar**.
+
+### Modelos prontos
+
+Seis modelos que montam o vídeo num clique: **Reels/TikTok, Intro de YouTube, Promoção de produto, Antes e depois, Citação e Tutorial**. Depois trocas o fundo pelo teu vídeo e mudas os textos.
+
+### Resultados
+
+![O ecrã Resultados](docs/resultados.webp)
+
+O antes e o depois de cada modelo pronto, lado a lado, com o tempo de montagem e os passos que farias à mão. Foram medidos por nós numa instância de teste, com vídeos de exemplo.
+
+### Realizador
+
+![O Realizador](docs/editor-realizador.webp)
+
+Do pedido ao vídeo, em 4 passos:
+
+1. Escreves a ideia.
+2. Recebes o conceito, o guião e o storyboard por cenas.
+3. Mudas o que quiseres e aprovas.
+4. A voz, as imagens, a música e a montagem fazem-se sozinhas. Vês o vídeo no editor e exportas.
+
+### Cortes
+
+![Os Cortes](docs/editor-cortes.webp)
+
+Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóvel.
+
+1. Cola o endereço de um vídeo, ou escolhe um ficheiro.
+2. Escolhe a língua das legendas.
+3. Carrega em **Criar cortes**.
+
+## Legendas e voz no teu PC
+
+- **Legendas.** O Estúdio ouve a voz do vídeo e escreve as legendas com o tempo de cada palavra, em português, inglês e mais 13 línguas.
+- **Voz.** A narração também é feita no teu PC. Há uma voz em português de Portugal e uma em inglês dos Estados Unidos.
+- **Sem custo por uso** e, depois de descarregadas, **sem Internet**.
+- **Só descarregam quando carregas no botão.** O Estúdio diz o tamanho antes (as legendas são 486 MB) e confere cada ficheiro antes de o guardar.
+- Com placa gráfica são mais rápidas; sem ela, correm no processador.
+
+## O assistente e a tua conta de IA
+
+- O assistente trabalha contigo dentro do Estúdio: ajuda a montar no Editor e responde no Início.
+- **Não tem limite do nosso lado**, porque usa a tua própria conta de IA.
+- Para o agente trabalhar contigo precisas de uma conta **Claude (Pro ou Max)**, paga à parte.
+- O que pedes ao assistente é tratado pelo serviço de IA da tua conta.
+
+## Publicar e canais
+
+![As Publicações](docs/publicacoes.webp)
+
+- **Publicações** junta o **Calendário**, o **Histórico**, a **Meta** e os **Avisos no telemóvel**. Os vídeos ainda na fila arrastam-se para outro dia.
+- Para publicar num canal, tens primeiro de o **ligar** (o Estúdio avisa quando um canal ainda não está ligado ao YouTube).
+- Cada vídeo sai à hora que escolheste para o canal.
+- **Nada é publicado sem dizeres que sim.**
+
+## Dinheiro
+
+![A área Dinheiro](docs/dinheiro.webp)
+
+| Página | Para quê |
+|---|---|
+| **Resumo** | Quanto ganhaste com os convites e o próximo passo. |
+| **Convida e ganha** | O teu link. Ganhas 40 % do primeiro pagamento de cada amigo que compre por ele, e o teu amigo tem 10 % de desconto. O link aparece depois de ativares uma key comprada na Whop. |
+| **Monetizar** | Formas de ganhar dinheiro com cada estúdio, passo a passo. |
+| **Desafios** | O desafio do mês. Ainda não começou. |
+
+![Convida e ganha no KCU Estúdio](img/convida.webp)
 
 ## Planos
 
-Há cinco planos: **Pessoal**, **Copy & Paste**, **Dark**, **Completo** e **só o Editor**, ao mês, aos 3 meses ou ao ano. O Editor vem em todos: 10 horas por mês no Pessoal, 20 no Copy & Paste e 30 no Dark, sem limite no Completo e no plano Editor (uso justo, com aviso acima de 300 horas). As legendas e a voz são feitas no teu PC, e o assistente não tem limite: usa a tua própria conta de IA. Para o agente trabalhar contigo precisas de uma conta Claude (Pro ou Max), paga à parte.
+Há cinco planos: **Pessoal**, **Copy & Paste**, **Dark**, **Completo** e **só o Editor**, ao mês, aos 3 meses ou ao ano.
 
-Preços e tudo o que cada plano traz na **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos)**, de onde segues para a compra. As novidades saem primeiro no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab) e nos vídeos do [KCU Lab](https://www.youtube.com/@KCUuLab).
+| Plano | Horas de Editor por mês |
+|---|---|
+| Pessoal | 10 |
+| Copy & Paste | 20 |
+| Dark | 30 |
+| Editor | sem limite (uso justo) |
+| Completo | sem limite (uso justo) |
 
-<div align="right">
+Nos planos sem limite, acima de 300 horas num mês aparece só um aviso. As tuas horas vêem-se no Editor, em **Horas e uso**.
 
-[![][voltar]](#readme-top)
+Os preços mudam e por isso não estão aqui: vê a **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos)**, de onde segues para a compra.
 
-</div>
+## Atualizações
 
-## Ganhar com o Estúdio
+O Estúdio atualiza-se sozinho. Cada atualização vem assinada e é verificada antes de ser instalada. As novidades de cada versão aparecem no Início.
 
-Para quem já tem um plano:
+## Privacidade
 
-- **40 % do primeiro pagamento** de cada amigo que compre pelo teu link. Só há comissão quando há venda, e o teu amigo tem 10 % de desconto.
-- **100 pontos por cada venda paga**, para trocar na loja do Estúdio por packs, dias grátis, descontos ou dinheiro.
-
-![Convida e ganha no KCU Estúdio](img/convida.webp)
+- **Corre no teu PC.** O Estúdio abre no navegador, mas é o teu computador que faz o trabalho.
+- **Legendas e voz** são feitas no teu PC e não saem dele.
+- **Os projetos do Editor** ficam guardados no teu PC.
+- **Relatórios de erros** só são enviados se aceitares.
+- **O assistente** usa a tua conta de IA: o que lhe pedes é tratado por esse serviço.
+- **A key** é conferida pelo nosso servidor de licenças, que também entrega as atualizações.
 
 ## Perguntas frequentes
 
 **Funciona em Mac ou Linux?**
-Não. O KCU Estúdio é para Windows 10 ou 11.
+Não. É para Windows 10 ou 11.
 
 **Quanto custa?**
-Os preços mudam e por isso não estão aqui: vê a [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
+Vê a [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
 
 **Preciso de uma conta de IA?**
-Só para o assistente e o agente, que usam a tua conta. As legendas e a voz são feitas no teu PC.
+Só para o assistente e o agente. As legendas e a voz são feitas no teu PC.
 
-**Atualiza sozinho?**
-Sim, as atualizações automáticas estão incluídas.
-
-**O código é aberto?**
-Não. Aqui estão a apresentação e o instalador. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
+**Preciso de placa gráfica?**
+Não para as legendas e a voz: sem placa correm no processador, mais devagar.
 
 **Posso experimentar antes de pagar?**
-As 3 horas grátis ainda não abriram. Ver [Experimentar grátis](#experimentar-grátis-em-breve).
+As 3 horas grátis ainda não abriram. Ver [A chegar](#a-chegar).
+
+**O Estúdio publica sozinho?**
+Só o que aprovaste, à hora que escolheste. Nada é publicado sem dizeres que sim.
+
+**O código é aberto?**
+Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
+
+## Quando algo não funciona
+
+| O que vês | O que fazer |
+|---|---|
+| O Editor não abre à primeira | Na primeira vez demora uns minutos a preparar-se. Espera e carrega em «Tentar outra vez». |
+| A Linha do tempo do Dark está vazia | Só se preenche a partir da etapa «Legendas». Vê nas etapas do filme o que ainda falta. |
+| Um canal não deixa publicar | Ainda não está ligado. Carrega em «Ligar o canal». |
+| Uma ferramenta não responde | Em Conta & ligações › Ferramentas, verde = instalado e pronto; o resto diz o que falta ligar. |
+| Não sabes para que serve uma página | Carrega no **?** do canto. |
+
+## Pedir ajuda
+
+- 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze):** dúvidas e ajuda privada por ticket.
+- 🐞 **Um erro?** Abre uma [issue com o modelo «Erro»](https://github.com/KCU-Estudio/kcu-studio/issues/new/choose).
+- 💡 **Uma ideia?** Deixa-a nas [Discussions](https://github.com/orgs/KCUuLAB/discussions/categories/ideas).
 
 ## A chegar
 
-Em preparação, ainda sem data:
+Em preparação, sem data:
 
 - **Ecrã «Trabalho»:** em que etapa está cada vídeo de cada canal.
+- **Percurso guiado.**
+- **O mesmo vídeo noutras línguas.**
 - **Vozes novas.**
-- **3 horas grátis** e **+30 minutos** por cada amigo que convidares.
+- **3 horas grátis** para experimentar e **+30 minutos** por cada amigo que convidares.
+- **Desafios do mês.**
+
+## O que há de novo
+
+### Versão 1.9.6 (14/12/2026)
+
+- **Preços novos, mais baixos, também dentro do Estúdio:** os ecrãs dos planos e a assinatura do Editor mostram os mesmos preços da [página](https://lab.gguerreiro232.com/estudio/#precos).
+
+### Versão 1.9.5
+
+- **Foco no vídeo:** o Editor é o centro de tudo, com uma imagem nova, dourada.
+- **Modelos prontos num clique** e o ecrã **Resultados**.
+- **Legendas e voz no teu PC.**
+- **O Editor passa a contar horas.**
+- **Dinheiro › Monetizar:** catálogo por estúdio.
+
+### Versão 1.9
+
+- **Uma só barra para tudo:** os separadores de cada estúdio passaram para a barra da esquerda.
+- **Telemóvel e tablet arrumados.**
+- **Atividade em tempo real**, com barra e o tempo que falta.
+- **Relatórios de erros com o teu sim.**
+- **Estilos da comunidade**, com o nome de quem os fez. [Cria o teu](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
 
 ## 💬 Comunidade
 
