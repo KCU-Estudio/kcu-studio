@@ -47,7 +47,7 @@
 
 **[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)**
 
-Versão atual: **1.9.6** (14/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
+Versão atual: **1.9.7** (15/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
 
 ![O Editor do KCU Estúdio com um vídeo montado](docs/editor-montado.webp)
 
@@ -380,14 +380,22 @@ Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.
 
 Em preparação, sem data:
 
-- **Ecrã «Trabalho»:** em que etapa está cada vídeo de cada canal.
-- **Percurso guiado.**
-- **O mesmo vídeo noutras línguas.**
-- **Vozes novas.**
+- **Criar a tua própria voz.**
 - **3 horas grátis** para experimentar e **+30 minutos** por cada amigo que convidares.
 - **Desafios do mês.**
 
 ## O que há de novo
+
+### Versão 1.9.7 (15/12/2026)
+
+- **Ecrã «Trabalho»:** um palco por canal, onde vês quem está a fazer cada vídeo, quem está à tua espera e quando um vídeo fica pronto.
+- **Percurso guiado** no Dark e no Realizador, com o «Resumo do plano» sempre à vista (ideia, duração, estilo, voz, língua e tempo previsto).
+- **«Fazer noutra língua»:** o mesmo vídeo em português do Brasil, inglês ou espanhol, só com guião, voz e legendas novos.
+- **Mais vozes no teu PC**, sem Internet depois de ativares (antes de descarregar dizemos o tamanho e o tempo).
+- **Diagnóstico do PC** em Conta › Ferramentas: diz se o teu PC é recomendado, chega ou é fraco, e liga o Modo leve com um botão.
+- **Outro serviço de IA compatível** (endereço, chave e modelo), com «Testar ligação». A chave fica só no cofre do teu PC e só vai para o endereço onde a colaste; na Internet o endereço tem de ser `https://`.
+- **«Pesquisar factos»** antes do guião, com as fontes à vista: o guião só usa as que aprovares.
+- **Ajuda em cada ecrã:** a caixa «O que este ecrã faz» e o «?» na barra de lado.
 
 ### Versão 1.9.6 (14/12/2026)
 
