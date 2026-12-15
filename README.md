@@ -39,7 +39,7 @@
 >
 > *Our AI video studio, running on our own PC. Here you can see what it does and download the installer; the code is not public. (In Portuguese.)*
 
-**[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta)**
+**[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)**
 
 Versão atual: **1.9.6** (14/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
 
@@ -66,7 +66,7 @@ Versão atual: **1.9.6** (14/12/2026) · Windows 10 ou 11 · em beta, com atuali
 - **Telemóvel e tablet arrumados**, com a pesquisa e a ajuda sempre à mão, e o botão do agente a afastar-se do que estás a ler.
 - **Atividade em tempo real:** vês o que o Estúdio está a fazer, com barra e o tempo que falta.
 - **Relatórios de erros com o teu sim:** quando algo falha, podes mandar um resumo técnico para ser corrigido mais depressa. Só vai se aceitares.
-- **Estilos da comunidade:** estilos de vídeo criados por quem usa o Estúdio, com o nome de quem os fez. [Cria o teu](https://github.com/KCUuLAB/kcu-estudio-comunidade).
+- **Estilos da comunidade:** estilos de vídeo criados por quem usa o Estúdio, com o nome de quem os fez. [Cria o teu](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
 
 ## Como funciona
 
@@ -126,7 +126,7 @@ Um editor de linha do tempo dentro do Estúdio: cortes, cor, legendas animadas e
 
 Vamos mostrar o Estúdio a ser usado, **sem cortes**, nos vídeos da série. As vossas ideias decidem o que melhora a seguir: deixa-as nas [Discussions](https://github.com/orgs/KCUuLAB/discussions/categories/ideas).
 
-Queres conversar com quem também usa o Estúdio? Entra na comunidade no **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)**. Encontraste um erro? Abre uma [issue com o modelo «🐞 Erro»](https://github.com/KCUuLAB/kcu-studio/issues/new/choose).
+Queres conversar com quem também usa o Estúdio? Entra na comunidade no **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)**. Encontraste um erro? Abre uma [issue com o modelo «🐞 Erro»](https://github.com/KCU-Estudio/kcu-studio/issues/new/choose).
 
 ## Experimentar grátis (em breve)
 
@@ -134,7 +134,7 @@ Estamos a acabar de testar **3 horas grátis** num estúdio à tua escolha. O te
 
 1. Pedes o teste na Whop, a 0 €.
 2. Copias o código que aparece na tua conta da Whop.
-3. Abres o [instalador](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta) (Windows 10 ou 11).
+3. Abres o [instalador](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta) (Windows 10 ou 11).
 4. Metes o código.
 5. Escolhes um estúdio: Pessoal, Copy & Paste, Dark ou o Editor.
 
@@ -142,7 +142,7 @@ Uma vez por pessoa e por PC. Queres saber quando abre? Entra no **[Discord](http
 
 ## Instalar
 
-**[⬇️ Descarregar o instalador para Windows (beta)](https://github.com/KCUuLAB/kcu-studio/releases/tag/instalador-1.0-beta)**
+**[⬇️ Descarregar o instalador para Windows (beta)](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)**
 
 Para Windows 10 ou 11. Precisas da tua key da Whop. Os códigos das 3 horas grátis ainda não estão abertos.
 
@@ -200,7 +200,7 @@ Só para o assistente e o agente, que usam a tua conta. As legendas e a voz são
 Sim, as atualizações automáticas estão incluídas.
 
 **O código é aberto?**
-Não. Aqui estão a apresentação e o instalador. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.com/KCUuLAB/kcu-estudio-comunidade).
+Não. Aqui estão a apresentação e o instalador. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
 
 **Posso experimentar antes de pagar?**
 As 3 horas grátis ainda não abriram. Ver [Experimentar grátis](#experimentar-grátis-em-breve).
@@ -223,7 +223,7 @@ Em preparação, ainda sem data:
 | 🏠 **[KCU Estúdio no GitHub](https://github.com/KCU-Estudio)** | A organização do produto. |
 | 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
 | ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
-| 🧩 **[Comunidade de estilos](https://github.com/KCUuLAB/kcu-estudio-comunidade)** | Cria estilos de vídeo para o Estúdio, com o teu nome nos créditos. |
+| 🧩 **[Comunidade de estilos](https://github.com/KCU-Estudio/kcu-estudio-comunidade)** | Cria estilos de vídeo para o Estúdio, com o teu nome nos créditos. |
 
 Gostas do que estamos a fazer? Deixa uma ⭐ neste repositório. Ajuda outras pessoas a encontrar o Estúdio.
 
@@ -247,4 +247,4 @@ O KCU Estúdio **não é código aberto**: aqui estão só a apresentação e o 
 [loja]: https://img.shields.io/badge/Loja-Whop-FA4616?style=flat-square&labelColor=black
 [loja-link]: https://whop.com/kcu-services/
 [licenca]: https://img.shields.io/badge/licença-PolyForm_NC_1.0-E2B04A?style=flat-square&labelColor=black
-[commit]: https://img.shields.io/github/last-commit/KCUuLAB/kcu-studio?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
+[commit]: https://img.shields.io/github/last-commit/KCU-Estudio/kcu-studio?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
