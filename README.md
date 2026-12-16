@@ -47,7 +47,7 @@
 
 **[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)**
 
-Versão atual: **1.9.8** (15/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
+Versão atual: **1.9.9** (16/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
 
 ![O Editor do KCU Estúdio com um vídeo montado](docs/editor-montado.webp)
 
@@ -388,6 +388,16 @@ Em preparação, sem data:
 - **Desafios do mês.**
 
 ## O que há de novo
+
+### Versão 1.9.9 (16/12/2026)
+
+- **Visual novo:** o Início mostra o palco com a equipa de cada estúdio e o que precisa de ti logo à vista; os estilos aparecem em galeria com a pré-visualização ao lado; antes de começar um filme vês o percurso inteiro e o que sai no fim.
+- **Mais cuidado em todo o lado:** os mesmos cantos, sombras e botões no tema escuro, no claro e no telemóvel; no telemóvel a ação principal fica sempre à mão.
+- **Mais rápido a responder:** os cliques nas abas e o arranque ficaram mais leves.
+- **Avisos mais claros:** os erros ficam à vista mais tempo e trazem «Tentar de novo».
+- **Rotinas de vídeos longos (Dark):** escolhes os dias, a hora e o molde de cada canal; o Estúdio prepara o vídeo e pára sempre à espera que aproves antes da montagem final e do envio (vem desligado).
+- **Trabalho:** o Editor tem a sua equipa no palco e vês cada passo do vídeo e quando mudou de estado.
+- **Atualizações mais seguras:** se falharem a meio, o Estúdio volta à versão anterior.
 
 ### Versão 1.9.8 (15/12/2026)
 
