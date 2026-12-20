@@ -6,7 +6,7 @@
 
 **O estúdio de vídeo com IA que corre no teu PC.**
 
-[English](README.md) · **Português (Portugal)**
+[English](README.md) · **Português (Portugal)** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md)
 
 [▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideias](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
 
@@ -81,7 +81,7 @@ flowchart LR
 | **Sistema** | Windows 10 ou 11. Não há versão para Mac nem para Linux. |
 | **Uma key** | Só para os planos pagos e para as 12 horas grátis do Completo. O plano Grátis não pede key nem cartão. |
 | **Placa gráfica** | Não é obrigatória para as legendas e a voz: com placa são mais rápidas, sem placa correm no processador, mais devagar. |
-| **Espaço em disco** | Conta com 10 GB livres. A instalação descarrega cerca de 800 MB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
+| **Espaço em disco** | Conta com 10 GB livres. O instalador tem 0,3 MB e descarrega cerca de 1 GB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
 | **Conta de IA** | Só para o assistente e o agente: uma conta Claude (Pro ou Max), paga à parte. |
 | **Internet** | Para instalar, ativar a key, pesquisar canais, publicar e falar com o assistente. As legendas e as vozes «no PC» funcionam sem Internet depois de descarregadas. |
 

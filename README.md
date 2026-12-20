@@ -6,7 +6,7 @@
 
 **The AI video studio that runs on your PC.**
 
-**English** · [Português (Portugal)](README.pt-PT.md)
+**English** · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md)
 
 [▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideas](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
 
@@ -81,7 +81,7 @@ flowchart LR
 | **System** | Windows 10 or 11. There is no version for Mac or Linux. |
 | **A key** | Only for the paid plans and for the 12 free hours of Complete (Completo). The Free (Grátis) plan does not ask for a key or a card. |
 | **Graphics card** | Not required for captions and voice: with a card they are faster, without one they run on the processor, more slowly. |
-| **Disk space** | Count on 10 GB free. The installation downloads about 800 MB. Captions on the PC are another 486 MB, and only when you press the button. |
+| **Disk space** | Count on 10 GB free. The installer is 0.3 MB and downloads about 1 GB. Captions on the PC are another 486 MB, and only when you press the button. |
 | **AI account** | Only for the assistant and the agent: a Claude account (Pro or Max), paid separately. |
 | **Internet** | To install, activate the key, research channels, publish and talk to the assistant. Captions and the voices marked "on the PC" («no PC») work without Internet once downloaded. |
 

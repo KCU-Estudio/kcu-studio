@@ -1,0 +1,78 @@
+<div align="center"><a name="readme-top"></a>
+
+<img src=".github/capa-en.png" alt="KCU Estúdio" width="100%">
+
+# KCU Estúdio
+
+**Das KI-Videostudio, das auf deinem Windows-PC läuft.**
+
+[English](README.md) · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Italiano](README.it.md)
+
+[![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
+
+</div>
+
+> Das ist die Kurzfassung. Die vollständige Anleitung gibt es auf [Englisch](README.md) und [Portugiesisch](README.pt-PT.md). Die App selbst ist auf europäischem Portugiesisch.
+
+**[🌐 Website](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Tarife ansehen](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Installationsprogramm](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
+
+![Der Editor von KCU Estúdio mit einem fertigen Video](docs/editor-montado.webp)
+
+## Was es ist
+
+Eine Windows-Anwendung, die ein Video von der Idee bis zur fertigen Datei bringt. Schnitt, Untertitel, Stimmen, Recherche und Titel sind an einem Ort, und die Arbeit läuft auf deinem Computer.
+
+| Wenn du… | Beginne mit |
+|---|---|
+| dich beim Sprechen in die Kamera aufnimmst | 🙋 **Pessoal**: schneidet die Pausen heraus und setzt Untertitel in deinem Stil |
+| Videos, die schon funktioniert haben, mit deiner Marke neu machen willst | 🔁 **Copy & Paste** |
+| einen Kanal ohne Gesicht hast und lange Filme willst | 🌑 **Dark**: 14 Schritte, jeder von dir freigegeben |
+| lieber alles von Hand machst | ✂️ **Editor**: Zeitleiste, Untertitel, Titel, Farbe und Effekte |
+
+## Was du brauchst
+
+| | |
+|---|---|
+| **System** | Windows 10 oder 11. Es gibt keine Version für Mac oder Linux. |
+| **Speicherplatz** | 10 GB frei. Das Installationsprogramm hat 0,3 MB und lädt etwa 1 GB herunter. |
+| **Grafikkarte** | Optional: Untertitel und Stimmen sind damit schneller. |
+| **KI-Konto** | Nur für den Assistenten und den Agenten: dein eigenes Claude-Konto (Pro oder Max), separat bezahlt. |
+
+## Installieren
+
+1. Lade `KCU-Estudio-Instalar.exe` aus der [neuesten Version](https://github.com/KCU-Estudio/kcu-studio/releases/latest) herunter.
+2. Starte es. Lass den Key leer, um den kostenlosen Tarif zu nutzen.
+3. KCU Estúdio öffnet sich in deinem Browser und läuft auf deinem eigenen PC. Danach aktualisiert es sich selbst.
+
+## Tarife
+
+| Tarif | Was er freischaltet |
+|---|---|
+| **Grátis (kostenlos)** | Der Editor, Pessoal und Cortes (bis zu 3 Clips pro Video). Ohne Key, ohne Karte und ohne Zeitlimit. |
+| **Criador** | Alles aus dem kostenlosen Tarif, dazu unbegrenzte Cortes, erweiterte Stimmen, Untertitel in anderen Sprachen und geplante Veröffentlichung. |
+| **Completo** | Alles: auch Dark, Copy & Paste und sämtliche Musik, Sounds, Cover, Übergänge und Stile. |
+
+Du kannst Completo mit **12 Stunden kostenloser Nutzung** testen. Preise ändern sich, deshalb stehen sie auf der [Website](https://lab.gguerreiro232.com/estudio/#precos).
+
+## Datenschutz
+
+- Deine Projekte bleiben auf deinem PC.
+- Untertitel und Stimmen mit dem Hinweis „no PC“ entstehen auf deinem Computer. Andere Stimmen senden den Sprechertext an den Dienst, der sie erzeugt.
+- Fehlerberichte werden nur gesendet, wenn du zustimmst.
+- Nichts wird ohne deine Zustimmung veröffentlicht.
+
+## Hilfe
+
+- 💬 [Discord](https://discord.gg/PB48nVT9Ze): Fragen und private Hilfe per Ticket.
+- 🐞 [Fehler melden](https://github.com/KCU-Estudio/kcu-studio/issues/new/choose).
+
+## Lizenz und Marke
+
+KCU Estúdio ist nicht Open Source: Dieses Repository enthält die Vorstellung und das Installationsprogramm. Der Name KCU, die Logos und die Bilder gehören KCU Lab, alle Rechte vorbehalten. Siehe [MARCA.md](MARCA.md).
+
+[discord]: https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[discord-link]: https://discord.gg/PB48nVT9Ze
+[instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
+[instagram-link]: https://www.instagram.com/kcuu.lab/
+[youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
+[youtube-link]: https://www.youtube.com/@KCUuLab
