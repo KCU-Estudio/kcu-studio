@@ -45,9 +45,9 @@
 >
 > *The guide to KCU Estúdio, our AI video studio for Windows. (In Portuguese.)*
 
-**[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador (beta)](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)**
+**[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
-Versão atual: **1.9.8** (15/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
+Versão atual: **1.9.9** (20/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
 
 ![O Editor do KCU Estúdio com um vídeo montado](docs/editor-montado.webp)
 
@@ -79,24 +79,24 @@ flowchart LR
 | | |
 |---|---|
 | **Sistema** | Windows 10 ou 11. Não há versão para Mac nem para Linux. |
-| **Uma key** | A da tua compra. Os planos estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos). |
+| **Uma key** | Só para os planos pagos e para as 12 horas grátis do Completo. O plano Grátis não pede key nem cartão. |
 | **Placa gráfica** | Não é obrigatória para as legendas e a voz: com placa são mais rápidas, sem placa correm no processador, mais devagar. |
-| **Espaço em disco** | As legendas no PC descarregam 486 MB, e só quando carregas no botão. |
+| **Espaço em disco** | Conta com 10 GB livres. A instalação descarrega cerca de 800 MB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
 | **Conta de IA** | Só para o assistente e o agente: uma conta Claude (Pro ou Max), paga à parte. |
 | **Internet** | Para instalar, ativar a key, pesquisar canais, publicar e falar com o assistente. As legendas e a voz funcionam sem Internet depois de descarregadas. |
 
 ## Instalar
 
-1. Abre a página do **[instalador](https://github.com/KCU-Estudio/kcu-studio/releases/tag/instalador-1.0-beta)** e descarrega `KCU-Estudio-Instalar.exe`.
-2. Corre o instalador e espera que acabe.
-3. Abre o KCU Estúdio. Ele abre no teu navegador, a correr no teu próprio PC.
+1. Abre a página do **[instalador](https://github.com/KCU-Estudio/kcu-studio/releases/latest)** e descarrega `KCU-Estudio-Instalar.exe`.
+2. Corre o instalador. Se tens uma key, cola-a; se não tens, deixa em branco e ficas com o plano Grátis.
+3. No fim, o KCU Estúdio abre no teu navegador, a correr no teu próprio PC.
 
-A página do instalador chama-se «1.0 (beta)», mas o Estúdio atualiza-se sozinho para a versão atual.
+Já o tens instalado? Não precisas de fazer nada: ele atualiza-se sozinho.
 
 ## A primeira abertura
 
-1. **A key.** O Estúdio pede-a logo: cola a key da tua compra (na Whop, em Encomendas).
-2. **Relatórios de erros.** Aparece a pergunta «Enviar relatórios de erros?». Escolhes sim ou não; só vão se aceitares.
+1. **Prepara o teu Estúdio.** Dizes que vídeos queres fazer e entras logo no estúdio certo.
+2. **Relatórios de erros, avisos e YouTube.** O mesmo ecrã pergunta um passo de cada vez. Nada é enviado sem o ligares.
 3. **A conta de IA.** Para o assistente trabalhar contigo precisas de uma conta Claude (Pro ou Max). As chaves de serviços guardam-se em **Conta & ligações › Chaves privadas**.
 4. **O primeiro vídeo.** O Início mostra o bloco «Para começar», com os passos do estúdio por onde começas.
 
@@ -226,11 +226,11 @@ Os estilos vêm com amostra, para veres antes de escolher:
 
 ## ✂️ Editor
 
-**O que faz.** Um editor de linha do tempo dentro do Estúdio. Vem em todos os planos.
+**O que faz.** Um editor de linha do tempo dentro do Estúdio. Vem em todos os planos, sem limite de horas.
 
 ![O painel do Editor](docs/editor-painel.webp)
 
-**As páginas do Editor:** Painel, Projetos, Realizador, Cortes, Biblioteca, Exportações e Horas e uso.
+**As páginas do Editor:** Painel, Projetos, Realizador, Cortes, Biblioteca, Exportações e Uso.
 
 ### A linha do tempo
 
@@ -313,17 +313,17 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 
 ## Planos
 
-Há cinco planos: **Pessoal**, **Copy & Paste**, **Dark**, **Completo** e **só o Editor**, ao mês, aos 3 meses ou ao ano.
+Há três planos. Os pagos são ao mês ou ao ano.
 
-| Plano | Horas de Editor por mês |
+| Plano | O que abre |
 |---|---|
-| Pessoal | 10 |
-| Copy & Paste | 20 |
-| Dark | 30 |
-| Editor | sem limite (uso justo) |
-| Completo | sem limite (uso justo) |
+| **Grátis** | O Editor, o Pessoal e os Cortes (até 3 por vídeo). Sem key, sem cartão e sem prazo. |
+| **Criador** | Tudo o que o Grátis tem, mais Cortes sem limite, vozes avançadas, legendas noutras línguas, publicação agendada e o «Trabalho». |
+| **Completo** | Tudo: também o Dark, o Copy & Paste e todas as músicas, sons, capas, transições e estilos. |
 
-Nos planos sem limite, acima de 300 horas num mês aparece só um aviso. As tuas horas vêem-se no Editor, em **Horas e uso**.
+Para experimentares o Completo tens **12 horas de uso grátis**. O tempo só conta enquanto usas o Estúdio, e tens 14 dias para o gastar. Pede a key [na loja](https://whop.com/kcu-estudio-8e1c/).
+
+Se um plano pago acabar, passas ao Grátis e o teu trabalho continua todo lá. Quem já tinha um plano fica com o preço e com o que tinha.
 
 Os preços mudam e por isso não estão aqui: vê a **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos)**, de onde segues para a compra.
 
@@ -346,7 +346,7 @@ O Estúdio atualiza-se sozinho. Cada atualização vem assinada e é verificada 
 Não. É para Windows 10 ou 11.
 
 **Quanto custa?**
-Vê a [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
+Há um plano Grátis. Os preços dos outros estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
 
 **Preciso de uma conta de IA?**
 Só para o assistente e o agente. As legendas e a voz são feitas no teu PC.
@@ -355,7 +355,7 @@ Só para o assistente e o agente. As legendas e a voz são feitas no teu PC.
 Não para as legendas e a voz: sem placa correm no processador, mais devagar.
 
 **Posso experimentar antes de pagar?**
-As 3 horas grátis ainda não abriram. Ver [A chegar](#a-chegar).
+Sim. O plano Grátis não tem prazo, e o Completo tem 12 horas de uso grátis. Ver [Planos](#planos).
 
 **O Estúdio publica sozinho?**
 Só o que aprovaste, à hora que escolheste. Nada é publicado sem dizeres que sim.
@@ -384,10 +384,19 @@ Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.
 Em preparação, sem data:
 
 - **Criar a tua própria voz.**
-- **3 horas grátis** para experimentar e **+30 minutos** por cada amigo que convidares.
 - **Desafios do mês.**
 
 ## O que há de novo
+
+### Versão 1.9.9 (20/12/2026)
+
+- **Três planos em vez de cinco**, com um Grátis sem key e sem prazo. O Editor deixou de contar horas.
+- **«Diz ao agente o que queres»:** escreves por palavras tuas, ele mostra o que percebeu e só começa quando disseres «É isto».
+- **Voz nova:** escolhes a voz do agente e a das narrações. Números, datas e preços são lidos como se dizem.
+- **Dark, Estilos:** mais de 1300 vídeos feitos com IA, cada um com o seu prompt.
+- **O «Trabalho» e a Aparência refeitos**, e podes guardar os teus próprios temas.
+- **Convidar vale mais:** 2 horas por cada amigo que experimente, até 5 amigos.
+- **Computadores acabados de formatar:** o primeiro vídeo do Pessoal e a exportação do Editor já funcionam sem instalares mais nada.
 
 ### Versão 1.9.8 (15/12/2026)
 
