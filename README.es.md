@@ -41,18 +41,18 @@ Una aplicación para Windows que lleva un vídeo de la idea al archivo listo par
 ## Instalar
 
 1. Descarga `KCU-Estudio-Instalar.exe` de la [última versión](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
-2. Ejecútalo. Deja la key vacía para usar el plan gratuito.
+2. Ejecútalo. Deja la clave de activación vacía para usar el plan gratuito.
 3. KCU Estúdio se abre en tu navegador y funciona en tu propio PC. A partir de ahí se actualiza solo.
 
 ## Planes
 
 | Plan | Qué abre |
 |---|---|
-| **Grátis (gratuito)** | El Editor, Pessoal y Cortes (hasta 3 clips por vídeo). Sin key, sin tarjeta y sin límite de tiempo. |
+| **Grátis (gratuito)** | El Editor, Pessoal y Cortes (hasta 3 clips por vídeo). Sin clave de activación, sin tarjeta y sin límite de tiempo. |
 | **Criador** | Todo lo del plan gratuito, más Cortes sin límite, voces avanzadas, subtítulos en otros idiomas y publicación programada. |
 | **Completo** | Todo: también Dark, Copy & Paste y toda la música, sonidos, portadas, transiciones y estilos. |
 
-Puedes probar Completo con **12 horas de uso gratis**. Los precios cambian, por eso están en el [sitio web](https://lab.gguerreiro232.com/estudio/#precos).
+También puedes probar Completo gratis: **12 horas de uso**, para gastar en **14 días**. Esta prueba necesita una clave de activación, que no cuesta nada [en la tienda](https://whop.com/kcu-estudio-8e1c/). Los precios están solo en el [sitio web](https://lab.gguerreiro232.com/estudio/#precos).
 
 ## Privacidad
 
@@ -63,12 +63,13 @@ Puedes probar Completo con **12 horas de uso gratis**. Los precios cambian, por 
 
 ## Ayuda
 
+- 📖 [Guía completa](docs/guide.md), en inglés.
 - 💬 [Discord](https://discord.gg/PB48nVT9Ze): dudas y ayuda privada por ticket.
 - 🐞 [Informar de un error](https://github.com/KCU-Estudio/kcu-studio/issues/new/choose).
 
 ## Licencia y marca
 
-KCU Estúdio no es de código abierto: este repositorio contiene la presentación y el instalador. El nombre KCU, los logotipos y las imágenes son de KCU Lab, todos los derechos reservados. Consulta [MARCA.md](MARCA.md).
+KCU Estúdio es software propietario, no es de código abierto: este repositorio contiene la presentación, la guía y el instalador, y su licencia no da derechos sobre la aplicación. El nombre KCU, los logotipos y las imágenes son de KCU Lab, todos los derechos reservados. Consulta [MARCA.md](MARCA.md).
 
 [discord]: https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
 [discord-link]: https://discord.gg/PB48nVT9Ze
