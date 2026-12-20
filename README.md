@@ -83,7 +83,7 @@ flowchart LR
 | **Placa gráfica** | Não é obrigatória para as legendas e a voz: com placa são mais rápidas, sem placa correm no processador, mais devagar. |
 | **Espaço em disco** | Conta com 10 GB livres. A instalação descarrega cerca de 800 MB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
 | **Conta de IA** | Só para o assistente e o agente: uma conta Claude (Pro ou Max), paga à parte. |
-| **Internet** | Para instalar, ativar a key, pesquisar canais, publicar e falar com o assistente. As legendas e a voz funcionam sem Internet depois de descarregadas. |
+| **Internet** | Para instalar, ativar a key, pesquisar canais, publicar e falar com o assistente. As legendas e as vozes «no PC» funcionam sem Internet depois de descarregadas. |
 
 ## Instalar
 
@@ -108,14 +108,18 @@ Em cada página há um **?** no canto: explica para que serve essa página em tr
 
 O que encontras:
 
+- **Continuar:** o último trabalho em que mexeste, no topo.
+- **Precisa de ti:** o que está à espera da tua aprovação.
 - **Novidades do Estúdio:** o que mudou em cada versão.
 - **Para começar:** os teus primeiros passos, um de cada vez, com o botão «Fazer agora».
 - **Os teus projetos:** aquilo em que mexeste por último, em qualquer estúdio.
 - **Procurar** (Ctrl K): escreves o que queres fazer e carregas em Enter.
-- **Criar** (botão laranja em baixo): escolhes em que estúdio começa o vídeo novo.
-- **Trabalho** (desde a 1.9.7): um palco por canal, onde vês quem está a fazer cada vídeo, quem está à tua espera e quando um vídeo fica pronto.
+- **Criar** (o «+» em baixo): escolhes em que estúdio começa o vídeo novo.
+- **Trabalho** : um palco por canal, onde vês quem está a fazer cada vídeo, quem está à tua espera e quando um vídeo fica pronto.
 
-Depois do primeiro vídeo, o Início passa a mostrar os números, o que precisa de ti e os cartões de cada estúdio. No separador **Números dos canais** tens os teus canais e redes lado a lado, e em **Atividade e atalhos** a tua semana, a meta e os atalhos.
+![O ecrã Trabalho, com a equipa de cada palco](docs/trabalho.webp)
+
+No separador **Números dos canais** tens os teus canais e redes lado a lado, e em **Atividade e atalhos** a tua semana, a meta e os atalhos.
 
 ![Números dos canais](docs/numeros-dos-canais.webp)
 
@@ -132,6 +136,8 @@ Depois do primeiro vídeo, o Início passa a mostrar os números, o que precisa 
 3. **Vês e publicas:** mudas o que quiseres e o vídeo sai para o teu canal quando disseres que sim.
 
 Não tens uma gravação à mão? Há um vídeo de exemplo para experimentar.
+
+Também podes usar **«Diz ao agente o que queres»**, no Pessoal, no Copy & Paste e no Dark: escreves por palavras tuas, com links e imagens, ele mostra o que percebeu e só começa quando disseres «É isto».
 
 **As páginas**
 
@@ -166,7 +172,6 @@ Não tens uma gravação à mão? Há um vídeo de exemplo para experimentar.
 | **Fila** | Os vídeos gerados e os que estão a publicar, à hora de cada canal. |
 | **Pesquisa** | Canais virais e recentes, do mais visto ao menos visto. |
 | **Estilos** | O template que vai por cima de cada vídeo: é ele que lhes dá a tua marca. |
-| **Calendário** | O que sai em cada dia e os canais que estão a precisar de vídeos. |
 | **Referências** | Os canais e páginas que guardaste para seguir. |
 
 **O que sai no fim.** Shorts prontos, na fila de cada canal. Nada é publicado sem dizeres que sim.
@@ -185,7 +190,7 @@ Não tens uma gravação à mão? Há um vídeo de exemplo para experimentar.
 
 ![A fila de filmes do Dark](docs/dark-fila.webp)
 
-Na barra de cada filme, cada risco é uma etapa: **verde** = feita com prova, **laranja** = à tua espera, **vermelho** = erro.
+Na barra de cada filme, cada risco é uma etapa: **dourado** = feita com prova, **dourado claro** = à tua espera, **vermelho** = erro.
 
 **As 14 etapas**
 
@@ -203,7 +208,7 @@ Na barra de cada filme, cada risco é uma etapa: **verde** = feita com prova, **
 | 10 | Transições nos cortes | O que acontece na troca de uma cena para a outra. |
 | 11 | Quando a transição aparece | Em todos os cortes, de tempos a tempos ou só nos capítulos. |
 | 12 | Texturas por cima | Poeira, papel, VHS ou luz por cima do filme inteiro. |
-| 13 | Render | Conferes o resumo e sai o ficheiro final, verificado. |
+| 13 | Montagem final | Conferes o resumo e sai o ficheiro final, verificado. |
 | 14 | Rever e enviar | Controlo de qualidade, miniatura e agendar no YouTube pelo Estúdio. |
 
 **As páginas**
@@ -213,14 +218,14 @@ Na barra de cada filme, cada risco é uma etapa: **verde** = feita com prova, **
 | **Criar** | Filme novo: Completo, Rápido ou a partir das Ideias. |
 | **Fila** | Os filmes, a **Linha do tempo** (voz, legendas, cenas, cartões, destaques e transições em pistas) e **Fotos e material**. |
 | **Pesquisa** | Vídeos que explodiram em canais pequenos e sem rosto: prova de que a ideia é forte. |
-| **Estilos** | Modelos para vídeo longo (16:9) e Shorts (9:16). Escolhes um e carregas em «Usar»; também podes ensinar um estilo com um vídeo de exemplo. |
+| **Estilos** | Mais de 1300 vídeos feitos com IA, cada um com o seu prompt, e as receitas do Dark para vídeo longo (16:9) e Shorts (9:16). Também podes ensinar um estilo com um vídeo de exemplo. |
 | **Canal e estratégia** | Análise do canal com nota de 0 a 10 em cada parte, clonar o que funciona num canal de referência e o passo a passo até ao primeiro vídeo. |
 
 ![A pesquisa de canais do Dark](docs/dark-pesquisa.webp)
 
-Os estilos vêm com amostra, para veres antes de escolher:
+Também crias um estilo teu, a partir de um vídeo de que gostas ou com o agente:
 
-![Modelos prontos do Dark](img/dark-modelos.webp)
+![Criar um estilo no Dark](img/dark-modelos.webp)
 
 **O que sai no fim.** O filme final, as legendas em `.srt`, a miniatura e o envio agendado.
 
@@ -230,7 +235,7 @@ Os estilos vêm com amostra, para veres antes de escolher:
 
 ![O painel do Editor](docs/editor-painel.webp)
 
-**As páginas do Editor:** Painel, Projetos, Realizador, Cortes, Biblioteca, Exportações e Uso.
+**As páginas do Editor:** Painel, Projetos, Realizador, Cortes, Vozes, Biblioteca, Exportações e Uso.
 
 ### A linha do tempo
 
@@ -275,8 +280,8 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 ## Legendas e voz no teu PC
 
 - **Legendas.** O Estúdio ouve a voz do vídeo e escreve as legendas com o tempo de cada palavra, em português, inglês e mais 13 línguas.
-- **Voz.** A narração também é feita no teu PC. Há uma voz em português de Portugal e uma em inglês dos Estados Unidos.
-- **Sem custo por uso** e, depois de descarregadas, **sem Internet**.
+- **Voz.** Escolhes a voz. As que dizem «no PC» são feitas no teu computador e, depois de descarregadas, funcionam sem Internet. As outras precisam de Internet: o texto da narração vai para o serviço que as faz.
+- **As legendas** não têm custo por uso e, depois de descarregadas, funcionam **sem Internet**.
 - **Só descarregam quando carregas no botão.** O Estúdio diz o tamanho antes (as legendas são 486 MB) e confere cada ficheiro antes de o guardar.
 - Com placa gráfica são mais rápidas; sem ela, correm no processador.
 - **Mais vozes** (desde a 1.9.7): cada uma só descarrega quando carregas no botão, e antes vês o tamanho e o tempo.
@@ -334,7 +339,7 @@ O Estúdio atualiza-se sozinho. Cada atualização vem assinada e é verificada 
 ## Privacidade
 
 - **Corre no teu PC.** O Estúdio abre no navegador, mas é o teu computador que faz o trabalho.
-- **Legendas e voz** são feitas no teu PC e não saem dele.
+- **As legendas e as vozes «no PC»** são feitas no teu computador e não saem dele. Se escolheres uma voz da Internet, o texto da narração vai para o serviço que a faz.
 - **Os projetos do Editor** ficam guardados no teu PC.
 - **Relatórios de erros** só são enviados se aceitares.
 - **O assistente** usa a tua conta de IA: o que lhe pedes é tratado por esse serviço.
@@ -349,7 +354,7 @@ Não. É para Windows 10 ou 11.
 Há um plano Grátis. Os preços dos outros estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
 
 **Preciso de uma conta de IA?**
-Só para o assistente e o agente. As legendas e a voz são feitas no teu PC.
+Só para o assistente e o agente. As legendas são feitas no teu PC.
 
 **Preciso de placa gráfica?**
 Não para as legendas e a voz: sem placa correm no processador, mais devagar.
