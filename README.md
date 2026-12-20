@@ -1,463 +1,463 @@
 <div align="center"><a name="readme-top"></a>
 
-<img src=".github/capa.png" alt="KCU Estúdio" width="100%">
+<img src=".github/capa-en.png" alt="KCU Estúdio" width="100%">
 
 # KCU Estúdio
 
-**O estúdio de vídeo com IA que corre no teu PC.**
+**The AI video studio that runs on your PC.**
 
-[▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideias](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
+**English** · [Português (Portugal)](README.pt-PT.md)
+
+[▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideas](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
 
 [![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
 
 </div>
 
 <details>
-<summary><kbd>Índice</kbd></summary>
+<summary><kbd>Contents</kbd></summary>
 
-- [O que é e para quem](#o-que-é-e-para-quem)
-- [O que precisas](#o-que-precisas)
-- [Instalar](#instalar)
-- [A primeira abertura](#a-primeira-abertura)
-- [O Início](#o-início)
-- [🙋 Pessoal](#-pessoal)
+- [What it is and who it is for](#what-it-is-and-who-it-is-for)
+- [What you need](#what-you-need)
+- [Install](#install)
+- [The first launch](#the-first-launch)
+- [Home (Início)](#home-início)
+- [🙋 Personal (Pessoal)](#-personal-pessoal)
 - [🔁 Copy & Paste](#-copy--paste)
 - [🌑 Dark](#-dark)
 - [✂️ Editor](#️-editor)
-- [Legendas e voz no teu PC](#legendas-e-voz-no-teu-pc)
-- [O assistente e a tua conta de IA](#o-assistente-e-a-tua-conta-de-ia)
-- [Publicar e canais](#publicar-e-canais)
-- [Dinheiro](#dinheiro)
-- [Planos](#planos)
-- [Atualizações](#atualizações)
-- [Privacidade](#privacidade)
-- [Perguntas frequentes](#perguntas-frequentes)
-- [Quando algo não funciona](#quando-algo-não-funciona)
-- [Pedir ajuda](#pedir-ajuda)
-- [A chegar](#a-chegar)
-- [O que há de novo](#o-que-há-de-novo)
-- [💬 Comunidade](#-comunidade)
-- [Licença e marca](#licença-e-marca)
+- [Captions and voice on your PC](#captions-and-voice-on-your-pc)
+- [The assistant and your AI account](#the-assistant-and-your-ai-account)
+- [Publishing and channels](#publishing-and-channels)
+- [Money](#money)
+- [Plans](#plans)
+- [Updates](#updates)
+- [Privacy](#privacy)
+- [Frequently asked questions](#frequently-asked-questions)
+- [When something does not work](#when-something-does-not-work)
+- [Getting help](#getting-help)
+- [Coming soon](#coming-soon)
+- [What is new](#what-is-new)
+- [💬 Community](#-community)
+- [Licence and brand](#licence-and-brand)
 
 </details>
 
-> Esta página é o guia do KCU Estúdio: o que cada parte faz e como se usa. O código não é público.
->
-> *The guide to KCU Estúdio, our AI video studio for Windows. (In Portuguese.)*
+> This page is the guide to KCU Estúdio: what each part does and how to use it. The code is not public. The app itself and its guides are in Portuguese only, so the names of buttons and pages are given in Portuguese, with the English meaning in brackets.
 
-**[🌐 Página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
+**[🌐 KCU Estúdio page](https://lab.gguerreiro232.com/estudio/)** · **[🛒 See the plans](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Installer](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
-Versão atual: **1.9.9** (20/12/2026) · Windows 10 ou 11 · em beta, com atualizações automáticas incluídas.
+Current version: **1.9.9** (20 Dec 2026) · Windows 10 or 11 · in beta, with automatic updates included.
 
-![O Editor do KCU Estúdio com um vídeo montado](docs/editor-montado.webp)
+![The KCU Estúdio Editor with an edited video](docs/editor-montado.webp)
 
-## O que é e para quem
+## What it is and who it is for
 
-O KCU Estúdio é uma aplicação para Windows que leva um vídeo da ideia ao ficheiro pronto a publicar. Junta no mesmo sítio o que costuma estar espalhado por várias ferramentas: edição, legendas, vozes, pesquisa de vídeos que resultaram e títulos.
+KCU Estúdio is a Windows application that takes a video from the idea to a file ready to publish. It brings together in one place what is usually spread across several tools: editing, captions, voices, research into videos that worked, and titles.
 
-É para quem faz vídeos para o YouTube, o TikTok ou o Instagram:
+It is for people who make videos for YouTube, TikTok or Instagram:
 
-| Se tu… | Começa por |
+| If you… | Start with |
 |---|---|
-| gravas a falar para a câmara | 🙋 **Pessoal** |
-| queres refazer vídeos que já resultaram, com a tua marca | 🔁 **Copy & Paste** |
-| tens um canal sem rosto e queres filmes longos | 🌑 **Dark** |
-| preferes montar tudo à mão | ✂️ **Editor** |
+| record yourself talking to the camera | 🙋 **Personal (Pessoal)** |
+| want to remake videos that already worked, with your brand | 🔁 **Copy & Paste** |
+| have a faceless channel and want long films | 🌑 **Dark** |
+| prefer to put everything together by hand | ✂️ **Editor** |
 
 ```mermaid
 flowchart LR
-    ideia["💡 Ideia, link<br/>ou gravação tua"] --> estudio{{"🎬 KCU Estúdio"}}
-    estudio --> dark["🌑 Dark<br/>filmes longos<br/>14 etapas"]
-    estudio --> copy["🔁 Copy & Paste<br/>virais refeitos<br/>com a tua marca"]
-    estudio --> pessoal["🙋 Pessoal<br/>tu gravas, ele edita<br/>com o teu molde"]
-    dark & copy & pessoal --> editor["✂️ Editor<br/>cortes, legendas,<br/>cor e títulos"]
-    editor --> pronto["📤 Pronto a publicar"]
+    ideia["💡 Idea, link<br/>or your own recording"] --> estudio{{"🎬 KCU Estúdio"}}
+    estudio --> dark["🌑 Dark<br/>long films<br/>14 steps"]
+    estudio --> copy["🔁 Copy & Paste<br/>viral videos remade<br/>with your brand"]
+    estudio --> pessoal["🙋 Personal<br/>you record, it edits<br/>with your template"]
+    dark & copy & pessoal --> editor["✂️ Editor<br/>cuts, captions,<br/>colour and titles"]
+    editor --> pronto["📤 Ready to publish"]
 ```
 
-## O que precisas
+## What you need
 
 | | |
 |---|---|
-| **Sistema** | Windows 10 ou 11. Não há versão para Mac nem para Linux. |
-| **Uma key** | Só para os planos pagos e para as 12 horas grátis do Completo. O plano Grátis não pede key nem cartão. |
-| **Placa gráfica** | Não é obrigatória para as legendas e a voz: com placa são mais rápidas, sem placa correm no processador, mais devagar. |
-| **Espaço em disco** | Conta com 10 GB livres. A instalação descarrega cerca de 800 MB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
-| **Conta de IA** | Só para o assistente e o agente: uma conta Claude (Pro ou Max), paga à parte. |
-| **Internet** | Para instalar, ativar a key, pesquisar canais, publicar e falar com o assistente. As legendas e as vozes «no PC» funcionam sem Internet depois de descarregadas. |
+| **System** | Windows 10 or 11. There is no version for Mac or Linux. |
+| **A key** | Only for the paid plans and for the 12 free hours of Complete (Completo). The Free (Grátis) plan does not ask for a key or a card. |
+| **Graphics card** | Not required for captions and voice: with a card they are faster, without one they run on the processor, more slowly. |
+| **Disk space** | Count on 10 GB free. The installation downloads about 800 MB. Captions on the PC are another 486 MB, and only when you press the button. |
+| **AI account** | Only for the assistant and the agent: a Claude account (Pro or Max), paid separately. |
+| **Internet** | To install, activate the key, research channels, publish and talk to the assistant. Captions and the voices marked "on the PC" («no PC») work without Internet once downloaded. |
 
-## Instalar
+## Install
 
-1. Abre a página do **[instalador](https://github.com/KCU-Estudio/kcu-studio/releases/latest)** e descarrega `KCU-Estudio-Instalar.exe`.
-2. Corre o instalador. Se tens uma key, cola-a; se não tens, deixa em branco e ficas com o plano Grátis.
-3. No fim, o KCU Estúdio abre no teu navegador, a correr no teu próprio PC.
+1. Open the **[installer](https://github.com/KCU-Estudio/kcu-studio/releases/latest)** page and download `KCU-Estudio-Instalar.exe`.
+2. Run the installer. If you have a key, paste it; if you do not, leave it blank and you get the Free plan.
+3. At the end, KCU Estúdio opens in your browser, running on your own PC.
 
-Já o tens instalado? Não precisas de fazer nada: ele atualiza-se sozinho.
+Already have it installed? You do not need to do anything: it updates itself.
 
-## A primeira abertura
+## The first launch
 
-1. **Prepara o teu Estúdio.** Dizes que vídeos queres fazer e entras logo no estúdio certo.
-2. **Relatórios de erros, avisos e YouTube.** O mesmo ecrã pergunta um passo de cada vez. Nada é enviado sem o ligares.
-3. **A conta de IA.** Para o assistente trabalhar contigo precisas de uma conta Claude (Pro ou Max). As chaves de serviços guardam-se em **Conta & ligações › Chaves privadas**.
-4. **O primeiro vídeo.** O Início mostra o bloco «Para começar», com os passos do estúdio por onde começas.
+1. **Set up your Studio.** You say what videos you want to make and go straight into the right studio.
+2. **Error reports, notices and YouTube.** The same screen asks one step at a time. Nothing is sent unless you turn it on.
+3. **The AI account.** For the assistant to work with you, you need a Claude account (Pro or Max). Service keys are kept in **Conta & ligações › Chaves privadas** (Account & connections › Private keys).
+4. **The first video.** Home shows the «Para começar» (Getting started) block, with the studio steps to begin with.
 
-Em cada página há um **?** no canto: explica para que serve essa página em três linhas e dá uma dica.
+On every page there is a **?** in the corner: it explains what that page is for in three lines and gives a tip.
 
-## O Início
+## Home (Início)
 
-![O Início do KCU Estúdio](docs/inicio.webp)
+![The KCU Estúdio Home](docs/inicio.webp)
 
-O que encontras:
+What you will find:
 
-- **Continuar:** o último trabalho em que mexeste, no topo.
-- **Precisa de ti:** o que está à espera da tua aprovação.
-- **Novidades do Estúdio:** o que mudou em cada versão.
-- **Para começar:** os teus primeiros passos, um de cada vez, com o botão «Fazer agora».
-- **Os teus projetos:** aquilo em que mexeste por último, em qualquer estúdio.
-- **Procurar** (Ctrl K): escreves o que queres fazer e carregas em Enter.
-- **Criar** (o «+» em baixo): escolhes em que estúdio começa o vídeo novo.
-- **Trabalho** : um palco por canal, onde vês quem está a fazer cada vídeo, quem está à tua espera e quando um vídeo fica pronto.
+- **Continuar** (Continue): the last job you worked on, at the top.
+- **Precisa de ti** (Needs you): what is waiting for your approval.
+- **Novidades do Estúdio** (Studio news): what changed in each version.
+- **Para começar** (Getting started): your first steps, one at a time, with the «Fazer agora» (Do it now) button.
+- **Os teus projetos** (Your projects): what you worked on last, in any studio.
+- **Procurar** (Search) (Ctrl K): type what you want to do and press Enter.
+- **Criar** (Create) (the «+» at the bottom): choose which studio the new video starts in.
+- **Trabalho** (Work): one stage per channel, where you see who is making each video, who is waiting for you and when a video is ready.
 
-![O ecrã Trabalho, com a equipa de cada palco](docs/trabalho.webp)
+![The Trabalho (Work) screen, with the team on each stage](docs/trabalho.webp)
 
-No separador **Números dos canais** tens os teus canais e redes lado a lado, e em **Atividade e atalhos** a tua semana, a meta e os atalhos.
+In the **Números dos canais** (Channel numbers) tab you have your channels and networks side by side, and in **Atividade e atalhos** (Activity and shortcuts) your week, your goal and your shortcuts.
 
-![Números dos canais](docs/numeros-dos-canais.webp)
+![Channel numbers](docs/numeros-dos-canais.webp)
 
-## 🙋 Pessoal
+## 🙋 Personal (Pessoal)
 
-**O que faz.** Tu gravas, o Estúdio edita com o teu molde. O molde guarda o teu estilo: cortes, ritmo, legendas e música.
+**What it does.** You record, the Studio edits with your template. The template keeps your style: cuts, pacing, captions and music.
 
-![Estúdio Pessoal](docs/pessoal.webp)
+![Personal studio](docs/pessoal.webp)
 
-**Como se usa**
+**How to use it**
 
-1. **Envias a gravação**, do telemóvel ou da webcam, sem cortar nada. Arrastas o vídeo ou clicas para o escolher. O molde Básico já vem escolhido.
-2. **O Estúdio edita:** corta as pausas e põe legendas com o teu molde.
-3. **Vês e publicas:** mudas o que quiseres e o vídeo sai para o teu canal quando disseres que sim.
+1. **You send the recording**, from your phone or webcam, without cutting anything. You drag the video in or click to choose it. The Basic (Básico) template is already selected.
+2. **The Studio edits:** it cuts the pauses and adds captions with your template.
+3. **You review and publish:** you change what you want and the video goes out to your channel when you say yes.
 
-Não tens uma gravação à mão? Há um vídeo de exemplo para experimentar.
+Do not have a recording to hand? There is an example video to try.
 
-Também podes usar **«Diz ao agente o que queres»**, no Pessoal, no Copy & Paste e no Dark: escreves por palavras tuas, com links e imagens, ele mostra o que percebeu e só começa quando disseres «É isto».
+You can also use **«Diz ao agente o que queres»** (Tell the agent what you want), in Personal, in Copy & Paste and in Dark: you write in your own words, with links and images, it shows what it understood and only starts when you say «É isto» (That's it).
 
-**As páginas**
+**The pages**
 
-| Página | Para quê |
+| Page | What for |
 |---|---|
-| **Criar** | Novo vídeo: envias uma gravação e ela sai editada com o teu molde. |
-| **Fila** | As gravações que estão a ser editadas e as prontas a publicar. |
-| **Pesquisa** | Analisar um canal para ver o que lhe dá mais vistas e descobrir canais em alta no teu tema. |
-| **Estilos** | O teu molde de edição. Se o mudares, os vídeos já feitos ficam como estão. |
+| **Criar** (Create) | New video: you send a recording and it comes out edited with your template. |
+| **Fila** (Queue) | The recordings being edited and the ones ready to publish. |
+| **Pesquisa** (Research) | Analyse a channel to see what gets it the most views and discover channels trending in your topic. |
+| **Estilos** (Styles) | Your editing template. If you change it, videos already made stay as they are. |
 
-**O que sai no fim.** O teu vídeo editado, pronto a rever e a publicar.
+**What you get at the end.** Your edited video, ready to review and publish.
 
 ## 🔁 Copy & Paste
 
-**O que faz.** Encontra os vídeos que mais rebentaram numa página e ajuda-te a refazê-los com a tua marca: título novo, cortes, legendas e a tua voz.
+**What it does.** It finds the videos that blew up the most on a page and helps you remake them with your brand: a new title, cuts, captions and your voice.
 
-![Estúdio Copy & Paste](docs/copy-paste.webp)
+![Copy & Paste studio](docs/copy-paste.webp)
 
-> **Sê honesto contigo.** Um vídeo quase igual ao original pode custar-te o canal. O Estúdio diz-to no próprio ecrã: reciclar só resulta se o vídeo ficar mesmo diferente.
+> **Be honest with yourself.** A video almost identical to the original can cost you your channel. The Studio tells you so on the screen itself: recycling only works if the video ends up really different.
 
-**Como se usa**
+**How to use it**
 
-1. **Cola o link de uma página** do YouTube, TikTok ou Instagram. Também podes juntar vídeos que já tens no PC.
-2. **Escolhe os vídeos** que queres reciclar.
-3. **Recebe os shorts**, com título e descrição novos. Ficam na fila e saem às horas que escolheres para cada canal.
+1. **Paste the link of a page** on YouTube, TikTok or Instagram. You can also add videos you already have on your PC.
+2. **Choose the videos** you want to recycle.
+3. **Get the shorts**, with a new title and description. They wait in the queue and go out at the times you choose for each channel.
 
-**As páginas**
+**The pages**
 
-| Página | Para quê |
+| Page | What for |
 |---|---|
-| **Criar** | Escolher os vídeos, dar-lhes nome novo e prepará-los. |
-| **Fila** | Os vídeos gerados e os que estão a publicar, à hora de cada canal. |
-| **Pesquisa** | Canais virais e recentes, do mais visto ao menos visto. |
-| **Estilos** | O template que vai por cima de cada vídeo: é ele que lhes dá a tua marca. |
-| **Referências** | Os canais e páginas que guardaste para seguir. |
+| **Criar** (Create) | Choose the videos, give them a new name and prepare them. |
+| **Fila** (Queue) | The generated videos and the ones being published, at each channel's time. |
+| **Pesquisa** (Research) | Viral and recent channels, from the most viewed to the least viewed. |
+| **Estilos** (Styles) | The template that goes over each video: it is what gives them your brand. |
+| **Referências** (References) | The channels and pages you saved to follow. |
 
-**O que sai no fim.** Shorts prontos, na fila de cada canal. Nada é publicado sem dizeres que sim.
+**What you get at the end.** Shorts ready, in each channel's queue. Nothing is published without you saying yes.
 
 ## 🌑 Dark
 
-**O que faz.** Filmes longos para canais sem rosto, da ideia ao envio. O filme passa por **14 etapas**, e cada etapa só fecha com prova de que ficou feita.
+**What it does.** Long films for faceless channels, from the idea to sending. The film goes through **14 steps**, and each step only closes with proof that it was done.
 
-![Criar um filme no Dark](docs/dark-criar.webp)
+![Creating a film in Dark](docs/dark-criar.webp)
 
-**Como se usa**
+**How to use it**
 
-1. Em **Criar**, respondes a 5 perguntas, ou escolhes uma ideia já pronta. Há três maneiras: **Completo** (as 14 etapas), **Rápido** (escolhes um modelo e o formato, escreves uma nota e o agente faz o resto) e **Ideias** (as que guardaste para mais tarde).
-2. O Estúdio faz cada etapa, mostra o que fez e espera por ti nas que pedem a tua aprovação.
-3. Na **Fila** vês o que falta em cada filme e continuas de onde ficou.
+1. In **Criar** (Create), you answer 5 questions, or pick a ready-made idea. There are three ways: **Complete (Completo)** (the 14 steps), **Quick (Rápido)** (you choose a model and the format, write a note and the agent does the rest) and **Ideas (Ideias)** (the ones you saved for later).
+2. The Studio does each step, shows what it did and waits for you on the ones that ask for your approval.
+3. In **Fila** (Queue) you see what is left on each film and continue from where it stopped.
 
-![A fila de filmes do Dark](docs/dark-fila.webp)
+![The Dark film queue](docs/dark-fila.webp)
 
-Na barra de cada filme, cada risco é uma etapa: **dourado** = feita com prova, **dourado claro** = à tua espera, **vermelho** = erro.
+On each film's bar, each stripe is a step: **gold** = done with proof, **light gold** = waiting for you, **red** = error.
 
-**As 14 etapas**
+**The 14 steps**
 
-| # | Etapa | O que acontece |
+| # | Step | What happens |
 |---|---|---|
-| 1 | Guião e áudio | O guião, com gancho nos primeiros 5 segundos, e a narração. |
-| 2 | Estilo pronto | Fica fixado o estilo do filme, com uma amostra de 45 a 60 segundos. |
-| 3 | Legendas | Escolhes o estilo da legenda que fica no vídeo. O ficheiro `.srt` para o YouTube sai sempre. |
-| 4 | Cor | A cor do filme inteiro: cenas, cartões e animações iguais. |
-| 5 | Textura de filme | Grão, vinheta e a tremulação leve de projetor. |
-| 6 | Som | Voz limpa, música baixa e efeitos; o volume da voz fica normalizado. |
-| 7 | Cartões no ecrã | O que entra por cima das cenas no segundo em que a narração fala disso. |
-| 8 | Destaques de nome e número | A etiqueta que aparece quando a narração cita um lugar, uma data ou um nome. |
-| 9 | Respiro e enquadramento | Pausa no preto entre capítulos e barras de cinema. |
-| 10 | Transições nos cortes | O que acontece na troca de uma cena para a outra. |
-| 11 | Quando a transição aparece | Em todos os cortes, de tempos a tempos ou só nos capítulos. |
-| 12 | Texturas por cima | Poeira, papel, VHS ou luz por cima do filme inteiro. |
-| 13 | Montagem final | Conferes o resumo e sai o ficheiro final, verificado. |
-| 14 | Rever e enviar | Controlo de qualidade, miniatura e agendar no YouTube pelo Estúdio. |
+| 1 | Script and audio | The script, with a hook in the first 5 seconds, and the narration. |
+| 2 | Style ready | The film's style is fixed, with a 45 to 60 second sample. |
+| 3 | Captions | You choose the style of the caption that stays in the video. The `.srt` file for YouTube is always produced. |
+| 4 | Colour | The colour of the whole film: scenes, cards and animations all match. |
+| 5 | Film texture | Grain, vignette and the slight flicker of a projector. |
+| 6 | Sound | Clean voice, quiet music and effects; the voice volume is normalised. |
+| 7 | On-screen cards | What appears over the scenes at the second the narration talks about it. |
+| 8 | Name and number highlights | The label that appears when the narration mentions a place, a date or a name. |
+| 9 | Breathing room and framing | A pause on black between chapters and cinema bars. |
+| 10 | Transitions on the cuts | What happens when one scene changes to the next. |
+| 11 | When the transition appears | On every cut, from time to time or only at the chapters. |
+| 12 | Overlay textures | Dust, paper, VHS or light over the whole film. |
+| 13 | Final assembly | You check the summary and the final file comes out, verified. |
+| 14 | Review and send | Quality check, thumbnail and scheduling on YouTube through the Studio. |
 
-**As páginas**
+**The pages**
 
-| Página | Para quê |
+| Page | What for |
 |---|---|
-| **Criar** | Filme novo: Completo, Rápido ou a partir das Ideias. |
-| **Fila** | Os filmes, a **Linha do tempo** (voz, legendas, cenas, cartões, destaques e transições em pistas) e **Fotos e material**. |
-| **Pesquisa** | Vídeos que explodiram em canais pequenos e sem rosto: prova de que a ideia é forte. |
-| **Estilos** | Mais de 1300 vídeos feitos com IA, cada um com o seu prompt, e as receitas do Dark para vídeo longo (16:9) e Shorts (9:16). Também podes ensinar um estilo com um vídeo de exemplo. |
-| **Canal e estratégia** | Análise do canal com nota de 0 a 10 em cada parte, clonar o que funciona num canal de referência e o passo a passo até ao primeiro vídeo. |
+| **Criar** (Create) | New film: Complete, Quick or from Ideas. |
+| **Fila** (Queue) | The films, the **Linha do tempo** (Timeline) (voice, captions, scenes, cards, highlights and transitions on tracks) and **Fotos e material** (Photos and material). |
+| **Pesquisa** (Research) | Videos that exploded on small, faceless channels: proof that the idea is strong. |
+| **Estilos** (Styles) | More than 1300 videos made with AI, each with its own prompt, and the Dark recipes for long video (16:9) and Shorts (9:16). You can also teach a style with an example video. |
+| **Canal e estratégia** (Channel and strategy) | Channel analysis with a score from 0 to 10 on each part, cloning what works on a reference channel and the step by step to the first video. |
 
-![A pesquisa de canais do Dark](docs/dark-pesquisa.webp)
+![Dark channel research](docs/dark-pesquisa.webp)
 
-Também crias um estilo teu, a partir de um vídeo de que gostas ou com o agente:
+You can also create a style of your own, from a video you like or with the agent:
 
-![Criar um estilo no Dark](img/dark-modelos.webp)
+![Creating a style in Dark](img/dark-modelos.webp)
 
-**O que sai no fim.** O filme final, as legendas em `.srt`, a miniatura e o envio agendado.
+**What you get at the end.** The final film, the captions in `.srt`, the thumbnail and the scheduled upload.
 
 ## ✂️ Editor
 
-**O que faz.** Um editor de linha do tempo dentro do Estúdio. Vem em todos os planos, sem limite de horas.
+**What it does.** A timeline editor inside the Studio. It comes in every plan, with no limit on hours.
 
-![O painel do Editor](docs/editor-painel.webp)
+![The Editor panel](docs/editor-painel.webp)
 
-**As páginas do Editor:** Painel, Projetos, Realizador, Cortes, Vozes, Biblioteca, Exportações e Uso.
+**The Editor pages:** Panel (Painel), Projects (Projetos), Director (Realizador), Cuts (Cortes), Voices (Vozes), Library (Biblioteca), Exports (Exportações) and Usage (Uso).
 
-### A linha do tempo
+### The timeline
 
-![A linha do tempo do Editor, com os modelos de título](docs/editor-linha-do-tempo.webp)
+![The Editor timeline, with the title templates](docs/editor-linha-do-tempo.webp)
 
-1. Abre ou cria um projeto em **Projetos**. Escolhes o formato (por exemplo 9:16).
-2. À esquerda tens o que podes pôr no vídeo: **Multimédia, Áudio, Texto, Legendas, Elementos, Efeitos, Transições e Filtros**.
-3. Arrastas para a linha do tempo, acertas nas propriedades à direita e vês o resultado ao centro.
-4. O botão **Assistente** ajuda a montar. No fim, **Exportar**.
+1. Open or create a project in **Projetos** (Projects). You choose the format (for example 9:16).
+2. On the left you have what you can put in the video: **Media, Audio, Text, Captions, Elements, Effects, Transitions and Filters**.
+3. You drag it onto the timeline, adjust the properties on the right and see the result in the centre.
+4. The **Assistente** (Assistant) button helps you put it together. At the end, **Exportar** (Export).
 
-### Modelos prontos
+### Ready-made templates
 
-Seis modelos que montam o vídeo num clique: **Reels/TikTok, Intro de YouTube, Promoção de produto, Antes e depois, Citação e Tutorial**. Depois trocas o fundo pelo teu vídeo e mudas os textos.
+Six templates that put the video together in one click: **Reels/TikTok, YouTube intro, Product promotion, Before and after, Quote and Tutorial**. Then you swap the background for your own video and change the texts.
 
-### Resultados
+### Results
 
-![O ecrã Resultados](docs/resultados.webp)
+![The Results screen](docs/resultados.webp)
 
-O antes e o depois de cada modelo pronto, lado a lado, com o tempo de montagem e os passos que farias à mão. Foram medidos por nós numa instância de teste, com vídeos de exemplo.
+The before and after of each ready-made template, side by side, with the assembly time and the steps you would do by hand. We measured them ourselves on a test instance, with example videos.
 
-### Realizador
+### Director (Realizador)
 
-![O Realizador](docs/editor-realizador.webp)
+![The Director](docs/editor-realizador.webp)
 
-Do pedido ao vídeo, em 4 passos:
+From request to video, in 4 steps:
 
-1. Escreves a ideia.
-2. Recebes o conceito, o guião e o storyboard por cenas.
-3. Mudas o que quiseres e aprovas.
-4. A voz, as imagens, a música e a montagem fazem-se sozinhas. Vês o vídeo no editor e exportas.
+1. You write the idea.
+2. You get the concept, the script and the storyboard by scenes.
+3. You change what you want and approve.
+4. The voice, the images, the music and the assembly happen by themselves. You watch the video in the editor and export.
 
-### Cortes
+### Cuts (Cortes)
 
-![Os Cortes](docs/editor-cortes.webp)
+![The Cuts](docs/editor-cortes.webp)
 
-Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóvel.
+It takes the best moments from a long video and leaves them ready for the phone.
 
-1. Cola o endereço de um vídeo, ou escolhe um ficheiro.
-2. Escolhe a língua das legendas.
-3. Carrega em **Criar cortes**.
+1. Paste the address of a video, or choose a file.
+2. Choose the language of the captions.
+3. Press **Criar cortes** (Create cuts).
 
-## Legendas e voz no teu PC
+## Captions and voice on your PC
 
-- **Legendas.** O Estúdio ouve a voz do vídeo e escreve as legendas com o tempo de cada palavra, em português, inglês e mais 13 línguas.
-- **Voz.** Escolhes a voz. As que dizem «no PC» são feitas no teu computador e, depois de descarregadas, funcionam sem Internet. As outras precisam de Internet: o texto da narração vai para o serviço que as faz.
-- **As legendas** não têm custo por uso e, depois de descarregadas, funcionam **sem Internet**.
-- **Só descarregam quando carregas no botão.** O Estúdio diz o tamanho antes (as legendas são 486 MB) e confere cada ficheiro antes de o guardar.
-- Com placa gráfica são mais rápidas; sem ela, correm no processador.
-- **Mais vozes** (desde a 1.9.7): cada uma só descarrega quando carregas no botão, e antes vês o tamanho e o tempo.
+- **Captions.** The Studio listens to the video's voice and writes the captions with the timing of each word, in Portuguese, English and 13 more languages.
+- **Voice.** You choose the voice. The ones marked «no PC» (on the PC) are made on your computer and, once downloaded, work without Internet. The others need Internet: the narration text goes to the service that makes them.
+- **The captions** have no per-use cost and, once downloaded, work **without Internet**.
+- **They only download when you press the button.** The Studio tells you the size first (the captions are 486 MB) and checks each file before saving it.
+- With a graphics card they are faster; without one, they run on the processor.
+- **More voices** (since 1.9.7): each one only downloads when you press the button, and before that you see the size and the time.
 
-## O assistente e a tua conta de IA
+## The assistant and your AI account
 
-- O assistente trabalha contigo dentro do Estúdio: ajuda a montar no Editor e responde no Início.
-- **Não tem limite do nosso lado**, porque usa a tua própria conta de IA.
-- Para o agente trabalhar contigo precisas de uma conta **Claude (Pro ou Max)**, paga à parte.
-- O que pedes ao assistente é tratado pelo serviço de IA da tua conta.
-- **Outro serviço de IA compatível** (desde a 1.9.7): endereço, chave e modelo, com «Testar ligação». A chave fica só no cofre do teu PC e só vai para o endereço onde a colaste; na Internet o endereço tem de começar por `https://`.
+- The assistant works with you inside the Studio: it helps you put things together in the Editor and answers on Home.
+- **It has no limit on our side**, because it uses your own AI account.
+- For the agent to work with you, you need a **Claude (Pro or Max)** account, paid separately.
+- What you ask the assistant is handled by your account's AI service.
+- **Another compatible AI service** (since 1.9.7): address, key and model, with «Testar ligação» (Test connection). The key stays only in your PC's vault and only goes to the address where you pasted it; on the Internet the address has to start with `https://`.
 
-## Publicar e canais
+## Publishing and channels
 
-![As Publicações](docs/publicacoes.webp)
+![Publications](docs/publicacoes.webp)
 
-- **Publicações** junta o **Calendário**, o **Histórico**, a **Meta** e os **Avisos no telemóvel**. Os vídeos ainda na fila arrastam-se para outro dia.
-- Para publicar num canal, tens primeiro de o **ligar** (o Estúdio avisa quando um canal ainda não está ligado ao YouTube).
-- Cada vídeo sai à hora que escolheste para o canal.
-- **Nada é publicado sem dizeres que sim.**
+- **Publicações** (Publications) brings together the **Calendário** (Calendar), the **Histórico** (History), the **Meta** (Goal) and the **Avisos no telemóvel** (Phone notices). Videos still in the queue can be dragged to another day.
+- To publish on a channel, you first have to **connect** it (the Studio warns you when a channel is not yet connected to YouTube).
+- Each video goes out at the time you chose for the channel.
+- **Nothing is published without you saying yes.**
 
-## Dinheiro
+## Money
 
-![A área Dinheiro](docs/dinheiro.webp)
+![The Money area](docs/dinheiro.webp)
 
-| Página | Para quê |
+| Page | What for |
 |---|---|
-| **Resumo** | Quanto ganhaste com os convites e o próximo passo. |
-| **Convida e ganha** | O teu link. Ganhas 40 % do primeiro pagamento de cada amigo que compre por ele, e o teu amigo tem 10 % de desconto. O link aparece depois de ativares uma key comprada na Whop. |
-| **Monetizar** | Formas de ganhar dinheiro com cada estúdio, passo a passo. |
-| **Desafios** | O desafio do mês. Ainda não começou. |
+| **Resumo** (Summary) | How much you earned from invites and the next step. |
+| **Convida e ganha** (Invite and earn) | Your link. You earn 40% of the first payment of each friend who buys through it, and your friend gets 10% off. The link appears after you activate a key bought on Whop. |
+| **Monetizar** (Monetise) | Ways to earn money with each studio, step by step. |
+| **Desafios** (Challenges) | The challenge of the month. It has not started yet. |
 
-![Convida e ganha no KCU Estúdio](img/convida.webp)
+![Invite and earn in KCU Estúdio](img/convida.webp)
 
-## Planos
+## Plans
 
-Há três planos. Os pagos são ao mês ou ao ano.
+There are three plans. The paid ones are monthly or yearly.
 
-| Plano | O que abre |
+| Plan | What it opens |
 |---|---|
-| **Grátis** | O Editor, o Pessoal e os Cortes (até 3 por vídeo). Sem key, sem cartão e sem prazo. |
-| **Criador** | Tudo o que o Grátis tem, mais Cortes sem limite, vozes avançadas, legendas noutras línguas, publicação agendada e o «Trabalho». |
-| **Completo** | Tudo: também o Dark, o Copy & Paste e todas as músicas, sons, capas, transições e estilos. |
+| **Free** | The Editor, Personal and Cuts (up to 3 per video). No key, no card and no time limit. |
+| **Creator (Criador)** | Everything Free has, plus unlimited Cuts, advanced voices, captions in other languages, scheduled publishing and «Trabalho» (Work). |
+| **Complete** | Everything: also Dark, Copy & Paste and all the music, sounds, covers, transitions and styles. |
 
-Para experimentares o Completo tens **12 horas de uso grátis**. O tempo só conta enquanto usas o Estúdio, e tens 14 dias para o gastar. Pede a key [na loja](https://whop.com/kcu-estudio-8e1c/).
+To try Complete you get **12 hours of free use**. The time only counts while you use the Studio, and you have 14 days to use it up. Ask for the key [in the shop](https://whop.com/kcu-estudio-8e1c/).
 
-Se um plano pago acabar, passas ao Grátis e o teu trabalho continua todo lá. Quem já tinha um plano fica com o preço e com o que tinha.
+If a paid plan ends, you go to Free and all your work is still there. People who already had a plan keep the price and what they had.
 
-Os preços mudam e por isso não estão aqui: vê a **[página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos)**, de onde segues para a compra.
+Prices change, so they are not listed here: see the **[KCU Estúdio page](https://lab.gguerreiro232.com/estudio/#precos)**, where you go on to buy.
 
-## Atualizações
+## Updates
 
-O Estúdio atualiza-se sozinho. Cada atualização vem assinada e é verificada antes de ser instalada. As novidades de cada versão aparecem no Início.
+The Studio updates itself. Each update is signed and is checked before it is installed. What is new in each version appears on Home.
 
-## Privacidade
+## Privacy
 
-- **Corre no teu PC.** O Estúdio abre no navegador, mas é o teu computador que faz o trabalho.
-- **As legendas e as vozes «no PC»** são feitas no teu computador e não saem dele. Se escolheres uma voz da Internet, o texto da narração vai para o serviço que a faz.
-- **Os projetos do Editor** ficam guardados no teu PC.
-- **Relatórios de erros** só são enviados se aceitares.
-- **O assistente** usa a tua conta de IA: o que lhe pedes é tratado por esse serviço.
-- **A key** é conferida pelo nosso servidor de licenças, que também entrega as atualizações.
+- **It runs on your PC.** The Studio opens in the browser, but it is your computer that does the work.
+- **Captions and voices marked «no PC» (on the PC)** are made on your computer and do not leave it. If you choose an Internet voice, the narration text goes to the service that makes it.
+- **Editor projects** are saved on your PC.
+- **Error reports** are only sent if you accept.
+- **The assistant** uses your AI account: what you ask it is handled by that service.
+- **The key** is checked by our licence server, which also delivers the updates.
 
-## Perguntas frequentes
+## Frequently asked questions
 
-**Funciona em Mac ou Linux?**
-Não. É para Windows 10 ou 11.
+**Does it work on Mac or Linux?**
+No. It is for Windows 10 or 11.
 
-**Quanto custa?**
-Há um plano Grátis. Os preços dos outros estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
+**How much does it cost?**
+There is a Free plan. The prices of the others are on the [KCU Estúdio page](https://lab.gguerreiro232.com/estudio/#precos).
 
-**Preciso de uma conta de IA?**
-Só para o assistente e o agente. As legendas são feitas no teu PC.
+**Do I need an AI account?**
+Only for the assistant and the agent. The captions are made on your PC.
 
-**Preciso de placa gráfica?**
-Não para as legendas e a voz: sem placa correm no processador, mais devagar.
+**Do I need a graphics card?**
+Not for captions and voice: without a card they run on the processor, more slowly.
 
-**Posso experimentar antes de pagar?**
-Sim. O plano Grátis não tem prazo, e o Completo tem 12 horas de uso grátis. Ver [Planos](#planos).
+**Can I try it before paying?**
+Yes. The Free plan has no time limit, and Complete has 12 hours of free use. See [Plans](#plans).
 
-**O Estúdio publica sozinho?**
-Só o que aprovaste, à hora que escolheste. Nada é publicado sem dizeres que sim.
+**Does the Studio publish by itself?**
+Only what you approved, at the time you chose. Nothing is published without you saying yes.
 
-**O código é aberto?**
-Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
+**Is the code open?**
+No. One part is open to the community: the [video styles](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
 
-## Quando algo não funciona
+## When something does not work
 
-| O que vês | O que fazer |
+| What you see | What to do |
 |---|---|
-| O Editor não abre à primeira | Na primeira vez demora uns minutos a preparar-se. Espera e carrega em «Tentar outra vez». |
-| A Linha do tempo do Dark está vazia | Só se preenche a partir da etapa «Legendas». Vê nas etapas do filme o que ainda falta. |
-| Um canal não deixa publicar | Ainda não está ligado. Carrega em «Ligar o canal». |
-| Uma ferramenta não responde | Em Conta & ligações › Ferramentas, verde = instalado e pronto; o resto diz o que falta ligar. |
-| Não sabes para que serve uma página | Carrega no **?** do canto. |
+| The Editor does not open the first time | The first time it takes a few minutes to get ready. Wait and press «Tentar outra vez» (Try again). |
+| The Dark Timeline is empty | It only fills in from the «Legendas» (Captions) step. Check the film's steps to see what is still missing. |
+| A channel will not let you publish | It is not connected yet. Press «Ligar o canal» (Connect the channel). |
+| A tool does not respond | In Conta & ligações › Ferramentas (Account & connections › Tools), green = installed and ready; the rest says what is left to connect. |
+| You do not know what a page is for | Press the **?** in the corner. |
 
-## Pedir ajuda
+## Getting help
 
-- 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze):** dúvidas e ajuda privada por ticket.
-- 🐞 **Um erro?** Abre uma [issue com o modelo «Erro»](https://github.com/KCU-Estudio/kcu-studio/issues/new/choose).
-- 💡 **Uma ideia?** Deixa-a nas [Discussions](https://github.com/orgs/KCUuLAB/discussions/categories/ideas).
+- 💬 **[KCU Estúdio Discord](https://discord.gg/PB48nVT9Ze):** questions and private help by ticket.
+- 🐞 **A bug?** Open an [issue with the «Erro» (Bug) template](https://github.com/KCU-Estudio/kcu-studio/issues/new/choose).
+- 💡 **An idea?** Leave it in the [Discussions](https://github.com/orgs/KCUuLAB/discussions/categories/ideas).
 
-## A chegar
+## Coming soon
 
-Em preparação, sem data:
+In preparation, no date:
 
-- **Criar a tua própria voz.**
-- **Desafios do mês.**
+- **Creating your own voice.**
+- **Challenges of the month.**
 
-## O que há de novo
+## What is new
 
-### Versão 1.9.9 (20/12/2026)
+### Version 1.9.9 (20 Dec 2026)
 
-- **Três planos em vez de cinco**, com um Grátis sem key e sem prazo. O Editor deixou de contar horas.
-- **«Diz ao agente o que queres»:** escreves por palavras tuas, ele mostra o que percebeu e só começa quando disseres «É isto».
-- **Voz nova:** escolhes a voz do agente e a das narrações. Números, datas e preços são lidos como se dizem.
-- **Dark, Estilos:** mais de 1300 vídeos feitos com IA, cada um com o seu prompt.
-- **O «Trabalho» e a Aparência refeitos**, e podes guardar os teus próprios temas.
-- **Convidar vale mais:** 2 horas por cada amigo que experimente, até 5 amigos.
-- **Computadores acabados de formatar:** o primeiro vídeo do Pessoal e a exportação do Editor já funcionam sem instalares mais nada.
+- **Three plans instead of five**, with a Free plan with no key and no time limit. The Editor no longer counts hours.
+- **«Diz ao agente o que queres» (Tell the agent what you want):** you write in your own words, it shows what it understood and only starts when you say «É isto» (That's it).
+- **New voice:** you choose the agent's voice and the narration voices. Numbers, dates and prices are read the way people say them.
+- **Dark, Styles:** more than 1300 videos made with AI, each with its own prompt.
+- **«Trabalho» (Work) and Appearance redone**, and you can save your own themes.
+- **Inviting is worth more:** 2 hours for each friend who tries it, up to 5 friends.
+- **Freshly formatted computers:** the first Personal video and the Editor export now work without you installing anything else.
 
-### Versão 1.9.8 (15/12/2026)
+### Version 1.9.8 (15 Dec 2026)
 
-- **Letra nova** nos títulos, botões e menus: mais limpa e mais fácil de ler, no tema claro, no escuro e no telemóvel.
-- **Catálogo de estilos mais leve:** cada cartão mostra o próprio vídeo, e as ferramentas aparecem com as iniciais.
-- **Instalação e atualizações mais pequenas** e mais rápidas de descarregar.
-- Pequenas correções de segurança e de desempenho.
+- **New typeface** in titles, buttons and menus: cleaner and easier to read, in the light theme, the dark theme and on the phone.
+- **Lighter style catalogue:** each card shows its own video, and the tools appear with their initials.
+- **Smaller installation and updates**, and faster to download.
+- Small security and performance fixes.
 
-### Versão 1.9.7 (15/12/2026)
+### Version 1.9.7 (15 Dec 2026)
 
-- **Ecrã «Trabalho»:** um palco por canal, onde vês quem está a fazer cada vídeo, quem está à tua espera e quando um vídeo fica pronto.
-- **Percurso guiado** no Dark e no Realizador, com o «Resumo do plano» sempre à vista (ideia, duração, estilo, voz, língua e tempo previsto).
-- **«Fazer noutra língua»:** o mesmo vídeo em português do Brasil, inglês ou espanhol, só com guião, voz e legendas novos.
-- **Mais vozes no teu PC**, sem Internet depois de ativares (antes de descarregar dizemos o tamanho e o tempo).
-- **Diagnóstico do PC** em Conta › Ferramentas: diz se o teu PC é recomendado, chega ou é fraco, e liga o Modo leve com um botão.
-- **Outro serviço de IA compatível** (endereço, chave e modelo), com «Testar ligação». A chave fica só no cofre do teu PC e só vai para o endereço onde a colaste; na Internet o endereço tem de ser `https://`.
-- **«Pesquisar factos»** antes do guião, com as fontes à vista: o guião só usa as que aprovares.
-- **Ajuda em cada ecrã:** a caixa «O que este ecrã faz» e o «?» na barra de lado.
+- **«Trabalho» (Work) screen:** one stage per channel, where you see who is making each video, who is waiting for you and when a video is ready.
+- **Guided path** in Dark and in the Director, with the «Resumo do plano» (Plan summary) always in view (idea, length, style, voice, language and estimated time).
+- **«Fazer noutra língua» (Make it in another language):** the same video in Brazilian Portuguese, English or Spanish, with only a new script, voice and captions.
+- **More voices on your PC**, with no Internet after you activate them (before downloading we tell you the size and the time).
+- **PC diagnostics** in Conta › Ferramentas (Account › Tools): it tells you whether your PC is recommended, enough or weak, and turns on Light mode with a button.
+- **Another compatible AI service** (address, key and model), with «Testar ligação» (Test connection). The key stays only in your PC's vault and only goes to the address where you pasted it; on the Internet the address has to be `https://`.
+- **«Pesquisar factos» (Research facts)** before the script, with the sources in view: the script only uses the ones you approve.
+- **Help on every screen:** the «O que este ecrã faz» (What this screen does) box and the «?» in the side bar.
 
-### Versão 1.9.6 (14/12/2026)
+### Version 1.9.6 (14 Dec 2026)
 
-- **Preços novos, mais baixos, também dentro do Estúdio:** os ecrãs dos planos e a assinatura do Editor mostram os mesmos preços da [página](https://lab.gguerreiro232.com/estudio/#precos).
+- **New, lower prices, also inside the Studio:** the plan screens and the Editor subscription show the same prices as the [page](https://lab.gguerreiro232.com/estudio/#precos).
 
-### Versão 1.9.5
+### Version 1.9.5
 
-- **Foco no vídeo:** o Editor é o centro de tudo, com uma imagem nova, dourada.
-- **Modelos prontos num clique** e o ecrã **Resultados**.
-- **Legendas e voz no teu PC.**
-- **O Editor passa a contar horas.**
-- **Dinheiro › Monetizar:** catálogo por estúdio.
+- **Focus on video:** the Editor is the centre of everything, with a new, golden look.
+- **Ready-made templates in one click** and the **Results** screen.
+- **Captions and voice on your PC.**
+- **The Editor now counts hours.**
+- **Money › Monetise:** a catalogue by studio.
 
-### Versão 1.9
+### Version 1.9
 
-- **Uma só barra para tudo:** os separadores de cada estúdio passaram para a barra da esquerda.
-- **Telemóvel e tablet arrumados.**
-- **Atividade em tempo real**, com barra e o tempo que falta.
-- **Relatórios de erros com o teu sim.**
-- **Estilos da comunidade**, com o nome de quem os fez. [Cria o teu](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
+- **One bar for everything:** each studio's tabs moved to the left bar.
+- **Phone and tablet tidied up.**
+- **Real-time activity**, with a bar and the time left.
+- **Error reports with your yes.**
+- **Community styles**, with the name of whoever made them. [Create yours](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
 
-## 💬 Comunidade
+## 💬 Community
 
 | | |
 |---|---|
-| 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)** | Conversa, tira dúvidas e pede ajuda privada por ticket. |
-| 🛒 **[KCU Estúdio na Whop](https://whop.com/kcu-estudio-8e1c/)** | Planos, novidades e a tua chave. |
-| 📸 **[Instagram @kcuu.lab](https://www.instagram.com/kcuu.lab/)** | As novidades saem primeiro aqui. |
-| 🏠 **[KCU Estúdio no GitHub](https://github.com/KCU-Estudio)** | A organização do produto. |
-| 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
-| ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
-| 🧩 **[Comunidade de estilos](https://github.com/KCU-Estudio/kcu-estudio-comunidade)** | Cria estilos de vídeo para o Estúdio, com o teu nome nos créditos. |
+| 💬 **[KCU Estúdio Discord](https://discord.gg/PB48nVT9Ze)** | Chat, ask questions and get private help by ticket. |
+| 🛒 **[KCU Estúdio on Whop](https://whop.com/kcu-estudio-8e1c/)** | Plans, news and your key. |
+| 📸 **[Instagram @kcuu.lab](https://www.instagram.com/kcuu.lab/)** | The news comes out here first. |
+| 🏠 **[KCU Estúdio on GitHub](https://github.com/KCU-Estudio)** | The product's organisation. |
+| 💡 **[Ideas on GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Suggest improvements: the good ones go in, with your name. |
+| ▶️ **[KCU Lab on YouTube](https://www.youtube.com/@KCUuLab)** | Full videos, from start to finish, with no cuts. |
+| 🧩 **[Style community](https://github.com/KCU-Estudio/kcu-estudio-comunidade)** | Create video styles for the Studio, with your name in the credits. |
 
-Gostas do que estamos a fazer? Deixa uma ⭐ neste repositório. Ajuda outras pessoas a encontrar o Estúdio.
+Do you like what we are doing? Leave a ⭐ on this repository. It helps other people find the Studio.
 
-## Licença e marca
+## Licence and brand
 
-O KCU Estúdio **não é código aberto**: aqui estão só a apresentação e o instalador. O nome KCU, os logótipos e todas as imagens desta página (os prints do Estúdio incluídos) são do KCU Lab, com **todos os direitos reservados**. Não podem ser copiados nem usados noutros produtos, páginas ou anúncios. Ver [MARCA.md](MARCA.md).
+The KCU Estúdio code is **not open**: only the presentation and the installer are here. The KCU name, the logos and all the images on this page (the Studio screenshots included) belong to KCU Lab, with **all rights reserved**. They cannot be copied or used in other products, pages or ads. See [MARCA.md](MARCA.md).
 
 <div align="right">
 
@@ -466,7 +466,7 @@ O KCU Estúdio **não é código aberto**: aqui estão só a apresentação e o 
 </div>
 
 [voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
-[discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[discord]: https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
 [discord-link]: https://discord.gg/PB48nVT9Ze
 [instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
 [instagram-link]: https://www.instagram.com/kcuu.lab/
@@ -474,5 +474,5 @@ O KCU Estúdio **não é código aberto**: aqui estão só a apresentação e o 
 [youtube-link]: https://www.youtube.com/@KCUuLab
 [loja]: https://img.shields.io/badge/Loja-Whop-FA4616?style=flat-square&labelColor=black
 [loja-link]: https://whop.com/kcu-services/
-[licenca]: https://img.shields.io/badge/licença-PolyForm_NC_1.0-E2B04A?style=flat-square&labelColor=black
-[commit]: https://img.shields.io/github/last-commit/KCU-Estudio/kcu-studio?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
+[licenca]: https://img.shields.io/badge/licence-PolyForm_NC_1.0-E2B04A?style=flat-square&labelColor=black
+[commit]: https://img.shields.io/github/last-commit/KCU-Estudio/kcu-studio?style=flat-square&labelColor=black&color=E2B04A&label=updated

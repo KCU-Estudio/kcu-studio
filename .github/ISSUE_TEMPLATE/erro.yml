@@ -1,7 +1,7 @@
 name: "🐞 Erro"
 description: Algo no KCU Estúdio não funciona como devia.
 title: "[Erro] "
-labels: ["erro"]
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
