@@ -12,7 +12,7 @@
 
 </div>
 
-> Questa è la versione breve. La guida completa è in [inglese](README.md) e in [portoghese](README.pt-PT.md). L'app è in portoghese europeo.
+> Questa è la versione breve. La guida completa è in [inglese](README.md) e in [portoghese](README.pt-PT.md). L'app è in 10 lingue, tra cui inglese, spagnolo e francese; non è disponibile in italiano.
 
 **[🌐 Sito web](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Vedi i piani](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Programma di installazione](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
@@ -33,16 +33,16 @@ Un'applicazione per Windows che porta un video dall'idea al file pronto da pubbl
 
 | | |
 |---|---|
-| **Sistema** | Windows 10 o 11. Non c'è una versione per Mac o Linux. |
-| **Disco** | 10 GB liberi. Il programma di installazione pesa 0,3 MB e scarica circa 1 GB. |
+| **Sistema** | Windows 11. Non c'è una versione per Mac o Linux. |
+| **Disco** | 10 GB liberi. Il programma di installazione pesa 0,5 MB e scarica circa 1 GB. |
 | **Scheda grafica** | Facoltativa: con una scheda i sottotitoli e le voci sono più veloci. |
-| **Account IA** | Solo per l'assistente e l'agente: il tuo account Claude (Pro o Max), pagato a parte. |
+| **Account IA** | L'agente ha bisogno di una tua chiave IA; quella di Gemini ha una versione gratuita. L'assistente dell'Editor e alcune funzioni, come creare musica, richiedono un account Claude a pagamento (Pro o Max). Niente di questo è incluso nel prezzo. |
 
 ## Installare
 
 1. Scarica `KCU-Estudio-Instalar.exe` dall'[ultima versione](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
 2. Avvialo. Lascia vuota la chiave di attivazione per usare il piano gratuito.
-3. KCU Estúdio si apre nel tuo browser e gira sul tuo PC. Da lì in poi si aggiorna da solo.
+3. KCU Estúdio si apre nel tuo browser e gira sul tuo PC. Con una chiave, da lì in poi si aggiorna da solo. Con il piano gratuito, scarica di nuovo il programma di installazione e installa sopra: il tuo lavoro resta.
 
 ## Piani
 

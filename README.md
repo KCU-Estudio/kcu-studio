@@ -10,7 +10,7 @@
 
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![See the plans](https://img.shields.io/badge/See_the_plans-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Version **1.9.9** (20 Dec 2026) · Windows 10 or 11 · beta · free plan, no card
+Version **1.9.10** (22 Dec 2026) · Windows 11 · 10 languages · beta · free plan, no card
 
 [Guide](docs/guide.md) · [What is new](CHANGELOG.md) · [Website](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -47,7 +47,7 @@ Version **1.9.9** (20 Dec 2026) · Windows 10 or 11 · beta · free plan, no car
   </tr>
 </table>
 
-It also has **Cortes** (clips from a long video), **Realizador** (from an idea to a storyboard and a video), voices, a publishing calendar and an assistant that uses your own AI account. Everything is in the [guide](docs/guide.md).
+It also has **Clips** (the best of a long video), **Director** (from an idea to a storyboard and a video), voices, a publishing calendar and an assistant and an agent that use your own AI account. Everything is in the [guide](docs/guide.md).
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/clips-static.webp"><img src="docs/clips.webp" width="640" alt="The same recording: raw, and edited with two of the app's styles"></picture><br/><sub>The same recording: raw, and edited with two of the app's styles.</sub></p>
 
@@ -55,7 +55,7 @@ It also has **Cortes** (clips from a long video), **Realizador** (from an idea t
 
 1. Download `KCU-Estudio-Instalar.exe` from the [latest release](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
 2. Run it. Leave the activation key blank to use the free plan, or paste yours.
-3. The Studio opens in your browser, running on your own PC. It updates itself from then on.
+3. The Studio opens in your browser, running on your own PC. With a key, it updates itself from then on. On the Free plan, download the installer again and install over the top: your work stays.
 
 First time? [See the first launch](docs/guide.md#the-first-launch).
 
@@ -63,19 +63,20 @@ First time? [See the first launch](docs/guide.md#the-first-launch).
 
 | | |
 |---|---|
-| **System** | Windows 10 or 11. There is no version for Mac or Linux. |
+| **System** | Windows 11. There is no version for Mac or Linux. |
 | **An activation key** | Only for the paid plans and for the 12 free hours of Complete (Completo). The Free (Grátis) plan does not ask for a key or a card. |
 | **Graphics card** | Not required for captions and voice: with a card they are faster, without one they run on the processor, more slowly. |
-| **Disk space** | Count on 10 GB free. The installer is 0.3 MB and downloads about 1 GB. Captions on the PC are another 486 MB, and only when you press the button. |
-| **AI account** | Only for the assistant and the agent: a Claude account (Pro or Max), paid separately. |
-| **Internet** | To install, activate the key, research channels, publish and talk to the assistant. Captions and the voices marked "on the PC" («no PC») work without Internet once downloaded. |
+| **Disk space** | Count on 10 GB free. The installer is 0.5 MB and downloads about 1 GB. Captions on the PC are another 486 MB, and only when you press the button. |
+| **App language** | Portuguese (Portugal and Brazil), English, Spanish, French, German, Chinese, Hindi, Arabic, Japanese or Russian. |
+| **AI account** | The agent needs an AI key of your own: the Gemini one has a free version. The Editor assistant and some features, such as creating music, need a paid Claude account (Pro or Max). Neither is included in the price. Editing by hand needs none. |
+| **Internet** | To install, activate the key, research channels, publish and talk to the agent. Captions and the voices marked "on the PC" work without Internet once downloaded. |
 
 ## Plans
 
 | Plan | What it opens |
 |---|---|
-| **Free (Grátis)** | The Editor, Pessoal (Personal) and Cortes (up to 3 clips per video). No activation key, no card and no time limit. |
-| **Creator (Criador)** | Everything Free has, plus unlimited Cortes, advanced voices, captions in other languages, scheduled publishing and «Trabalho» (Work). |
+| **Free (Grátis)** | The Editor, Personal and Clips (up to 3 per video). No activation key, no card and no time limit. |
+| **Creator (Criador)** | Everything Free has, plus unlimited Clips, advanced voices, captions in other languages, scheduled publishing and Team (Trabalho). |
 | **Complete (Completo)** | Everything: also Dark, Copy & Paste and all the music, sounds, covers, transitions and styles. |
 
 **Try Complete (Completo) before you pay:** you get **12 hours of use**, free. The time only counts while you use the Studio and you have **14 days** to spend it. Unlike the Free plan, this trial needs an activation key, which costs nothing [in the shop](https://whop.com/kcu-estudio-8e1c/).
@@ -85,22 +86,22 @@ If a paid plan ends, you go back to Free and all your work is still there. Price
 ## Privacy
 
 - **It runs on your PC.** The Studio opens in the browser, but it is your computer that does the work.
-- **Captions and voices marked «no PC» (on the PC)** are made on your computer and do not leave it. If you choose an Internet voice, the narration text goes to the service that makes it.
+- **Captions and voices marked "on the PC"** are made on your computer and do not leave it. If you choose an Internet voice, the narration text goes to the service that makes it.
 - **Editor projects** are saved on your PC.
 - **Error reports** are only sent if you accept.
-- **The assistant** uses your AI account: what you ask it is handled by that service.
-- **The key** is checked by our licence server, which also delivers the updates.
+- **The agent and the assistant** use your own AI account: what you ask them is handled by that service.
+- **The key** is checked by our licence server, which also delivers the updates. Everything that leaves your PC is in the [privacy policy](https://lab.gguerreiro232.com/estudio/privacidade.html).
 
 ## Frequently asked questions
 
 **Does it work on Mac or Linux?**
-No. It is for Windows 10 or 11.
+No. It is for Windows 11.
 
 **How much does it cost?**
 There is a Free plan. The prices of the others are on the [KCU Estúdio page](https://lab.gguerreiro232.com/estudio/#precos).
 
 **Do I need an AI account?**
-Only for the assistant and the agent. The captions are made on your PC.
+The agent needs an AI key of your own: the Gemini one has a free version. The Editor assistant and some features, such as creating music, need a paid Claude account (Pro or Max). Neither is included in the price. Editing by hand needs none. The captions are made on your PC.
 
 **Do I need a graphics card?**
 Not for captions and voice: without a card they run on the processor, more slowly.
@@ -116,15 +117,15 @@ No. One part is open to the community: the [video styles](https://github.com/KCU
 
 ## What is new
 
-### Version 1.9.9 (20 Dec 2026)
+### Version 1.9.10 (22 Dec 2026)
 
-- **Three plans instead of five**, with a Free plan with no key and no time limit. The Editor no longer counts hours.
-- **«Diz ao agente o que queres» (Tell the agent what you want):** you write in your own words, it shows what it understood and only starts when you say «É isto» (That's it).
-- **New voice:** you choose the agent's voice and the narration voices. Numbers, dates and prices are read the way people say them.
-- **Dark, Styles:** more than 1300 videos made with AI, each with its own prompt.
-- **«Trabalho» (Work) and Appearance redone**, and you can save your own themes.
-- **Inviting is worth more:** 2 hours for each friend who tries it, up to 5 friends.
-- **Freshly formatted computers:** the first Personal video and the Editor export now work without you installing anything else.
+- **The Studio speaks your language:** Portuguese (Portugal and Brazil), English, Spanish, French, German, Chinese, Hindi, Arabic, Japanese and Russian. Choose it in **Account & links › Appearance**.
+- **Prepare for the world**, in the Editor: chapters, titles, descriptions, captions and dubbing of your video in other languages. You review and approve: nothing is published without your yes.
+- **Create music**, in the Editor: describe the mood and the length and you get an original instrumental piece. Then change instruments and volumes as many times as you like. It uses your Claude account.
+- **Speech pace**, in the Editor: do you talk fast? It slows down only where you rush, in your own voice. You listen to before and after and choose what stays.
+- **Check the video** shows what is worth fixing before you export, and **Versions of this video** lets you compare and go back.
+- **Prepare delivery** gathers the video's files with the right names, ready to send to the client.
+- **Project for another editor (in testing)** takes the timeline and the captions so you can carry on in Premiere or DaVinci Resolve. Titles and effects are left out.
 
 Earlier versions are in the [changelog](CHANGELOG.md).
 

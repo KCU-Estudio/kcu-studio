@@ -12,7 +12,7 @@
 
 </div>
 
-> Ceci est la version courte. Le guide complet est en [anglais](README.md) et en [portugais](README.pt-PT.md). L'application est en portugais du Portugal.
+> Ceci est la version courte. Le guide complet est en [anglais](README.md) et en [portugais](README.pt-PT.md). L'application existe en français et dans 9 autres langues.
 
 **[🌐 Site web](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Voir les offres](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Installateur](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
@@ -33,16 +33,16 @@ Une application Windows qui mène une vidéo de l'idée au fichier prêt à publ
 
 | | |
 |---|---|
-| **Système** | Windows 10 ou 11. Il n'y a pas de version Mac ni Linux. |
-| **Disque** | 10 Go libres. L'installateur pèse 0,3 Mo et télécharge environ 1 Go. |
+| **Système** | Windows 11. Il n'y a pas de version Mac ni Linux. |
+| **Disque** | 10 Go libres. L'installateur pèse 0,5 Mo et télécharge environ 1 Go. |
 | **Carte graphique** | Facultative : avec elle, les sous-titres et les voix sont plus rapides. |
-| **Compte IA** | Seulement pour l'assistant et l'agent : ton propre compte Claude (Pro ou Max), payé à part. |
+| **Compte IA** | L'agent a besoin de ta propre clé d'IA ; celle de Gemini a une version gratuite. L'assistant de l'Editor et certaines fonctions, comme créer de la musique, demandent un compte Claude payant (Pro ou Max). Rien de cela n'est inclus dans le prix. |
 
 ## Installer
 
 1. Télécharge `KCU-Estudio-Instalar.exe` depuis la [dernière version](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
 2. Lance-le. Laisse la clé d'activation vide pour utiliser l'offre gratuite.
-3. KCU Estúdio s'ouvre dans ton navigateur et tourne sur ton propre PC. Ensuite, il se met à jour tout seul.
+3. KCU Estúdio s'ouvre dans ton navigateur et tourne sur ton propre PC. Avec une clé, il se met ensuite à jour tout seul. Avec l'offre gratuite, télécharge à nouveau l'installateur et installe par-dessus : ton travail reste.
 
 ## Offres
 

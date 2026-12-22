@@ -2,7 +2,7 @@
 
 **English** · [Português (Portugal)](guia.md) · [Back to the main page](../README.md)
 
-What each part does and how to use it. The app is in Portuguese, so each button is shown with its real name and the meaning in brackets.
+What each part does and how to use it. The app speaks English and 9 other languages: choose yours in the installer or in **Account & links › Appearance › Language**. The names in Portuguese are here in case you use the app in that language.
 
 - [The first launch](#the-first-launch)
 - [Home (Início)](#home-início)
@@ -20,8 +20,8 @@ What each part does and how to use it. The app is in Portuguese, so each button 
 
 1. **Set up your Studio.** You say what videos you want to make and go straight into the right studio.
 2. **Error reports, notices and YouTube.** The same screen asks one step at a time. Nothing is sent unless you turn it on.
-3. **The AI account.** For the assistant to work with you, you need a Claude account (Pro or Max). Service keys are kept in **Conta & ligações › Chaves privadas** (Account & connections › Private keys).
-4. **The first video.** Home shows the «Para começar» (Getting started) block, with the studio steps to begin with.
+3. **The AI account.** The agent needs an AI key of your own; the Gemini one has a free version. The Editor assistant needs a paid Claude account (Pro or Max). Service keys are kept in **Conta & ligações › Chaves privadas** (Account & links › Private keys).
+4. **The first video.** Home shows the «Para começar» (To get started) block, with the studio steps to begin with.
 
 On every page there is a **?** in the corner: it explains what that page is for in three lines and gives a tip.
 
@@ -33,16 +33,16 @@ What you will find:
 
 - **Continuar** (Continue): the last job you worked on, at the top.
 - **Precisa de ti** (Needs you): what is waiting for your approval.
-- **Novidades do Estúdio** (Studio news): what changed in each version.
-- **Para começar** (Getting started): your first steps, one at a time, with the «Fazer agora» (Do it now) button.
+- **Novidades do Estúdio** (What's new in the Studio): what changed in each version.
+- **Para começar** (To get started): your first steps, one at a time, with the «Fazer agora» (Do it now) button.
 - **Os teus projetos** (Your projects): what you worked on last, in any studio.
 - **Procurar** (Search) (Ctrl K): type what you want to do and press Enter.
 - **Criar** (Create) (the «+» at the bottom): choose which studio the new video starts in.
-- **Trabalho** (Work): one stage per channel, where you see who is making each video, who is waiting for you and when a video is ready.
+- **Trabalho** (Team): one stage per channel, where you see who is making each video, who is waiting for you and when a video is ready.
 
-![The Trabalho (Work) screen, with the team on each stage](trabalho.webp)
+![The Trabalho (Team) screen, with the team on each stage](trabalho.webp)
 
-In the **Números dos canais** (Channel numbers) tab you have your channels and networks side by side, and in **Atividade e atalhos** (Activity and shortcuts) your week, your goal and your shortcuts.
+In the **Números dos canais** (Channel numbers) tab you have your channels and networks side by side, and in **Atividade e atalhos** (Activity) your week, your goal and your shortcuts.
 
 ![Channel numbers](numeros-dos-canais.webp)
 
@@ -142,7 +142,7 @@ On each film's bar, each stripe is a step: **gold** = done with proof, **light g
 | **Fila** (Queue) | The films, the **Linha do tempo** (Timeline) (voice, captions, scenes, cards, highlights and transitions on tracks) and **Fotos e material** (Photos and material). |
 | **Pesquisa** (Research) | Videos that exploded on small, faceless channels: proof that the idea is strong. |
 | **Estilos** (Styles) | More than 1300 videos made with AI, each with its own prompt, and the Dark recipes for long video (16:9) and Shorts (9:16). You can also teach a style with an example video. |
-| **Canal e estratégia** (Channel and strategy) | Channel analysis with a score from 0 to 10 on each part, cloning what works on a reference channel and the step by step to the first video. |
+| **Canal e estratégia** (Strategy) | Channel analysis with a score from 0 to 10 on each part, cloning what works on a reference channel and the step by step to the first video. |
 
 ![Dark channel research](dark-pesquisa.webp)
 
@@ -158,7 +158,7 @@ You can also create a style of your own, from a video you like or with the agent
 
 ![The Editor panel](editor-painel.webp)
 
-**The Editor pages:** Panel (Painel), Projects (Projetos), Director (Realizador), Cuts (Cortes), Voices (Vozes), Library (Biblioteca), Exports (Exportações) and Usage (Uso).
+**The Editor pages:** Dashboard (Painel), Projects (Projetos), Director (Realizador), Clips (Cortes), Voices (Vozes), Library (Biblioteca), Exports (Exportações) and Usage (Uso).
 
 ### The timeline
 
@@ -172,6 +172,14 @@ You can also create a style of your own, from a video you like or with the agent
 ### Ready-made templates
 
 Six templates that put the video together in one click: **Reels/TikTok, YouTube intro, Product promotion, Before and after, Quote and Tutorial**. Then you swap the background for your own video and change the texts.
+
+### New in 1.9.10
+
+- **Prepare for the world** (Preparar para o mundo): choose the languages and get chapters, titles, descriptions, captions and dubbing to review and approve.
+- **Audio › Create music** (Áudio › Criar música): describe the mood and choose from 15 seconds to 3 minutes. Instrumental only, and it uses your Claude account.
+- **Speech pace** (Ritmo da fala): slows down only where you talk fast. You listen to before and after.
+- **Check the video** (Verificar o vídeo) and **Versions of this video** (Versões deste vídeo): see what is worth fixing and compare versions before you export.
+- **Prepare delivery** (Preparar entrega) and **Project for another editor (in testing)**, next to Export: gather the files with the right names, or carry on in Premiere or DaVinci Resolve. Titles, transitions and effects are left out.
 
 ### Results
 
@@ -190,15 +198,15 @@ From request to video, in 4 steps:
 3. You change what you want and approve.
 4. The voice, the images, the music and the assembly happen by themselves. You watch the video in the editor and export.
 
-### Cuts (Cortes)
+### Clips (Cortes)
 
-![The Cuts](editor-cortes.webp)
+![The Clips](editor-cortes.webp)
 
 It takes the best moments from a long video and leaves them ready for the phone.
 
 1. Paste the address of a video, or choose a file.
 2. Choose the language of the captions.
-3. Press **Criar cortes** (Create cuts).
+3. Press **Criar cortes** (Create clips).
 
 ## Captions and voice on your PC
 
@@ -213,15 +221,17 @@ It takes the best moments from a long video and leaves them ready for the phone.
 
 - The assistant works with you inside the Studio: it helps you put things together in the Editor and answers on Home.
 - **It has no limit on our side**, because it uses your own AI account.
-- For the agent to work with you, you need a **Claude (Pro or Max)** account, paid separately.
-- What you ask the assistant is handled by your account's AI service.
+- **The agent** needs an AI key of your own. The Gemini one has a free version: create it in Google AI Studio and paste it in **Account & links › Private keys**. If you have Ollama on the PC, that works too, with no key.
+- **The Editor assistant** and some features, such as creating music, need a **paid Claude account (Pro or Max)**.
+- None of these accounts is included in the Studio's price.
+- What you ask is handled by your account's AI service.
 - **Another compatible AI service** (since 1.9.7): address, key and model, with «Testar ligação» (Test connection). The key stays only in your PC's vault and only goes to the address where you pasted it; on the Internet the address has to start with `https://`.
 
 ## Publishing and channels
 
-![Publications](publicacoes.webp)
+![Posts](publicacoes.webp)
 
-- **Publicações** (Publications) brings together the **Calendário** (Calendar), the **Histórico** (History), the **Meta** (Goal) and the **Avisos no telemóvel** (Phone notices). Videos still in the queue can be dragged to another day.
+- **Publicações** (Posts) brings together the **Calendário** (Calendar), the **Histórico** (History), the **Meta** (Goal) and the **Avisos no telemóvel** (Phone alerts). Videos still in the queue can be dragged to another day.
 - To publish on a channel, you first have to **connect** it (the Studio warns you when a channel is not yet connected to YouTube).
 - Each video goes out at the time you chose for the channel.
 - **Nothing is published without you saying yes.**
@@ -232,7 +242,7 @@ It takes the best moments from a long video and leaves them ready for the phone.
 
 | Page | What for |
 |---|---|
-| **Resumo** (Summary) | How much you earned from invites and the next step. |
+| **Resumo** (Overview) | How much you earned from invites and the next step. |
 | **Convida e ganha** (Invite and earn) | Your link. You earn 40% of the first payment of each friend who buys through it, and your friend gets 10% off. The link appears after you activate a key bought on Whop. |
 | **Monetizar** (Monetise) | Ways to earn money with each studio, step by step. |
 | **Desafios** (Challenges) | The challenge of the month. It has not started yet. |
@@ -246,5 +256,7 @@ It takes the best moments from a long video and leaves them ready for the phone.
 | The Editor does not open the first time | The first time it takes a few minutes to get ready. Wait and press «Tentar outra vez» (Try again). |
 | The Dark Timeline is empty | It only fills in from the «Legendas» (Captions) step. Check the film's steps to see what is still missing. |
 | A channel will not let you publish | It is not connected yet. Press «Ligar o canal» (Connect the channel). |
-| A tool does not respond | In Conta & ligações › Ferramentas (Account & connections › Tools), green = installed and ready; the rest says what is left to connect. |
+| The agent does not respond | Check that you have an AI key in Account & links › Private keys. The Gemini one has a free version. |
+| A tool does not respond | In Conta & ligações › Ferramentas (Account & links › Tools), green = installed and ready; the rest says what is left to connect. |
 | You do not know what a page is for | Press the **?** in the corner. |
+| You have another question | Write it in **Help**, in your own words. It also works without Internet. |

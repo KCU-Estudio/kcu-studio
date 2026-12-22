@@ -18,9 +18,9 @@ O que cada parte faz e como se usa.
 
 ## A primeira abertura
 
-1. **Prepara o teu Estúdio.** Dizes que vídeos queres fazer e entras logo no estúdio certo.
+1. **Prepara o teu Estúdio.** A língua da app escolhe-se no instalador e muda-se em **Conta & ligações › Aparência › Língua**. Dizes que vídeos queres fazer e entras logo no estúdio certo.
 2. **Relatórios de erros, avisos e YouTube.** O mesmo ecrã pergunta um passo de cada vez. Nada é enviado sem o ligares.
-3. **A conta de IA.** Para o assistente trabalhar contigo precisas de uma conta Claude (Pro ou Max). As chaves de serviços guardam-se em **Conta & ligações › Chaves privadas**.
+3. **A conta de IA.** O agente precisa de uma chave de IA tua; a do Gemini tem uma versão grátis. O assistente do Editor precisa de uma conta Claude paga (Pro ou Max). As chaves de serviços guardam-se em **Conta & ligações › Chaves privadas**.
 4. **O primeiro vídeo.** O Início mostra o bloco «Para começar», com os passos do estúdio por onde começas.
 
 Em cada página há um **?** no canto: explica para que serve essa página em três linhas e dá uma dica.
@@ -173,6 +173,14 @@ Também crias um estilo teu, a partir de um vídeo de que gostas ou com o agente
 
 Seis modelos que montam o vídeo num clique: **Reels/TikTok, Intro de YouTube, Promoção de produto, Antes e depois, Citação e Tutorial**. Depois trocas o fundo pelo teu vídeo e mudas os textos.
 
+### O que há de novo na 1.9.10
+
+- **«Preparar para o mundo»:** escolhes as línguas e recebes capítulos, títulos, descrições, legendas e dobragem para rever e aprovar.
+- **«Áudio» › «Criar música»:** descreves o ambiente e escolhes de 15 segundos a 3 minutos. É só instrumental e usa a tua conta Claude.
+- **«Ritmo da fala»:** abranda só onde falas depressa. Ouves o antes e o depois.
+- **«Verificar o vídeo»** e **«Versões deste vídeo»:** vês o que convém corrigir e comparas versões antes de exportar.
+- **«Preparar entrega»** e **«Projeto para outro editor (em teste)»**, ao pé do «Exportar»: juntas os ficheiros com nomes certos ou continuas no Premiere ou no DaVinci Resolve. Títulos, transições e efeitos ficam de fora.
+
 ### Resultados
 
 ![O ecrã Resultados](resultados.webp)
@@ -213,8 +221,10 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 
 - O assistente trabalha contigo dentro do Estúdio: ajuda a montar no Editor e responde no Início.
 - **Não tem limite do nosso lado**, porque usa a tua própria conta de IA.
-- Para o agente trabalhar contigo precisas de uma conta **Claude (Pro ou Max)**, paga à parte.
-- O que pedes ao assistente é tratado pelo serviço de IA da tua conta.
+- **O agente** precisa de uma chave de IA tua. A do Gemini tem uma versão grátis: cria-a no Google AI Studio e cola-a em **Conta & ligações › Chaves privadas**. Se tens o Ollama no PC, também serve, sem chave.
+- **O assistente do Editor** e algumas funções, como criar música, precisam de uma conta **Claude paga (Pro ou Max)**.
+- Nenhuma destas contas está incluída no preço do Estúdio.
+- O que pedes é tratado pelo serviço de IA da tua conta.
 - **Outro serviço de IA compatível** (desde a 1.9.7): endereço, chave e modelo, com «Testar ligação». A chave fica só no cofre do teu PC e só vai para o endereço onde a colaste; na Internet o endereço tem de começar por `https://`.
 
 ## Publicar e canais
@@ -246,5 +256,7 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 | O Editor não abre à primeira | Na primeira vez demora uns minutos a preparar-se. Espera e carrega em «Tentar outra vez». |
 | A Linha do tempo do Dark está vazia | Só se preenche a partir da etapa «Legendas». Vê nas etapas do filme o que ainda falta. |
 | Um canal não deixa publicar | Ainda não está ligado. Carrega em «Ligar o canal». |
+| O agente não responde | Vê se tens uma chave de IA em Conta & ligações › Chaves privadas. A do Gemini tem uma versão grátis. |
 | Uma ferramenta não responde | Em Conta & ligações › Ferramentas, verde = instalado e pronto; o resto diz o que falta ligar. |
 | Não sabes para que serve uma página | Carrega no **?** do canto. |
+| Tens outra dúvida | Escreve-a na **Ajuda**, por palavras tuas. Funciona também sem Internet. |

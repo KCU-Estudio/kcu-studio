@@ -10,7 +10,7 @@
 
 [![Descarregar para Windows](https://img.shields.io/badge/Descarregar_para_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![Ver os planos](https://img.shields.io/badge/Ver_os_planos-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Versão **1.9.9** (20/12/2026) · Windows 10 ou 11 · beta · plano grátis, sem cartão
+Versão **1.9.10** (22/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
 
 [Guia](docs/guia.md) · [Novidades](CHANGELOG.pt-PT.md) · [Site](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -47,7 +47,7 @@ Versão **1.9.9** (20/12/2026) · Windows 10 ou 11 · beta · plano grátis, sem
   </tr>
 </table>
 
-Tem também os **Cortes** (o melhor de um vídeo longo), o **Realizador** (da ideia ao storyboard e ao vídeo), vozes, calendário de publicação e um assistente que usa a tua própria conta de IA. Está tudo no [guia](docs/guia.md).
+Tem também os **Cortes** (o melhor de um vídeo longo), o **Realizador** (da ideia ao storyboard e ao vídeo), vozes, calendário de publicação e um assistente e um agente que usam a tua própria conta de IA. Está tudo no [guia](docs/guia.md).
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/clips-static.webp"><img src="docs/clips.webp" width="640" alt="A mesma gravação: em bruto e editada com dois dos estilos da app"></picture><br/><sub>A mesma gravação: em bruto e editada com dois dos estilos da app.</sub></p>
 
@@ -55,7 +55,7 @@ Tem também os **Cortes** (o melhor de um vídeo longo), o **Realizador** (da id
 
 1. Descarrega `KCU-Estudio-Instalar.exe` da [última versão](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
 2. Corre-o. Deixa a chave de ativação em branco para usares o plano Grátis, ou cola a tua.
-3. O Estúdio abre no teu navegador, a correr no teu próprio PC. A partir daí atualiza-se sozinho.
+3. O Estúdio abre no teu navegador, a correr no teu próprio PC. Com uma chave, a partir daí atualiza-se sozinho. No plano Grátis, descarregas o instalador outra vez e instalas por cima: o teu trabalho fica.
 
 É a primeira vez? [Vê a primeira abertura](docs/guia.md#a-primeira-abertura).
 
@@ -63,12 +63,13 @@ Tem também os **Cortes** (o melhor de um vídeo longo), o **Realizador** (da id
 
 | | |
 |---|---|
-| **Sistema** | Windows 10 ou 11. Não há versão para Mac nem para Linux. |
+| **Sistema** | Windows 11. Não há versão para Mac nem para Linux. |
 | **Uma chave de ativação** | Só para os planos pagos e para as 12 horas grátis do Completo. O plano Grátis não pede chave nem cartão. |
 | **Placa gráfica** | Não é obrigatória para as legendas e a voz: com placa são mais rápidas, sem placa correm no processador, mais devagar. |
-| **Espaço em disco** | Conta com 10 GB livres. O instalador tem 0,3 MB e descarrega cerca de 1 GB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
-| **Conta de IA** | Só para o assistente e o agente: uma conta Claude (Pro ou Max), paga à parte. |
-| **Internet** | Para instalar, ativar a chave, pesquisar canais, publicar e falar com o assistente. As legendas e as vozes «no PC» funcionam sem Internet depois de descarregadas. |
+| **Espaço em disco** | Conta com 10 GB livres. O instalador tem 0,5 MB e descarrega cerca de 1 GB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
+| **Língua da app** | Português de Portugal ou do Brasil, inglês, espanhol, francês, alemão, chinês, hindi, árabe, japonês ou russo. |
+| **Conta de IA** | O agente precisa de uma chave de IA tua: a do Gemini tem uma versão grátis. O assistente do Editor e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nada disto está incluído no preço. Para editar à mão não precisas de nenhuma. |
+| **Internet** | Para instalar, ativar a chave, pesquisar canais, publicar e falar com o agente. As legendas e as vozes «no PC» funcionam sem Internet depois de descarregadas. |
 
 ## Planos
 
@@ -88,19 +89,19 @@ Se um plano pago acabar, voltas ao Grátis e o teu trabalho continua todo lá. O
 - **As legendas e as vozes «no PC»** são feitas no teu computador e não saem dele. Se escolheres uma voz da Internet, o texto da narração vai para o serviço que a faz.
 - **Os projetos do Editor** ficam guardados no teu PC.
 - **Relatórios de erros** só são enviados se aceitares.
-- **O assistente** usa a tua conta de IA: o que lhe pedes é tratado por esse serviço.
-- **A chave** é conferida pelo nosso servidor de licenças, que também entrega as atualizações.
+- **O agente e o assistente** usam a tua conta de IA: o que lhes pedes é tratado por esse serviço.
+- **A chave** é conferida pelo nosso servidor de licenças, que também entrega as atualizações. Tudo o que sai do teu PC está na [política de privacidade](https://lab.gguerreiro232.com/estudio/privacidade.html).
 
 ## Perguntas frequentes
 
 **Funciona em Mac ou Linux?**
-Não. É para Windows 10 ou 11.
+Não. É para Windows 11.
 
 **Quanto custa?**
 Há um plano Grátis. Os preços dos outros estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
 
 **Preciso de uma conta de IA?**
-Só para o assistente e o agente. As legendas são feitas no teu PC.
+O agente precisa de uma chave de IA tua: a do Gemini tem uma versão grátis. O assistente do Editor e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nada disto está incluído no preço. Para editar à mão não precisas de nenhuma. As legendas são feitas no teu PC.
 
 **Preciso de placa gráfica?**
 Não para as legendas e a voz: sem placa correm no processador, mais devagar.
@@ -116,15 +117,15 @@ Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.
 
 ## O que há de novo
 
-### Versão 1.9.9 (20/12/2026)
+### Versão 1.9.10 (22/12/2026)
 
-- **Três planos em vez de cinco**, com um Grátis sem chave e sem prazo. O Editor deixou de contar horas.
-- **«Diz ao agente o que queres»:** escreves por palavras tuas, ele mostra o que percebeu e só começa quando disseres «É isto».
-- **Voz nova:** escolhes a voz do agente e a das narrações. Números, datas e preços são lidos como se dizem.
-- **Dark, Estilos:** mais de 1300 vídeos feitos com IA, cada um com o seu prompt.
-- **O «Trabalho» e a Aparência refeitos**, e podes guardar os teus próprios temas.
-- **Convidar vale mais:** 2 horas por cada amigo que experimente, até 5 amigos.
-- **Computadores acabados de formatar:** o primeiro vídeo do Pessoal e a exportação do Editor já funcionam sem instalares mais nada.
+- **O Estúdio fala a tua língua:** português de Portugal e do Brasil, inglês, espanhol, francês, alemão, chinês, hindi, árabe, japonês e russo. Escolhes em **Conta & ligações › Aparência**.
+- **«Preparar para o mundo»**, no Editor: capítulos, títulos, descrições, legendas e dobragem do teu vídeo noutras línguas. Tu revês e aprovas: nada se publica sem o teu sim.
+- **«Criar música»**, no Editor: descreves o ambiente e a duração e ficas com uma música original, só instrumental. Depois trocas instrumentos e volumes as vezes que quiseres. Usa a tua conta Claude.
+- **«Ritmo da fala»**, no Editor: falas depressa? Abranda só onde aceleras, com a tua própria voz. Ouves o antes e o depois e escolhes o que fica.
+- **«Verificar o vídeo»** mostra o que convém corrigir antes de exportares, e **«Versões deste vídeo»** deixa-te comparar e voltar atrás.
+- **«Preparar entrega»** junta os ficheiros do vídeo com nomes certos, prontos a enviar ao cliente.
+- **«Projeto para outro editor (em teste)»** leva a linha do tempo e as legendas para continuares no Premiere ou no DaVinci Resolve. Títulos e efeitos ficam de fora.
 
 As versões anteriores estão nas [novidades](CHANGELOG.pt-PT.md).
 

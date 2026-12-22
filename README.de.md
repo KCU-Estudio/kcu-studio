@@ -12,7 +12,7 @@
 
 </div>
 
-> Das ist die Kurzfassung. Die vollständige Anleitung gibt es auf [Englisch](README.md) und [Portugiesisch](README.pt-PT.md). Die App selbst ist auf europäischem Portugiesisch.
+> Das ist die Kurzfassung. Die vollständige Anleitung gibt es auf [Englisch](README.md) und [Portugiesisch](README.pt-PT.md). Die App gibt es auf Deutsch und in 9 weiteren Sprachen.
 
 **[🌐 Website](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Tarife ansehen](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Installationsprogramm](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
@@ -33,16 +33,16 @@ Eine Windows-Anwendung, die ein Video von der Idee bis zur fertigen Datei bringt
 
 | | |
 |---|---|
-| **System** | Windows 10 oder 11. Es gibt keine Version für Mac oder Linux. |
-| **Speicherplatz** | 10 GB frei. Das Installationsprogramm hat 0,3 MB und lädt etwa 1 GB herunter. |
+| **System** | Windows 11. Es gibt keine Version für Mac oder Linux. |
+| **Speicherplatz** | 10 GB frei. Das Installationsprogramm hat 0,5 MB und lädt etwa 1 GB herunter. |
 | **Grafikkarte** | Optional: Untertitel und Stimmen sind damit schneller. |
-| **KI-Konto** | Nur für den Assistenten und den Agenten: dein eigenes Claude-Konto (Pro oder Max), separat bezahlt. |
+| **KI-Konto** | Der Agent braucht einen eigenen KI-Schlüssel; der von Gemini hat eine kostenlose Version. Der Assistent im Editor und einige Funktionen, etwa Musik erstellen, brauchen ein bezahltes Claude-Konto (Pro oder Max). Nichts davon ist im Preis enthalten. |
 
 ## Installieren
 
 1. Lade `KCU-Estudio-Instalar.exe` aus der [neuesten Version](https://github.com/KCU-Estudio/kcu-studio/releases/latest) herunter.
 2. Starte es. Lass den Aktivierungsschlüssel leer, um den kostenlosen Tarif zu nutzen.
-3. KCU Estúdio öffnet sich in deinem Browser und läuft auf deinem eigenen PC. Danach aktualisiert es sich selbst.
+3. KCU Estúdio öffnet sich in deinem Browser und läuft auf deinem eigenen PC. Mit Schlüssel aktualisiert es sich danach selbst. Im kostenlosen Tarif lädst du das Installationsprogramm erneut herunter und installierst darüber; deine Arbeit bleibt.
 
 ## Tarife
 

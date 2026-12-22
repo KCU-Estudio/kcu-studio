@@ -2,6 +2,22 @@
 
 **English** · [Português (Portugal)](CHANGELOG.pt-PT.md)
 
+## Version 1.9.10 (22 Dec 2026)
+
+- **The Studio speaks your language:** Portuguese (Portugal and Brazil), English, Spanish, French, German, Chinese, Hindi, Arabic, Japanese and Russian. Choose it in **Account & links › Appearance**.
+- **Prepare for the world**, in the Editor: chapters, titles, descriptions, captions and dubbing of your video in other languages. You review and approve: nothing is published without your yes.
+- **Create music**, in the Editor: describe the mood and the length and you get an original instrumental piece. Then change instruments and volumes as many times as you like. It uses your Claude account.
+- **Speech pace**, in the Editor: do you talk fast? It slows down only where you rush, in your own voice. You listen to before and after and choose what stays.
+- **Check the video** shows what is worth fixing before you export, and **Versions of this video** lets you compare and go back.
+- **Prepare delivery** gathers the video's files with the right names, ready to send to the client.
+- **Project for another editor (in testing)** takes the timeline and the captions so you can carry on in Premiere or DaVinci Resolve. Titles and effects are left out.
+- **The assistant knows your PC:** before you say yes, it tells you how much time and disk space the job usually takes. What it remembers about one channel or project never mixes with the others.
+- **Help answers you:** write the problem in your own words and read a short article, even without Internet.
+- **Integrations**, in Account & links: every connected service in one place, with the status of each one and the button to set it up.
+- **"Ready" only appears when the work really finished well.** If something fails, the Studio tells you what.
+- **Easier to use without a mouse**, and when something is missing the error shows next to the field.
+- **Dark, Styles:** every base video now shows the name of the person who made it.
+
 ## Version 1.9.9 (20 Dec 2026)
 
 - **Three plans instead of five**, with a Free plan with no key and no time limit. The Editor no longer counts hours.

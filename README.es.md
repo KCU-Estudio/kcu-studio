@@ -12,7 +12,7 @@
 
 </div>
 
-> Esta es la versión corta. La guía completa está en [inglés](README.md) y en [portugués](README.pt-PT.md). La aplicación está en portugués de Portugal.
+> Esta es la versión corta. La guía completa está en [inglés](README.md) y en [portugués](README.pt-PT.md). La aplicación está en español y en 9 idiomas más.
 
 **[🌐 Sitio web](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver los planes](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
@@ -33,16 +33,16 @@ Una aplicación para Windows que lleva un vídeo de la idea al archivo listo par
 
 | | |
 |---|---|
-| **Sistema** | Windows 10 u 11. No hay versión para Mac ni para Linux. |
-| **Disco** | 10 GB libres. El instalador ocupa 0,3 MB y descarga alrededor de 1 GB. |
+| **Sistema** | Windows 11. No hay versión para Mac ni para Linux. |
+| **Disco** | 10 GB libres. El instalador ocupa 0,5 MB y descarga alrededor de 1 GB. |
 | **Tarjeta gráfica** | Opcional: con ella los subtítulos y las voces son más rápidos. |
-| **Cuenta de IA** | Solo para el asistente y el agente: tu propia cuenta de Claude (Pro o Max), que se paga aparte. |
+| **Cuenta de IA** | El agente necesita una clave de IA tuya; la de Gemini tiene una versión gratuita. El asistente del Editor y algunas funciones, como crear música, necesitan una cuenta de Claude de pago (Pro o Max). Nada de esto está incluido en el precio. |
 
 ## Instalar
 
 1. Descarga `KCU-Estudio-Instalar.exe` de la [última versión](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
 2. Ejecútalo. Deja la clave de activación vacía para usar el plan gratuito.
-3. KCU Estúdio se abre en tu navegador y funciona en tu propio PC. A partir de ahí se actualiza solo.
+3. KCU Estúdio se abre en tu navegador y funciona en tu propio PC. Con una clave, a partir de ahí se actualiza solo. En el plan gratuito, descarga otra vez el instalador e instala por encima: tu trabajo se queda.
 
 ## Planes
 

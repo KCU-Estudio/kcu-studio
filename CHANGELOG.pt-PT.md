@@ -2,6 +2,22 @@
 
 [English](CHANGELOG.md) · **Português (Portugal)**
 
+## Versão 1.9.10 (22/12/2026)
+
+- **O Estúdio fala a tua língua:** português de Portugal e do Brasil, inglês, espanhol, francês, alemão, chinês, hindi, árabe, japonês e russo. Escolhes em **Conta & ligações › Aparência**.
+- **«Preparar para o mundo»**, no Editor: capítulos, títulos, descrições, legendas e dobragem do teu vídeo noutras línguas. Tu revês e aprovas: nada se publica sem o teu sim.
+- **«Criar música»**, no Editor: descreves o ambiente e a duração e ficas com uma música original, só instrumental. Depois trocas instrumentos e volumes as vezes que quiseres. Usa a tua conta Claude.
+- **«Ritmo da fala»**, no Editor: falas depressa? Abranda só onde aceleras, com a tua própria voz. Ouves o antes e o depois e escolhes o que fica.
+- **«Verificar o vídeo»** mostra o que convém corrigir antes de exportares, e **«Versões deste vídeo»** deixa-te comparar e voltar atrás.
+- **«Preparar entrega»** junta os ficheiros do vídeo com nomes certos, prontos a enviar ao cliente.
+- **«Projeto para outro editor (em teste)»** leva a linha do tempo e as legendas para continuares no Premiere ou no DaVinci Resolve. Títulos e efeitos ficam de fora.
+- **O assistente conhece o teu PC:** antes do teu sim, diz quanto tempo e quanto disco costuma levar. O que guarda de um canal ou projeto não se mistura com os outros.
+- **A Ajuda responde:** escreves o problema por palavras tuas e lês um artigo curto, também sem Internet.
+- **«Integrações»**, em Conta & ligações: todos os serviços ligados num só sítio, com o estado de cada um e o botão para o configurar.
+- **«Pronto» só aparece quando o trabalho acabou mesmo bem.** Se algo falhar, o Estúdio diz o quê.
+- **Mais fácil de usar sem rato**, e quando falta alguma coisa o erro aparece ao pé do campo.
+- **Dark, Estilos:** cada vídeo base mostra agora o nome de quem o fez.
+
 ## Versão 1.9.9 (20/12/2026)
 
 - **Três planos em vez de cinco**, com um Grátis sem chave e sem prazo. O Editor deixou de contar horas.
