@@ -2,6 +2,19 @@
 
 [English](CHANGELOG.md) · **Português (Portugal)**
 
+## Versão 1.9.11 (22/12/2026)
+
+- **Procura a voz com palavras tuas:** escreves «feminina, grave e calma» e o Estúdio mostra as que mais se aproximam e diz porquê. Funciona sem Internet.
+- **Sem Internet, continuas a editar:** abres, importas, cortas, pões legendas e exportas. O que precisa de Internet diz-to logo, e os Shorts à espera seguem quando ela voltar.
+- **Vídeos acessíveis**, em **Exportar › Acessibilidade**: juntas às legendas da entrega sons como a música, para quem não ouve, e uma voz lê nas pausas da fala o que escreveres, para quem não vê. Sai num vídeo à parte.
+- **Placas gráficas AMD e Intel:** no modo Desempenho, o Estúdio testa primeiro a tua placa e só grava com ela os vídeos do Pessoal se passar.
+- **Editor mais leve em PCs fracos:** a linha do tempo aparece sem esperar por todos os ficheiros.
+- **«Ritmo da fala» aprende com as tuas escolhas** em cada canal ou projeto. Fica só no teu PC e apagas quando quiseres.
+- **«Verificar o vídeo»** avisa quando a imagem pisca depressa demais, quando uma legenda não dá tempo de ler e quando o ficheiro está incompleto ou estragado.
+- **«Preparar para o mundo»** escreve também uma notícia curta, os passos e uma aula, só com o que o teu vídeo diz.
+- **Legendas em chinês, japonês e coreano** com linhas mais curtas, para caberem no ecrã do telemóvel.
+- **Instalador melhor:** avisa do que falta antes de começar e continua uma descarga interrompida.
+
 ## Versão 1.9.10 (22/12/2026)
 
 - **O Estúdio fala a tua língua:** português de Portugal e do Brasil, inglês, espanhol, francês, alemão, chinês, hindi, árabe, japonês e russo. Escolhes em **Conta & ligações › Aparência**.

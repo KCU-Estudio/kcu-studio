@@ -10,7 +10,7 @@
 
 [![Descarregar para Windows](https://img.shields.io/badge/Descarregar_para_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![Ver os planos](https://img.shields.io/badge/Ver_os_planos-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Versão **1.9.10** (22/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
+Versão **1.9.11** (22/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
 
 [Guia](docs/guia.md) · [Novidades](CHANGELOG.pt-PT.md) · [Site](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -116,6 +116,16 @@ Só o que aprovaste, à hora que escolheste. Nada é publicado sem dizeres que s
 Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
 
 ## O que há de novo
+
+### Versão 1.9.11 (22/12/2026)
+
+- **Procura a voz com palavras tuas:** escreves «feminina, grave e calma» e o Estúdio mostra as que mais se aproximam e diz porquê. Funciona sem Internet.
+- **Sem Internet, continuas a editar:** abres, importas, cortas, pões legendas e exportas. O que precisa de Internet diz-to logo, e os Shorts à espera seguem quando ela voltar.
+- **Vídeos acessíveis**, em **Exportar › Acessibilidade**: juntas às legendas da entrega sons como a música, para quem não ouve, e uma voz lê nas pausas da fala o que escreveres, para quem não vê. Sai num vídeo à parte.
+- **Placas gráficas AMD e Intel:** no modo Desempenho, o Estúdio testa primeiro a tua placa e só grava com ela os vídeos do Pessoal se passar.
+- **Editor mais leve em PCs fracos:** a linha do tempo aparece sem esperar por todos os ficheiros.
+- **«Ritmo da fala» aprende com as tuas escolhas** em cada canal ou projeto. Fica só no teu PC e apagas quando quiseres.
+- **«Verificar o vídeo»** avisa quando a imagem pisca depressa demais, quando uma legenda não dá tempo de ler e quando o ficheiro está incompleto ou estragado.
 
 ### Versão 1.9.10 (22/12/2026)
 

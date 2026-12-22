@@ -10,7 +10,7 @@
 
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![See the plans](https://img.shields.io/badge/See_the_plans-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Version **1.9.10** (22 Dec 2026) · Windows 11 · 10 languages · beta · free plan, no card
+Version **1.9.11** (22 Dec 2026) · Windows 11 · 10 languages · beta · free plan, no card
 
 [Guide](docs/guide.md) · [What is new](CHANGELOG.md) · [Website](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -116,6 +116,16 @@ Only what you approved, at the time you chose. Nothing is published without you 
 No. One part is open to the community: the [video styles](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
 
 ## What is new
+
+### Version 1.9.11 (22 Dec 2026)
+
+- **Find a voice in your own words:** type "female, deep and calm" and the Studio shows the closest ones and says why. It works without Internet.
+- **No Internet? Keep editing:** open, import, cut, caption and export. Whatever needs the Internet tells you right away, and waiting Shorts carry on when it comes back.
+- **Accessible videos**, in **Export › Accessibility**: add sounds such as music to the delivery captions, for people who cannot hear, and have a voice read what you write in the pauses of the speech, for people who cannot see. It goes in a separate video.
+- **AMD and Intel graphics cards:** in Performance mode, the Studio tests your card first and only records Personal videos with it if it passes.
+- **Lighter Editor on slower PCs:** the timeline appears without waiting for every file.
+- **Speech pace learns from your choices** in each channel or project. It stays on your PC and you can erase it whenever you like.
+- **Check the video** warns you when the picture flashes too fast, when a caption goes by too quickly to read, and when the file is incomplete or damaged.
 
 ### Version 1.9.10 (22 Dec 2026)
 

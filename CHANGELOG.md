@@ -2,6 +2,19 @@
 
 **English** · [Português (Portugal)](CHANGELOG.pt-PT.md)
 
+## Version 1.9.11 (22 Dec 2026)
+
+- **Find a voice in your own words:** type "female, deep and calm" and the Studio shows the closest ones and says why. It works without Internet.
+- **No Internet? Keep editing:** open, import, cut, caption and export. Whatever needs the Internet tells you right away, and waiting Shorts carry on when it comes back.
+- **Accessible videos**, in **Export › Accessibility**: add sounds such as music to the delivery captions, for people who cannot hear, and have a voice read what you write in the pauses of the speech, for people who cannot see. It goes in a separate video.
+- **AMD and Intel graphics cards:** in Performance mode, the Studio tests your card first and only records Personal videos with it if it passes.
+- **Lighter Editor on slower PCs:** the timeline appears without waiting for every file.
+- **Speech pace learns from your choices** in each channel or project. It stays on your PC and you can erase it whenever you like.
+- **Check the video** warns you when the picture flashes too fast, when a caption goes by too quickly to read, and when the file is incomplete or damaged.
+- **Prepare for the world** also writes a short news piece, the steps and a lesson, using only what your video says.
+- **Chinese, Japanese and Korean captions** have shorter lines, to fit a phone screen.
+- **A better installer:** it warns you about what is missing before it starts and carries on with an interrupted download.
+
 ## Version 1.9.10 (22 Dec 2026)
 
 - **The Studio speaks your language:** Portuguese (Portugal and Brazil), English, Spanish, French, German, Chinese, Hindi, Arabic, Japanese and Russian. Choose it in **Account & links › Appearance**.
