@@ -6,7 +6,7 @@
 
 **Le studio vidéo IA qui tourne sur ton PC Windows.**
 
-[English](README.md) · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md) · [Italiano](README.it.md)
+[English](README.md) · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md) · [Italiano](README.it.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
 
 [![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
 
@@ -34,7 +34,7 @@ Une application Windows qui mène une vidéo de l'idée au fichier prêt à publ
 | | |
 |---|---|
 | **Système** | Windows 11. Il n'y a pas de version Mac ni Linux. |
-| **Disque** | 10 Go libres. L'installateur pèse 0,5 Mo et télécharge environ 1 Go. |
+| **Disque** | 10 Go libres. L'installateur pèse 0,6 Mo et télécharge environ 1 Go. |
 | **Carte graphique** | Facultative : avec elle, les sous-titres et les voix sont plus rapides. |
 | **Compte IA** | L'agent a besoin de ta propre clé d'IA ; celle de Gemini a une version gratuite. L'assistant de l'Editor et certaines fonctions, comme créer de la musique, demandent un compte Claude payant (Pro ou Max). Rien de cela n'est inclus dans le prix. |
 
@@ -42,7 +42,7 @@ Une application Windows qui mène une vidéo de l'idée au fichier prêt à publ
 
 1. Télécharge `KCU-Estudio-Instalar.exe` depuis la [dernière version](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
 2. Lance-le. Laisse la clé d'activation vide pour utiliser l'offre gratuite.
-3. KCU Estúdio s'ouvre dans ton navigateur et tourne sur ton propre PC. Avec une clé, il se met ensuite à jour tout seul. Avec l'offre gratuite, télécharge à nouveau l'installateur et installe par-dessus : ton travail reste.
+3. KCU Estúdio s'ouvre dans ton navigateur et tourne sur ton propre PC. Ensuite, il se met à jour tout seul, avec toutes les offres : la nouvelle version est prête à la prochaine ouverture, et ton travail reste tel quel.
 
 ## Offres
 

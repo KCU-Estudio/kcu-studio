@@ -6,11 +6,11 @@
 
 **Tu gravas. O Estúdio edita. Um estúdio de vídeo com IA que corre no teu PC com Windows.**
 
-[English](README.md) · **Português (Portugal)** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md)
+[English](README.md) · **Português (Portugal)** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
 
 [![Descarregar para Windows](https://img.shields.io/badge/Descarregar_para_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![Ver os planos](https://img.shields.io/badge/Ver_os_planos-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Versão **1.9.11** (22/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
+Versão **1.9.13** (24/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
 
 [Guia](docs/guia.md) · [Novidades](CHANGELOG.pt-PT.md) · [Site](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -55,7 +55,7 @@ Tem também os **Cortes** (o melhor de um vídeo longo), o **Realizador** (da id
 
 1. Descarrega `KCU-Estudio-Instalar.exe` da [última versão](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
 2. Corre-o. Deixa a chave de ativação em branco para usares o plano Grátis, ou cola a tua.
-3. O Estúdio abre no teu navegador, a correr no teu próprio PC. Com uma chave, a partir daí atualiza-se sozinho. No plano Grátis, descarregas o instalador outra vez e instalas por cima: o teu trabalho fica.
+3. O Estúdio abre no teu navegador, a correr no teu próprio PC. A partir daí atualiza-se sozinho, em qualquer plano: a versão nova fica pronta da próxima vez que o abrires, e o teu trabalho fica como está.
 
 É a primeira vez? [Vê a primeira abertura](docs/guia.md#a-primeira-abertura).
 
@@ -66,7 +66,7 @@ Tem também os **Cortes** (o melhor de um vídeo longo), o **Realizador** (da id
 | **Sistema** | Windows 11. Não há versão para Mac nem para Linux. |
 | **Uma chave de ativação** | Só para os planos pagos e para as 12 horas grátis do Completo. O plano Grátis não pede chave nem cartão. |
 | **Placa gráfica** | Não é obrigatória para as legendas e a voz: com placa são mais rápidas, sem placa correm no processador, mais devagar. |
-| **Espaço em disco** | Conta com 10 GB livres. O instalador tem 0,5 MB e descarrega cerca de 1 GB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
+| **Espaço em disco** | Conta com 10 GB livres. O instalador tem 0,6 MB e descarrega cerca de 1 GB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
 | **Língua da app** | Português de Portugal ou do Brasil, inglês, espanhol, francês, alemão, chinês, hindi, árabe, japonês ou russo. |
 | **Conta de IA** | O agente precisa de uma chave de IA tua: a do Gemini tem uma versão grátis. O assistente do Editor e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nada disto está incluído no preço. Para editar à mão não precisas de nenhuma. |
 | **Internet** | Para instalar, ativar a chave, pesquisar canais, publicar e falar com o agente. As legendas e as vozes «no PC» funcionam sem Internet depois de descarregadas. |
@@ -117,25 +117,21 @@ Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.
 
 ## O que há de novo
 
-### Versão 1.9.11 (22/12/2026)
+### Versão 1.9.13 (24/12/2026)
 
-- **Procura a voz com palavras tuas:** escreves «feminina, grave e calma» e o Estúdio mostra as que mais se aproximam e diz porquê. Funciona sem Internet.
-- **Sem Internet, continuas a editar:** abres, importas, cortas, pões legendas e exportas. O que precisa de Internet diz-to logo, e os Shorts à espera seguem quando ela voltar.
-- **Vídeos acessíveis**, em **Exportar › Acessibilidade**: juntas às legendas da entrega sons como a música, para quem não ouve, e uma voz lê nas pausas da fala o que escreveres, para quem não vê. Sai num vídeo à parte.
-- **Placas gráficas AMD e Intel:** no modo Desempenho, o Estúdio testa primeiro a tua placa e só grava com ela os vídeos do Pessoal se passar.
-- **Editor mais leve em PCs fracos:** a linha do tempo aparece sem esperar por todos os ficheiros.
-- **«Ritmo da fala» aprende com as tuas escolhas** em cada canal ou projeto. Fica só no teu PC e apagas quando quiseres.
-- **«Verificar o vídeo»** avisa quando a imagem pisca depressa demais, quando uma legenda não dá tempo de ler e quando o ficheiro está incompleto ou estragado.
+- Escreve uma conversa e dá uma voz a cada personagem: a narração sai em diálogo, com as legendas certas, e mudar uma fala não obriga a refazer as outras. Está na janela «Voz» (Ctrl K), em «Gravar», e em «Narração», no Editor.
+- O Editor e o Copy & Paste já aceitam vídeos até 4 GB e, se o disco estiver cheio, dizem quantos GB são precisos. Os do telemóvel e em 4K editam-se com fluidez e saem com as cores certas e a imagem a par do som. O Copy & Paste vem com o plano Completo.
+- O primeiro vídeo ficou mais fácil: no Editor e no Pessoal, o Estúdio diz o que falta e leva-te ao vídeo pronto. Se exportares sem nada na linha do tempo, explica o que fazer em vez de te dar um vídeo preto.
+- Em «Números dos canais», «Ver retenção e tempo de visualização» mostra em que parte as pessoas deixam de ver cada vídeo do YouTube e quantos subscritores ganhaste. Só lê os canais que autorizares, e os números ficam no teu PC.
+- O Estúdio sugere as melhores horas para os teus Shorts a partir dos vídeos do teu próprio canal. Nada muda sem carregares em «Usar estas horas». E os agendados para depois da mudança da hora saem à hora certa. Agendar a publicação pede o plano Criador ou o Completo.
+- No Editor, em «Legendas», escreve uma vez os nomes e as marcas que usas: o Editor, os Cortes e o Pessoal passam a ouvi-los melhor. As palavras com dúvida ficam assinaladas, para as confirmares antes de traduzir. Traduzir pede o plano Criador ou o Completo.
+- As legendas já não inventam frases nos momentos sem fala e, no Pessoal, saem na língua em que falas. Em chinês e japonês, as palavras, os nomes e os números ficam inteiros.
+- Em monitores grandes e em 4K, o Estúdio e o Editor aparecem maiores e leem-se bem. Em portáteis pequenos, o vídeo já não fica tapado e os botões principais estão sempre à vista.
 
-### Versão 1.9.10 (22/12/2026)
+### Versão 1.9.12 (23/12/2026)
 
-- **O Estúdio fala a tua língua:** português de Portugal e do Brasil, inglês, espanhol, francês, alemão, chinês, hindi, árabe, japonês e russo. Escolhes em **Conta & ligações › Aparência**.
-- **«Preparar para o mundo»**, no Editor: capítulos, títulos, descrições, legendas e dobragem do teu vídeo noutras línguas. Tu revês e aprovas: nada se publica sem o teu sim.
-- **«Criar música»**, no Editor: descreves o ambiente e a duração e ficas com uma música original, só instrumental. Depois trocas instrumentos e volumes as vezes que quiseres. Usa a tua conta Claude.
-- **«Ritmo da fala»**, no Editor: falas depressa? Abranda só onde aceleras, com a tua própria voz. Ouves o antes e o depois e escolhes o que fica.
-- **«Verificar o vídeo»** mostra o que convém corrigir antes de exportares, e **«Versões deste vídeo»** deixa-te comparar e voltar atrás.
-- **«Preparar entrega»** junta os ficheiros do vídeo com nomes certos, prontos a enviar ao cliente.
-- **«Projeto para outro editor (em teste)»** leva a linha do tempo e as legendas para continuares no Premiere ou no DaVinci Resolve. Títulos e efeitos ficam de fora.
+- No Pessoal, descarregar as legendas volta a funcionar. Só se faz uma vez; depois funcionam no teu PC, sem Internet e sem custos.
+- «Cancelar» nas tarefas do Editor volta a funcionar: podes parar uma exportação a meio ou tirar um trabalho da fila.
 
 As versões anteriores estão nas [novidades](CHANGELOG.pt-PT.md).
 

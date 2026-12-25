@@ -1,0 +1,35 @@
+name: "🌍 Tradução / Translation"
+description: Um texto mal traduzido ou por traduzir. / A text with a wrong or missing translation.
+title: "[Tradução] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Não escrevas aqui a tua chave de licença, palavras-passe nem dados pessoais: esta página é pública. / Do not write your licence key, passwords or personal data here: this page is public.
+  - type: dropdown
+    id: lingua
+    attributes:
+      label: Língua / Language
+      options: ["English", "Español", "Français", "Deutsch", "简体中文", "हिन्दी", "العربية", "日本語", "Русский", "Português (Brasil)", "Português (Portugal)"]
+    validations:
+      required: true
+  - type: input
+    id: onde
+    attributes:
+      label: Onde está? / Where is it?
+      description: O ecrã da app, a página do site ou o ficheiro. / The app screen, the website page or the file.
+    validations:
+      required: true
+  - type: textarea
+    id: agora
+    attributes:
+      label: O que diz agora / What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: certo
+    attributes:
+      label: O que devia dizer / What it should say
+    validations:
+      required: true

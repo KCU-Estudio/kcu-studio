@@ -6,7 +6,7 @@
 
 **Lo studio video con IA che gira sul tuo PC Windows.**
 
-[English](README.md) · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Italiano**
+[English](README.md) · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Italiano** · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
 
 [![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
 
@@ -34,7 +34,7 @@ Un'applicazione per Windows che porta un video dall'idea al file pronto da pubbl
 | | |
 |---|---|
 | **Sistema** | Windows 11. Non c'è una versione per Mac o Linux. |
-| **Disco** | 10 GB liberi. Il programma di installazione pesa 0,5 MB e scarica circa 1 GB. |
+| **Disco** | 10 GB liberi. Il programma di installazione pesa 0,6 MB e scarica circa 1 GB. |
 | **Scheda grafica** | Facoltativa: con una scheda i sottotitoli e le voci sono più veloci. |
 | **Account IA** | L'agente ha bisogno di una tua chiave IA; quella di Gemini ha una versione gratuita. L'assistente dell'Editor e alcune funzioni, come creare musica, richiedono un account Claude a pagamento (Pro o Max). Niente di questo è incluso nel prezzo. |
 
@@ -42,7 +42,7 @@ Un'applicazione per Windows che porta un video dall'idea al file pronto da pubbl
 
 1. Scarica `KCU-Estudio-Instalar.exe` dall'[ultima versione](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
 2. Avvialo. Lascia vuota la chiave di attivazione per usare il piano gratuito.
-3. KCU Estúdio si apre nel tuo browser e gira sul tuo PC. Con una chiave, da lì in poi si aggiorna da solo. Con il piano gratuito, scarica di nuovo il programma di installazione e installa sopra: il tuo lavoro resta.
+3. KCU Estúdio si apre nel tuo browser e gira sul tuo PC. Da lì in poi si aggiorna da solo, con qualsiasi piano: la nuova versione è pronta alla prossima apertura, e il tuo lavoro resta com'è.
 
 ## Piani
 

@@ -14,6 +14,7 @@ O que cada parte faz e como se usa.
 - [O assistente e a tua conta de IA](#o-assistente-e-a-tua-conta-de-ia)
 - [Publicar e canais](#publicar-e-canais)
 - [Dinheiro](#dinheiro)
+- [O que há de novo na 1.9.13](#o-que-há-de-novo-na-1913)
 - [Quando algo não funciona](#quando-algo-não-funciona)
 
 ## A primeira abertura
@@ -24,6 +25,8 @@ O que cada parte faz e como se usa.
 4. **O primeiro vídeo.** O Início mostra o bloco «Para começar», com os passos do estúdio por onde começas.
 
 Em cada página há um **?** no canto: explica para que serve essa página em três linhas e dá uma dica.
+
+Também podes abrir o Estúdio numa janela só dele, sem separadores nem barra de endereço (desde a 1.9.13): **Conta & ligações › Aparência**, em **Como abre o Estúdio**.
 
 ## O Início
 
@@ -45,6 +48,8 @@ O que encontras:
 No separador **Números dos canais** tens os teus canais e redes lado a lado, e em **Atividade e atalhos** a tua semana, a meta e os atalhos.
 
 ![Números dos canais](numeros-dos-canais.webp)
+
+**«Ver retenção e tempo de visualização»** (desde a 1.9.13) mostra em que parte as pessoas deixam de ver cada vídeo do YouTube e quantos subscritores ganhaste. Só lê os canais que autorizares, e os números ficam no teu PC.
 
 ## 🙋 Pessoal
 
@@ -173,13 +178,18 @@ Também crias um estilo teu, a partir de um vídeo de que gostas ou com o agente
 
 Seis modelos que montam o vídeo num clique: **Reels/TikTok, Intro de YouTube, Promoção de produto, Antes e depois, Citação e Tutorial**. Depois trocas o fundo pelo teu vídeo e mudas os textos.
 
-### O que há de novo na 1.9.10
+### Mais ferramentas do Editor
 
 - **«Preparar para o mundo»:** escolhes as línguas e recebes capítulos, títulos, descrições, legendas e dobragem para rever e aprovar.
 - **«Áudio» › «Criar música»:** descreves o ambiente e escolhes de 15 segundos a 3 minutos. É só instrumental e usa a tua conta Claude.
 - **«Ritmo da fala»:** abranda só onde falas depressa. Ouves o antes e o depois.
 - **«Verificar o vídeo»** e **«Versões deste vídeo»:** vês o que convém corrigir e comparas versões antes de exportar.
 - **«Preparar entrega»** e **«Projeto para outro editor (em teste)»**, ao pé do «Exportar»: juntas os ficheiros com nomes certos ou continuas no Premiere ou no DaVinci Resolve. Títulos, transições e efeitos ficam de fora.
+- **Uma voz por personagem** (desde a 1.9.13), em **«Narração»**: escreves uma conversa e a narração sai em diálogo, com as legendas certas. Mudar uma fala não obriga a refazer as outras.
+- **Nomes e marcas** (desde a 1.9.13), em **«Legendas»**: escreve-los uma vez e o Editor, os Cortes e o Pessoal passam a ouvi-los melhor. As palavras com dúvida ficam assinaladas, para as confirmares.
+- **As legendas das tuas vozes** (desde a 1.9.13): as das vozes que crias na app descarregam-se em SRT e VTT.
+- **Vídeos acessíveis** (desde a 1.9.11), em **Exportar › Acessibilidade**: juntas às legendas da entrega sons como a música, para quem não ouve, e uma voz lê nas pausas o que escreveres, para quem não vê. Sai num vídeo à parte.
+- **Vídeos grandes** (desde a 1.9.13): o Editor e o Copy & Paste aceitam ficheiros até 4 GB e, se o disco estiver cheio, dizem quantos GB são precisos.
 
 ### Resultados
 
@@ -216,6 +226,7 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 - **Só descarregam quando carregas no botão.** O Estúdio diz o tamanho antes (as legendas são 486 MB) e confere cada ficheiro antes de o guardar.
 - Com placa gráfica são mais rápidas; sem ela, correm no processador.
 - **Mais vozes** (desde a 1.9.7): cada uma só descarrega quando carregas no botão, e antes vês o tamanho e o tempo.
+- **Procura a voz com palavras tuas** (desde a 1.9.11): escreves «feminina, grave e calma» e o Estúdio mostra as que mais se aproximam e diz porquê. Funciona sem Internet.
 
 ## O assistente e a tua conta de IA
 
@@ -234,6 +245,7 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 - **Publicações** junta o **Calendário**, o **Histórico**, a **Meta** e os **Avisos no telemóvel**. Os vídeos ainda na fila arrastam-se para outro dia.
 - Para publicar num canal, tens primeiro de o **ligar** (o Estúdio avisa quando um canal ainda não está ligado ao YouTube).
 - Cada vídeo sai à hora que escolheste para o canal.
+- **As melhores horas para os teus Shorts** (desde a 1.9.13): o Estúdio sugere-as a partir dos vídeos do teu próprio canal. Nada muda sem carregares em «Usar estas horas». Agendar a publicação pede o plano Criador ou o Completo.
 - **Nada é publicado sem dizeres que sim.**
 
 ## Dinheiro
@@ -249,6 +261,12 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 
 ![Convida e ganha no KCU Estúdio](../img/convida.webp)
 
+## O que há de novo na 1.9.13
+
+Escreve uma conversa e dá uma voz a cada personagem. Edita vídeos até 4 GB, faz o primeiro vídeo com mais facilidade e vê onde as pessoas deixam de ver os teus.
+
+Tudo o que mudou: [novidades](../CHANGELOG.pt-PT.md).
+
 ## Quando algo não funciona
 
 | O que vês | O que fazer |
@@ -258,5 +276,6 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 | Um canal não deixa publicar | Ainda não está ligado. Carrega em «Ligar o canal». |
 | O agente não responde | Vê se tens uma chave de IA em Conta & ligações › Chaves privadas. A do Gemini tem uma versão grátis. |
 | Uma ferramenta não responde | Em Conta & ligações › Ferramentas, verde = instalado e pronto; o resto diz o que falta ligar. |
+| Falta alguma coisa e não sabes o quê | Em Conta & ligações › Ferramentas, carrega em **Diagnosticar o meu KCU Estúdio** (desde a 1.9.13): vê o computador, as peças e as ligações, e diz como resolver o que falta. |
 | Não sabes para que serve uma página | Carrega no **?** do canto. |
 | Tens outra dúvida | Escreve-a na **Ajuda**, por palavras tuas. Funciona também sem Internet. |

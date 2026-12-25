@@ -6,7 +6,7 @@
 
 **Das KI-Videostudio, das auf deinem Windows-PC läuft.**
 
-[English](README.md) · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Italiano](README.it.md)
+[English](README.md) · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Italiano](README.it.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
 
 [![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
 
@@ -34,7 +34,7 @@ Eine Windows-Anwendung, die ein Video von der Idee bis zur fertigen Datei bringt
 | | |
 |---|---|
 | **System** | Windows 11. Es gibt keine Version für Mac oder Linux. |
-| **Speicherplatz** | 10 GB frei. Das Installationsprogramm hat 0,5 MB und lädt etwa 1 GB herunter. |
+| **Speicherplatz** | 10 GB frei. Das Installationsprogramm hat 0,6 MB und lädt etwa 1 GB herunter. |
 | **Grafikkarte** | Optional: Untertitel und Stimmen sind damit schneller. |
 | **KI-Konto** | Der Agent braucht einen eigenen KI-Schlüssel; der von Gemini hat eine kostenlose Version. Der Assistent im Editor und einige Funktionen, etwa Musik erstellen, brauchen ein bezahltes Claude-Konto (Pro oder Max). Nichts davon ist im Preis enthalten. |
 
@@ -42,7 +42,7 @@ Eine Windows-Anwendung, die ein Video von der Idee bis zur fertigen Datei bringt
 
 1. Lade `KCU-Estudio-Instalar.exe` aus der [neuesten Version](https://github.com/KCU-Estudio/kcu-studio/releases/latest) herunter.
 2. Starte es. Lass den Aktivierungsschlüssel leer, um den kostenlosen Tarif zu nutzen.
-3. KCU Estúdio öffnet sich in deinem Browser und läuft auf deinem eigenen PC. Mit Schlüssel aktualisiert es sich danach selbst. Im kostenlosen Tarif lädst du das Installationsprogramm erneut herunter und installierst darüber; deine Arbeit bleibt.
+3. KCU Estúdio öffnet sich in deinem Browser und läuft auf deinem eigenen PC. Danach aktualisiert es sich in jedem Tarif selbst: Die neue Version ist beim nächsten Öffnen bereit, und deine Arbeit bleibt, wie sie ist.
 
 ## Tarife
 

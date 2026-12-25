@@ -2,6 +2,31 @@
 
 [English](CHANGELOG.md) · **Português (Portugal)**
 
+## Versão 1.9.13 (24/12/2026)
+
+- Escreve uma conversa e dá uma voz a cada personagem: a narração sai em diálogo, com as legendas certas, e mudar uma fala não obriga a refazer as outras. Está na janela «Voz» (Ctrl K), em «Gravar», e em «Narração», no Editor.
+- O Editor e o Copy & Paste já aceitam vídeos até 4 GB e, se o disco estiver cheio, dizem quantos GB são precisos. Os do telemóvel e em 4K editam-se com fluidez e saem com as cores certas e a imagem a par do som. O Copy & Paste vem com o plano Completo.
+- O primeiro vídeo ficou mais fácil: no Editor e no Pessoal, o Estúdio diz o que falta e leva-te ao vídeo pronto. Se exportares sem nada na linha do tempo, explica o que fazer em vez de te dar um vídeo preto.
+- Em «Números dos canais», «Ver retenção e tempo de visualização» mostra em que parte as pessoas deixam de ver cada vídeo do YouTube e quantos subscritores ganhaste. Só lê os canais que autorizares, e os números ficam no teu PC.
+- O Estúdio sugere as melhores horas para os teus Shorts a partir dos vídeos do teu próprio canal. Nada muda sem carregares em «Usar estas horas». E os agendados para depois da mudança da hora saem à hora certa. Agendar a publicação pede o plano Criador ou o Completo.
+- No Editor, em «Legendas», escreve uma vez os nomes e as marcas que usas: o Editor, os Cortes e o Pessoal passam a ouvi-los melhor. As palavras com dúvida ficam assinaladas, para as confirmares antes de traduzir. Traduzir pede o plano Criador ou o Completo.
+- As legendas já não inventam frases nos momentos sem fala e, no Pessoal, saem na língua em que falas. Em chinês e japonês, as palavras, os nomes e os números ficam inteiros.
+- No Editor, as legendas das vozes que crias na app aparecem quando cada palavra é dita, mesmo depois de cortares, moveres ou acelerares a voz, e já as podes descarregar em SRT e VTT. Se a Internet falhar a meio de uma voz, o Estúdio avisa-te e podes repetir.
+- Em «Preparar para o mundo» › Pasta, liga «Preparar sozinho os vídeos novos»: com o Editor parado, faz as legendas e as línguas dos vídeos que puseres na pasta e espera pela tua aprovação. Pede o plano Criador ou o Completo.
+- «Preparar para o mundo» dá-te também as legendas em ASS e JSON. «Adaptar medidas» junta a medida do país ao lado da original, e vês que palavras de Portugal convém mudar para o Brasil. Pede o plano Criador ou o Completo.
+- No Editor, «Ritmo da fala» tem agora «Personalizado»: escolhes as velocidades, as pausas e quantos segundos o vídeo pode ganhar. Em «Voz e efeitos», «Sem cliques» e «Ésses suaves» limpam a voz.
+- Em monitores grandes e em 4K, o Estúdio e o Editor aparecem maiores e leem-se bem. Em portáteis pequenos, o vídeo já não fica tapado e os botões principais estão sempre à vista.
+- No Editor, desfazer e refazer repõem sempre o que vês na linha do tempo, Esc cancela um arrasto a meio e a tesoura corta o vídeo debaixo da linha sem o escolheres primeiro. O texto de exemplo já não aparece nos vídeos exportados.
+- No Editor, já podes apagar um projeto logo depois de importares um vídeo grande: vai para o lixo num instante e dá para o recuperar inteiro.
+- «Diagnosticar o meu KCU Estúdio», em «Conta & ligações» › Ferramentas, vê o computador, as peças e as ligações, diz como resolver o que falta e prepara um resumo para o suporte.
+- Podes abrir o Estúdio numa janela só dele, sem separadores nem barra de endereço. Escolhes em «Conta & ligações» › Aparência, em «Como abre o Estúdio».
+- Em «Números dos canais», um Short sem vistas conhecidas já não conta como zero. E os números grandes aparecem à maneira da tua língua: 46K em inglês, 4.6万 em japonês.
+
+## Versão 1.9.12 (23/12/2026)
+
+- No Pessoal, descarregar as legendas volta a funcionar. Só se faz uma vez; depois funcionam no teu PC, sem Internet e sem custos.
+- «Cancelar» nas tarefas do Editor volta a funcionar: podes parar uma exportação a meio ou tirar um trabalho da fila.
+
 ## Versão 1.9.11 (22/12/2026)
 
 - **Procura a voz com palavras tuas:** escreves «feminina, grave e calma» e o Estúdio mostra as que mais se aproximam e diz porquê. Funciona sem Internet.

@@ -2,6 +2,31 @@
 
 **English** · [Português (Portugal)](CHANGELOG.pt-PT.md)
 
+## Version 1.9.13 (24 Dec 2026)
+
+- Write a conversation and give each character a voice: the narration comes out as a dialogue, with the right captions, and changing one line doesn't mean redoing the others. It's in the “Voice” window (Ctrl K), under “Record”, and in “Narration”, in the Editor.
+- The Editor and Copy & Paste now take videos up to 4 GB and, if the disk is full, tell you how many GB you need. Phone and 4K videos edit smoothly and come out with the right colors and the picture in step with the sound. Copy & Paste comes with the Completo plan.
+- Your first video is easier: in the Editor and in Personal, the Studio says what's missing and takes you to the finished video. If you export with nothing on the timeline, it explains what to do instead of giving you a black video.
+- In “Channel numbers”, “See retention and watch time” shows where people stop watching each YouTube video and how many subscribers you gained. It only reads the channels you authorize, and the numbers stay on your PC.
+- The Studio suggests the best times for your Shorts based on your own channel's videos. Nothing changes unless you press “Use these times”. And Shorts scheduled for after the clocks change go out at the right time. Scheduling posts needs the Criador or Completo plan.
+- In the Editor, under “Captions”, write the names and brands you use once: the Editor, Clips and Personal then hear them better. Uncertain words are marked so you can confirm them before translating. Translating needs the Criador or Completo plan.
+- Captions no longer make up sentences when nobody is speaking and, in Personal, they come out in the language you speak. In Chinese and Japanese, words, names and numbers stay whole.
+- In the Editor, captions for the voices you create in the app appear as each word is spoken, even after you cut, move or speed up the voice, and you can now download them as SRT and VTT. If the internet drops halfway through a voice, the Studio tells you and you can try again.
+- In “Prepare for the world” › Folder, turn on “Prepare new videos on its own”: while the Editor is idle, it makes the captions and languages for the videos you put in the folder and waits for your approval. It needs the Criador or Completo plan.
+- “Prepare for the world” now gives you captions in ASS and JSON too. “Adapt measurements” adds the country's measurement next to the original, and you see which words from Portugal are best changed for Brazil. It needs the Criador or Completo plan.
+- In the Editor, “Speech pace” now has “Custom”: you choose the speeds, the pauses and how many seconds longer the video can get. In “Voice and effects”, “No clicks” and “Soft S sounds” clean up the voice.
+- On large monitors and in 4K, the Studio and the Editor appear bigger and are easy to read. On small laptops, the video is no longer covered and the main buttons are always in view.
+- In the Editor, undo and redo always restore what you see on the timeline, Esc cancels a drag halfway, and the scissors cut the video under the line without selecting it first. The sample text no longer shows up in exported videos.
+- In the Editor, you can now delete a project right after importing a large video: it goes to the bin in an instant and you can recover it whole.
+- “Check my KCU Estúdio”, in “Account & links” › Tools, looks at the computer, the components and the connections, tells you how to fix what's missing and prepares a summary for support.
+- You can open the Studio in a window of its own, with no tabs or address bar. Choose it in “Account & links” › Appearance, under “How the Studio opens”.
+- In “Channel numbers”, a Short with unknown views no longer counts as zero. And large numbers appear the way your language writes them: 46K in English, 4.6万 in Japanese.
+
+## Version 1.9.12 (23 Dec 2026)
+
+- In Personal, downloading the captions works again. You only do this once; then they work on your PC, offline and at no cost.
+- “Cancel” in the Editor's tasks works again: you can stop an export halfway or take a job out of the queue.
+
 ## Version 1.9.11 (22 Dec 2026)
 
 - **Find a voice in your own words:** type "female, deep and calm" and the Studio shows the closest ones and says why. It works without Internet.

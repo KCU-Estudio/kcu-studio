@@ -1,0 +1,43 @@
+name: "🖥️ Compatibilidade / Compatibility"
+description: Não instala, não abre ou anda devagar neste PC. / It does not install, open or run well on this PC.
+title: "[Compatibilidade] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Não escrevas aqui a tua chave de licença, palavras-passe nem dados pessoais: esta página é pública. / Do not write your licence key, passwords or personal data here: this page is public.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Estúdio / Studio version
+      description: Está em Conta › Sobre. / It is in Account › About.
+      placeholder: "1.9.13"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versão do Windows / Windows version
+      description: Definições › Sistema › Acerca de. / Settings › System › About.
+      placeholder: "Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: pc
+    attributes:
+      label: Processador, memória e placa gráfica / Processor, memory and graphics card
+      description: Escreve «sem placa» se não tiver. / Write "none" if there is no graphics card.
+    validations:
+      required: true
+  - type: input
+    id: ecra
+    attributes:
+      label: Ecrã e navegador / Screen and browser
+      placeholder: "1920×1080, 150 %, Edge"
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que falha / What goes wrong
+    validations:
+      required: true

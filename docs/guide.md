@@ -14,6 +14,7 @@ What each part does and how to use it. The app speaks English and 9 other langua
 - [The assistant and your AI account](#the-assistant-and-your-ai-account)
 - [Publishing and channels](#publishing-and-channels)
 - [Money](#money)
+- [What is new in 1.9.13](#what-is-new-in-1913)
 - [When something does not work](#when-something-does-not-work)
 
 ## The first launch
@@ -24,6 +25,8 @@ What each part does and how to use it. The app speaks English and 9 other langua
 4. **The first video.** Home shows the «Para começar» (To get started) block, with the studio steps to begin with.
 
 On every page there is a **?** in the corner: it explains what that page is for in three lines and gives a tip.
+
+You can also open the Studio in a window of its own, with no tabs or address bar (since 1.9.13): **Account & links › Appearance**, under **How the Studio opens** (Como abre o Estúdio).
 
 ## Home (Início)
 
@@ -45,6 +48,8 @@ What you will find:
 In the **Números dos canais** (Channel numbers) tab you have your channels and networks side by side, and in **Atividade e atalhos** (Activity) your week, your goal and your shortcuts.
 
 ![Channel numbers](numeros-dos-canais.webp)
+
+**See retention and watch time** (Ver retenção e tempo de visualização, since 1.9.13) shows where people stop watching each YouTube video and how many subscribers you gained. It only reads the channels you authorize, and the numbers stay on your PC.
 
 ## 🙋 Personal (Pessoal)
 
@@ -173,13 +178,18 @@ You can also create a style of your own, from a video you like or with the agent
 
 Six templates that put the video together in one click: **Reels/TikTok, YouTube intro, Product promotion, Before and after, Quote and Tutorial**. Then you swap the background for your own video and change the texts.
 
-### New in 1.9.10
+### More tools in the Editor
 
 - **Prepare for the world** (Preparar para o mundo): choose the languages and get chapters, titles, descriptions, captions and dubbing to review and approve.
 - **Audio › Create music** (Áudio › Criar música): describe the mood and choose from 15 seconds to 3 minutes. Instrumental only, and it uses your Claude account.
 - **Speech pace** (Ritmo da fala): slows down only where you talk fast. You listen to before and after.
 - **Check the video** (Verificar o vídeo) and **Versions of this video** (Versões deste vídeo): see what is worth fixing and compare versions before you export.
 - **Prepare delivery** (Preparar entrega) and **Project for another editor (in testing)**, next to Export: gather the files with the right names, or carry on in Premiere or DaVinci Resolve. Titles, transitions and effects are left out.
+- **A voice for each character** (since 1.9.13), in **Narration** (Narração): write a conversation and the narration comes out as a dialogue, with the right captions. Changing one line does not mean redoing the others.
+- **Names and brands** (since 1.9.13), in **Captions** (Legendas): write them once and the Editor, Clips and Personal hear them better. Uncertain words are marked so you can confirm them.
+- **Captions of your voices** (since 1.9.13): the ones for the voices you create in the app can be downloaded as SRT and VTT.
+- **Accessible videos** (since 1.9.11), in **Export › Accessibility** (Exportar › Acessibilidade): add sounds such as music to the delivery captions, for people who cannot hear, and have a voice read what you write in the pauses, for people who cannot see. It goes in a separate video.
+- **Large videos** (since 1.9.13): the Editor and Copy & Paste take files up to 4 GB and, if the disk is full, tell you how many GB you need.
 
 ### Results
 
@@ -216,6 +226,7 @@ It takes the best moments from a long video and leaves them ready for the phone.
 - **They only download when you press the button.** The Studio tells you the size first (the captions are 486 MB) and checks each file before saving it.
 - With a graphics card they are faster; without one, they run on the processor.
 - **More voices** (since 1.9.7): each one only downloads when you press the button, and before that you see the size and the time.
+- **Find a voice in your own words** (since 1.9.11): type "female, deep and calm" and the Studio shows the closest ones and says why. It works without Internet.
 
 ## The assistant and your AI account
 
@@ -234,6 +245,7 @@ It takes the best moments from a long video and leaves them ready for the phone.
 - **Publicações** (Posts) brings together the **Calendário** (Calendar), the **Histórico** (History), the **Meta** (Goal) and the **Avisos no telemóvel** (Phone alerts). Videos still in the queue can be dragged to another day.
 - To publish on a channel, you first have to **connect** it (the Studio warns you when a channel is not yet connected to YouTube).
 - Each video goes out at the time you chose for the channel.
+- **Best times for your Shorts** (since 1.9.13): the Studio suggests them from your own channel's videos. Nothing changes unless you press «Usar estas horas» (Use these times). Scheduling posts needs the Creator (Criador) or Complete (Completo) plan.
 - **Nothing is published without you saying yes.**
 
 ## Money
@@ -249,6 +261,12 @@ It takes the best moments from a long video and leaves them ready for the phone.
 
 ![Invite and earn in KCU Estúdio](../img/convida.webp)
 
+## What is new in 1.9.13
+
+Write a conversation and give each character a voice. Edit videos up to 4 GB, make your first video more easily and see where people stop watching yours.
+
+Everything that changed: [changelog](../CHANGELOG.md).
+
 ## When something does not work
 
 | What you see | What to do |
@@ -258,5 +276,6 @@ It takes the best moments from a long video and leaves them ready for the phone.
 | A channel will not let you publish | It is not connected yet. Press «Ligar o canal» (Connect the channel). |
 | The agent does not respond | Check that you have an AI key in Account & links › Private keys. The Gemini one has a free version. |
 | A tool does not respond | In Conta & ligações › Ferramentas (Account & links › Tools), green = installed and ready; the rest says what is left to connect. |
+| Something is missing and you do not know what | In Account & links › Tools, press **Check my KCU Estúdio** (Diagnosticar o meu KCU Estúdio, since 1.9.13): it looks at the computer, the components and the connections, and tells you how to fix what is missing. |
 | You do not know what a page is for | Press the **?** in the corner. |
 | You have another question | Write it in **Help**, in your own words. It also works without Internet. |

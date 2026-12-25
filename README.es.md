@@ -6,7 +6,7 @@
 
 **El estudio de vídeo con IA que funciona en tu PC con Windows.**
 
-[English](README.md) · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md)
+[English](README.md) · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
 
 [![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
 
@@ -34,7 +34,7 @@ Una aplicación para Windows que lleva un vídeo de la idea al archivo listo par
 | | |
 |---|---|
 | **Sistema** | Windows 11. No hay versión para Mac ni para Linux. |
-| **Disco** | 10 GB libres. El instalador ocupa 0,5 MB y descarga alrededor de 1 GB. |
+| **Disco** | 10 GB libres. El instalador ocupa 0,6 MB y descarga alrededor de 1 GB. |
 | **Tarjeta gráfica** | Opcional: con ella los subtítulos y las voces son más rápidos. |
 | **Cuenta de IA** | El agente necesita una clave de IA tuya; la de Gemini tiene una versión gratuita. El asistente del Editor y algunas funciones, como crear música, necesitan una cuenta de Claude de pago (Pro o Max). Nada de esto está incluido en el precio. |
 
@@ -42,7 +42,7 @@ Una aplicación para Windows que lleva un vídeo de la idea al archivo listo par
 
 1. Descarga `KCU-Estudio-Instalar.exe` de la [última versión](https://github.com/KCU-Estudio/kcu-studio/releases/latest).
 2. Ejecútalo. Deja la clave de activación vacía para usar el plan gratuito.
-3. KCU Estúdio se abre en tu navegador y funciona en tu propio PC. Con una clave, a partir de ahí se actualiza solo. En el plan gratuito, descarga otra vez el instalador e instala por encima: tu trabajo se queda.
+3. KCU Estúdio se abre en tu navegador y funciona en tu propio PC. A partir de ahí se actualiza solo, en cualquier plan: la versión nueva estará lista la próxima vez que lo abras, y tu trabajo se queda como está.
 
 ## Planes
 
