@@ -14,7 +14,7 @@ O que cada parte faz e como se usa.
 - [O assistente e a tua conta de IA](#o-assistente-e-a-tua-conta-de-ia)
 - [Publicar e canais](#publicar-e-canais)
 - [Dinheiro](#dinheiro)
-- [O que há de novo na 1.9.13](#o-que-há-de-novo-na-1913)
+- [O que há de novo na 1.9.14](#o-que-há-de-novo-na-1914)
 - [Quando algo não funciona](#quando-algo-não-funciona)
 
 ## A primeira abertura
@@ -108,6 +108,8 @@ Também podes usar **«Diz ao agente o que queres»**, no Pessoal, no Copy & Pas
 
 **O que faz.** Filmes longos para canais sem rosto, da ideia ao envio. O filme passa por **14 etapas**, e cada etapa só fecha com prova de que ficou feita.
 
+Com a chave grátis ou o plano Criador, fazes até **5 vídeos longos por semana**, do tema ao vídeo final (desde a 1.9.14). Antes do primeiro, o Estúdio mostra o que envia para os contar e pede o teu sim. Com o Completo não há este limite.
+
 ![Criar um filme no Dark](dark-criar.webp)
 
 **Como se usa**
@@ -183,13 +185,16 @@ Seis modelos que montam o vídeo num clique: **Reels/TikTok, Intro de YouTube, P
 - **«Preparar para o mundo»:** escolhes as línguas e recebes capítulos, títulos, descrições, legendas e dobragem para rever e aprovar.
 - **«Áudio» › «Criar música»:** descreves o ambiente e escolhes de 15 segundos a 3 minutos. É só instrumental e usa a tua conta Claude.
 - **«Ritmo da fala»:** abranda só onde falas depressa. Ouves o antes e o depois.
-- **«Verificar o vídeo»** e **«Versões deste vídeo»:** vês o que convém corrigir e comparas versões antes de exportar.
+- **«Verificar o vídeo»** e **«Versões deste vídeo»:** vês o que convém corrigir e comparas versões antes de exportar. Desde a 1.9.14 avisa também quando a fala ficou cortada demais e quando aparece uma imagem solta por um instante.
 - **«Preparar entrega»** e **«Projeto para outro editor (em teste)»**, ao pé do «Exportar»: juntas os ficheiros com nomes certos ou continuas no Premiere ou no DaVinci Resolve. Títulos, transições e efeitos ficam de fora.
 - **Uma voz por personagem** (desde a 1.9.13), em **«Narração»**: escreves uma conversa e a narração sai em diálogo, com as legendas certas. Mudar uma fala não obriga a refazer as outras.
 - **Nomes e marcas** (desde a 1.9.13), em **«Legendas»**: escreve-los uma vez e o Editor, os Cortes e o Pessoal passam a ouvi-los melhor. As palavras com dúvida ficam assinaladas, para as confirmares.
 - **As legendas das tuas vozes** (desde a 1.9.13): as das vozes que crias na app descarregam-se em SRT e VTT.
 - **Vídeos acessíveis** (desde a 1.9.11), em **Exportar › Acessibilidade**: juntas às legendas da entrega sons como a música, para quem não ouve, e uma voz lê nas pausas o que escreveres, para quem não vê. Sai num vídeo à parte.
 - **Vídeos grandes** (desde a 1.9.13): o Editor e o Copy & Paste aceitam ficheiros até 4 GB e, se o disco estiver cheio, dizem quantos GB são precisos.
+- **Vídeos longos** (desde a 1.9.14): depois dos 10 minutos tudo fica no sítio, mesmo com centenas de cortes. **«Acertar pelo som»** acerta a gravação do ecrã com a da câmara, e **«Cara no canto»** põe a tua cara, pequena, por cima do ecrã.
+- **«Repetir ao longo do vídeo»** (desde a 1.9.14): mostra um anúncio ou um lembrete de tantos em tantos minutos, sem tapar os títulos. Em cada marca, **«Regras de edição»** guarda o ritmo dos cortes, os anúncios e o canto da cara.
+- **As legendas acompanham a linha do tempo** (desde a 1.9.14): quando cortas, mudas a velocidade ou fechas espaços, saem as palavras cortadas, as outras ficam no sítio e as tuas correções mantêm-se.
 
 ### Resultados
 
@@ -218,6 +223,8 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 2. Escolhe a língua das legendas.
 3. Carrega em **Criar cortes**.
 
+Desde a 1.9.14 vês quanto tempo o teu PC demora a escolher os momentos e, se for lento, ficas logo com uma escolha mais simples. Se usas a tua chave do Gemini, vês antes de começar o que é enviado à Google.
+
 ## Legendas e voz no teu PC
 
 - **Legendas.** O Estúdio ouve a voz do vídeo e escreve as legendas com o tempo de cada palavra, em português, inglês e mais 13 línguas.
@@ -227,10 +234,12 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 - Com placa gráfica são mais rápidas; sem ela, correm no processador.
 - **Mais vozes** (desde a 1.9.7): cada uma só descarrega quando carregas no botão, e antes vês o tamanho e o tempo.
 - **Procura a voz com palavras tuas** (desde a 1.9.11): escreves «feminina, grave e calma» e o Estúdio mostra as que mais se aproximam e diz porquê. Funciona sem Internet.
+- **Legendas das vozes online** (desde a 1.9.14): para legendar uma voz online feita na app já não é preciso descarregar nada.
 
 ## O assistente e a tua conta de IA
 
 - O assistente trabalha contigo dentro do Estúdio: ajuda a montar no Editor e responde no Início.
+- **Duas ajudas a pedido** (desde a 1.9.14), em **Ferramentas**: **«Vídeo longo para o YouTube»** e **«Diretor de miniaturas»**. Só entram quando as pedes.
 - **Não tem limite do nosso lado**, porque usa a tua própria conta de IA.
 - **O agente** precisa de uma chave de IA tua. A do Gemini tem uma versão grátis: cria-a no Google AI Studio e cola-a em **Conta & ligações › Chaves privadas**. Se tens o Ollama no PC, também serve, sem chave.
 - **O assistente do Editor** e algumas funções, como criar música, precisam de uma conta **Claude paga (Pro ou Max)**.
@@ -250,20 +259,16 @@ Tira os melhores momentos de um vídeo longo e deixa-os prontos para o telemóve
 
 ## Dinheiro
 
-![A área Dinheiro](dinheiro.webp)
-
 | Página | Para quê |
 |---|---|
-| **Resumo** | Quanto ganhaste com os convites e o próximo passo. |
-| **Convida e ganha** | O teu link. Ganhas 40 % do primeiro pagamento de cada amigo que compre por ele, e o teu amigo tem 10 % de desconto. O link aparece depois de ativares uma chave comprada na Whop. |
-| **Monetizar** | Formas de ganhar dinheiro com cada estúdio, passo a passo. |
+| **Resumo** | Os teus convites e o próximo passo. |
+| **Convida e ganha** | O teu link para convidar amigos. Vendas em pausa: por agora, os convites não dão ganhos. |
+| **Monetizar** | 12 aulas por ordem, com o que fazer em cada uma, e as regras do YouTube para ganhar dinheiro (desde a 1.9.14). Nenhuma aula promete ganhos. |
 | **Desafios** | O desafio do mês. Ainda não começou. |
 
-![Convida e ganha no KCU Estúdio](../img/convida.webp)
+## O que há de novo na 1.9.14
 
-## O que há de novo na 1.9.13
-
-Escreve uma conversa e dá uma voz a cada personagem. Edita vídeos até 4 GB, faz o primeiro vídeo com mais facilidade e vê onde as pessoas deixam de ver os teus.
+Com a key grátis ou o plano Criador, fazes até 5 vídeos longos por semana. E o Editor aguenta vídeos de mais de 10 minutos, com o ecrã e a câmara acertados pelo som.
 
 Tudo o que mudou: [novidades](../CHANGELOG.pt-PT.md).
 

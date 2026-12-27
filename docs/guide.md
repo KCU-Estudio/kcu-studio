@@ -14,7 +14,7 @@ What each part does and how to use it. The app speaks English and 9 other langua
 - [The assistant and your AI account](#the-assistant-and-your-ai-account)
 - [Publishing and channels](#publishing-and-channels)
 - [Money](#money)
-- [What is new in 1.9.13](#what-is-new-in-1913)
+- [What is new in 1.9.14](#what-is-new-in-1914)
 - [When something does not work](#when-something-does-not-work)
 
 ## The first launch
@@ -108,6 +108,8 @@ You can also use **«Diz ao agente o que queres»** (Tell the agent what you wan
 
 **What it does.** Long films for faceless channels, from the idea to sending. The film goes through **14 steps**, and each step only closes with proof that it was done.
 
+With the free key or the Creator (Criador) plan, you make up to **5 long videos a week**, from topic to finished video (since 1.9.14). Before the first one, the Studio shows what it sends to count them and asks for your OK. With Complete (Completo) there is no such limit.
+
 ![Creating a film in Dark](dark-criar.webp)
 
 **How to use it**
@@ -183,13 +185,16 @@ Six templates that put the video together in one click: **Reels/TikTok, YouTube 
 - **Prepare for the world** (Preparar para o mundo): choose the languages and get chapters, titles, descriptions, captions and dubbing to review and approve.
 - **Audio › Create music** (Áudio › Criar música): describe the mood and choose from 15 seconds to 3 minutes. Instrumental only, and it uses your Claude account.
 - **Speech pace** (Ritmo da fala): slows down only where you talk fast. You listen to before and after.
-- **Check the video** (Verificar o vídeo) and **Versions of this video** (Versões deste vídeo): see what is worth fixing and compare versions before you export.
+- **Check the video** (Verificar o vídeo) and **Versions of this video** (Versões deste vídeo): see what is worth fixing and compare versions before you export. Since 1.9.14 it also warns you when the speech is cut too much and when a stray image shows up for an instant.
 - **Prepare delivery** (Preparar entrega) and **Project for another editor (in testing)**, next to Export: gather the files with the right names, or carry on in Premiere or DaVinci Resolve. Titles, transitions and effects are left out.
 - **A voice for each character** (since 1.9.13), in **Narration** (Narração): write a conversation and the narration comes out as a dialogue, with the right captions. Changing one line does not mean redoing the others.
 - **Names and brands** (since 1.9.13), in **Captions** (Legendas): write them once and the Editor, Clips and Personal hear them better. Uncertain words are marked so you can confirm them.
 - **Captions of your voices** (since 1.9.13): the ones for the voices you create in the app can be downloaded as SRT and VTT.
 - **Accessible videos** (since 1.9.11), in **Export › Accessibility** (Exportar › Acessibilidade): add sounds such as music to the delivery captions, for people who cannot hear, and have a voice read what you write in the pauses, for people who cannot see. It goes in a separate video.
 - **Large videos** (since 1.9.13): the Editor and Copy & Paste take files up to 4 GB and, if the disk is full, tell you how many GB you need.
+- **Long videos** (since 1.9.14): past 10 minutes everything stays in place, even with hundreds of cuts. **Sync by sound** (Acertar pelo som) lines up your screen recording with the camera one, and **Face in the corner** (Cara no canto) puts your face, small, over the screen.
+- **Repeat along the video** (Repetir ao longo do vídeo, since 1.9.14): shows an ad or a reminder every few minutes without covering the titles. For each brand, **Editing rules** (Regras de edição) keeps the pace of the cuts, the ads and the corner for your face.
+- **Captions follow the timeline** (since 1.9.14): when you cut, change the speed or close gaps, the words you cut go away, the others stay in place and your corrections are kept.
 
 ### Results
 
@@ -218,6 +223,8 @@ It takes the best moments from a long video and leaves them ready for the phone.
 2. Choose the language of the captions.
 3. Press **Criar cortes** (Create clips).
 
+Since 1.9.14 you see how long your PC takes to choose the moments and, if it is slow, you can go straight for a simpler choice. If you use your own Gemini key, you see what is sent to Google before you start.
+
 ## Captions and voice on your PC
 
 - **Captions.** The Studio listens to the video's voice and writes the captions with the timing of each word, in Portuguese, English and 13 more languages.
@@ -227,10 +234,12 @@ It takes the best moments from a long video and leaves them ready for the phone.
 - With a graphics card they are faster; without one, they run on the processor.
 - **More voices** (since 1.9.7): each one only downloads when you press the button, and before that you see the size and the time.
 - **Find a voice in your own words** (since 1.9.11): type "female, deep and calm" and the Studio shows the closest ones and says why. It works without Internet.
+- **Captions for online voices** (since 1.9.14): captioning an online voice made in the app no longer needs any download.
 
 ## The assistant and your AI account
 
 - The assistant works with you inside the Studio: it helps you put things together in the Editor and answers on Home.
+- **Two helpers you ask for** (since 1.9.14), in **Tools** (Ferramentas): **Long YouTube video** (Vídeo longo para o YouTube) and **Thumbnail director** (Diretor de miniaturas). They only step in when you ask for them.
 - **It has no limit on our side**, because it uses your own AI account.
 - **The agent** needs an AI key of your own. The Gemini one has a free version: create it in Google AI Studio and paste it in **Account & links › Private keys**. If you have Ollama on the PC, that works too, with no key.
 - **The Editor assistant** and some features, such as creating music, need a **paid Claude account (Pro or Max)**.
@@ -250,20 +259,16 @@ It takes the best moments from a long video and leaves them ready for the phone.
 
 ## Money
 
-![The Money area](dinheiro.webp)
-
 | Page | What for |
 |---|---|
-| **Resumo** (Overview) | How much you earned from invites and the next step. |
-| **Convida e ganha** (Invite and earn) | Your link. You earn 40% of the first payment of each friend who buys through it, and your friend gets 10% off. The link appears after you activate a key bought on Whop. |
-| **Monetizar** (Monetise) | Ways to earn money with each studio, step by step. |
+| **Resumo** (Overview) | Your invites and the next step. |
+| **Convida e ganha** (Invite and earn) | Your link to invite friends. Sales are paused: for now, invites don’t earn anything. |
+| **Monetizar** (Monetise) | 12 lessons in order, with what to do in each one, and YouTube’s rules for earning money (since 1.9.14). No lesson promises earnings. |
 | **Desafios** (Challenges) | The challenge of the month. It has not started yet. |
 
-![Invite and earn in KCU Estúdio](../img/convida.webp)
+## What is new in 1.9.14
 
-## What is new in 1.9.13
-
-Write a conversation and give each character a voice. Edit videos up to 4 GB, make your first video more easily and see where people stop watching yours.
+With the free key or the Criador plan, you make up to 5 long videos a week. And the Editor handles videos over 10 minutes, with your screen and camera synced by sound.
 
 Everything that changed: [changelog](../CHANGELOG.md).
 

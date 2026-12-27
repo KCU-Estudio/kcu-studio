@@ -2,6 +2,22 @@
 
 [English](CHANGELOG.md) · **Português (Portugal)**
 
+## Versão 1.9.14 (25/12/2026)
+
+- No Dark, com a key grátis ou o plano Criador, fazes até 5 vídeos longos por semana, do tema ao vídeo final. Antes do primeiro, o Estúdio mostra o que envia para os contar e pede o teu sim. Com o Completo não há este limite. Trabalha com a tua IA: cada vídeo gasta do limite ou do saldo da tua conta.
+- No Editor, os vídeos longos ficaram mais fáceis: depois dos 10 minutos tudo fica no sítio, mesmo com centenas de cortes. «Acertar pelo som» acerta a gravação do ecrã com a da câmara, e «Cara no canto» põe a tua cara, pequena, por cima do ecrã.
+- No Editor, «Repetir ao longo do vídeo» mostra um anúncio ou um lembrete de tantos em tantos minutos, sem tapar os títulos. Em cada marca, «Regras de edição» guarda o ritmo dos cortes, os anúncios e o canto da cara.
+- As legendas acompanham o que fazes na linha do tempo: quando cortas, mudas a velocidade ou fechas espaços, saem as palavras cortadas, as outras ficam no sítio e as tuas correções mantêm-se.
+- Nos Cortes, vês quanto tempo o teu PC demora a escolher os momentos e, se for lento, ficas logo com uma escolha mais simples. Se usas a tua chave do Gemini, vês antes de começar o que é enviado à Google.
+- «Verificar o vídeo» avisa também quando a fala ficou cortada demais e quando aparece uma imagem solta por um instante.
+- Em «Dinheiro» › «Monetizar» tens 12 aulas por ordem, com o que fazer em cada uma, e as regras do YouTube para ganhar dinheiro, também as que mudam a 1 de fevereiro de 2027. Nenhuma aula promete ganhos.
+- No Dark, a narração sai na língua do filme sem mexeres em nada, mesmo sem chaves. Há quatro vozes novas: Andrew EN e Ava EN para inglês, Álvaro e Elvira para espanhol.
+- No Dark, «Ver a ser editado» mostra todas as cenas do vídeo longo, as pessoas desenhadas mexem-se bem e o vídeo pronto aparece logo em «Como fica». Podes pedir a narração mais lenta ou com outra voz, e as legendas já não deixam uma palavra sozinha no ecrã.
+- Duas ajudas novas para o teu assistente, em «Ferramentas»: «Vídeo longo para o YouTube» e «Diretor de miniaturas». Só entram quando as pedes.
+- Para legendar uma voz online feita na app já não é preciso descarregar nada. A linha «Voz» mostra sempre a voz que foi usada, e um estilo pronto já não a troca.
+- No lixo, apagar e recuperar faz-se por inteiro ou não muda nada. As gravações antigas do Pessoal voltam a aparecer, para as recuperares ou apagares quando quiseres.
+- As legendas amarelas do Pessoal e do Editor leem-se melhor em fundos claros. Os moldes que já criaste só mudam se carregares em «Atualizar para o estilo mais recente».
+
 ## Versão 1.9.13 (24/12/2026)
 
 - Escreve uma conversa e dá uma voz a cada personagem: a narração sai em diálogo, com as legendas certas, e mudar uma fala não obriga a refazer as outras. Está na janela «Voz» (Ctrl K), em «Gravar», e em «Narração», no Editor.

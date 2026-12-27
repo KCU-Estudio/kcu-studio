@@ -2,6 +2,22 @@
 
 **English** · [Português (Portugal)](CHANGELOG.pt-PT.md)
 
+## Version 1.9.14 (25 Dec 2026)
+
+- In Dark, with the free key or the Criador plan, you make up to 5 long videos a week, from topic to finished video. Before the first one, the Studio shows what it sends to count them and asks for your OK. With Completo there is no such limit. It works with your own AI: each video uses some of your account's limit or balance.
+- In the Editor, long videos are easier: past 10 minutes everything stays in place, even with hundreds of cuts. “Sync by sound” lines up your screen recording with the camera one, and “Face in the corner” puts your face, small, over the screen.
+- In the Editor, “Repeat along the video” shows an ad or a reminder every few minutes without covering the titles. For each brand, “Editing rules” keeps the pace of the cuts, the ads and the corner for your face.
+- Captions follow what you do on the timeline: when you cut, change the speed or close gaps, the words you cut go away, the others stay in place and your corrections are kept.
+- In Clips, you see how long your PC takes to choose the moments and, if it is slow, you can go straight for a simpler choice. If you use your own Gemini key, you see what is sent to Google before you start.
+- “Check the video” now also warns you when the speech is cut too much and when a stray image shows up for an instant.
+- In “Money” › “Monetise” you have 12 lessons in order, with what to do in each one, and YouTube's rules for earning money, including the ones that change on 1 February 2027. No lesson promises earnings.
+- In Dark, the narration comes out in the film’s language without you changing anything, even without keys. There are four new voices: Andrew EN and Ava EN for English, Álvaro and Elvira for Spanish.
+- In Dark, “Watch it being edited” shows every scene of the long video, drawn people move properly and the finished video appears right away in “How it looks”. You can ask for slower narration or another voice, and subtitles no longer leave a single word alone on screen.
+- Two new helpers for your assistant, in “Tools”: “Long YouTube video” and “Thumbnail director”. They only step in when you ask for them.
+- Captioning an online voice made in the app no longer needs any download. The “Voice” line always shows the voice that was used, and a ready-made style no longer changes it.
+- In the bin, deleting and recovering either happens completely or changes nothing. Old recordings from Personal show up again, so you can recover or delete them whenever you like.
+- Yellow captions in Personal and the Editor are easier to read on light backgrounds. The templates you already made only change if you press “Update to the latest style”.
+
 ## Version 1.9.13 (24 Dec 2026)
 
 - Write a conversation and give each character a voice: the narration comes out as a dialogue, with the right captions, and changing one line doesn't mean redoing the others. It's in the “Voice” window (Ctrl K), under “Record”, and in “Narration”, in the Editor.

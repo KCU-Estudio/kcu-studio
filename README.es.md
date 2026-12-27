@@ -14,7 +14,7 @@
 
 > Esta es la versión corta. La guía completa está en [inglés](README.md) y en [portugués](README.pt-PT.md). La aplicación está en español y en 9 idiomas más.
 
-**[🌐 Sitio web](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver los planes](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
+**[🌐 Sitio web](https://lab.gguerreiro232.com/estudio/)** · **[📋 Ver los planes](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
 ![El Editor de KCU Estúdio con un vídeo terminado](docs/editor-montado.webp)
 
@@ -48,11 +48,11 @@ Una aplicación para Windows que lleva un vídeo de la idea al archivo listo par
 
 | Plan | Qué abre |
 |---|---|
-| **Grátis (gratuito)** | El Editor, Pessoal y Cortes (hasta 3 clips por vídeo). Sin clave de activación, sin tarjeta y sin límite de tiempo. |
+| **Grátis (gratuito)** | El Editor, Pessoal y Cortes (hasta 3 clips por vídeo). Sin clave de activación, sin tarjeta y sin límite de tiempo. Con la clave gratuita de la tienda, también hasta 5 vídeos largos por semana en Dark. |
 | **Criador** | Todo lo del plan gratuito, más Cortes sin límite, voces avanzadas, subtítulos en otros idiomas y publicación programada. |
-| **Completo** | Todo: también Dark, Copy & Paste y toda la música, sonidos, portadas, transiciones y estilos. |
+| **Completo** | Todo: también Dark sin límite semanal, Copy & Paste y toda la música, sonidos, portadas, transiciones y estilos. |
 
-También puedes probar Completo gratis: **12 horas de uso**, para gastar en **14 días**. Esta prueba necesita una clave de activación, que no cuesta nada [en la tienda](https://whop.com/kcu-estudio-8e1c/). Los precios están solo en el [sitio web](https://lab.gguerreiro232.com/estudio/#precos).
+También puedes probar Completo gratis: **12 horas de uso**, para gastar en **14 días**. Esta prueba necesita una clave de activación, que no cuesta nada [en la tienda](https://whop.com/kcu-estudio-8e1c/). Las ventas están en pausa por ahora.
 
 ## Privacidad
 

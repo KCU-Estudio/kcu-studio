@@ -14,7 +14,7 @@
 
 > Esta é a versão curta. O guia completo está em [inglês](README.md) e em [português de Portugal](README.pt-PT.md). O aplicativo está em português do Brasil e em mais 9 idiomas.
 
-**[🌐 Site](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
+**[🌐 Site](https://lab.gguerreiro232.com/estudio/)** · **[📋 Ver os planos](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Instalador](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
 ![O Editor do KCU Estúdio com um vídeo montado](docs/editor-montado.webp)
 
@@ -48,11 +48,11 @@ Um aplicativo para Windows que leva um vídeo da ideia ao arquivo pronto para pu
 
 | Plano | O que abre |
 |---|---|
-| **Grátis** | O Editor, o Pessoal e os Cortes (até 3 por vídeo). Sem chave de ativação, sem cartão e sem prazo. |
+| **Grátis** | O Editor, o Pessoal e os Cortes (até 3 por vídeo). Sem chave de ativação, sem cartão e sem prazo. Com a chave grátis da loja, também até 5 vídeos longos por semana no Dark. |
 | **Criador** | Tudo do plano grátis, mais Cortes sem limite, vozes avançadas, legendas em outros idiomas e publicação agendada. |
-| **Completo** | Tudo: também o Dark, o Copy & Paste e todas as músicas, sons, capas, transições e estilos. |
+| **Completo** | Tudo: também o Dark sem limite por semana, o Copy & Paste e todas as músicas, sons, capas, transições e estilos. |
 
-Você também pode experimentar o Completo de graça: **12 horas de uso**, para gastar em até **14 dias**. Este teste precisa de uma chave de ativação, que não custa nada [na loja](https://whop.com/kcu-estudio-8e1c/). Os preços estão só no [site](https://lab.gguerreiro232.com/estudio/#precos).
+Você também pode experimentar o Completo de graça: **12 horas de uso**, para gastar em até **14 dias**. Este teste precisa de uma chave de ativação, que não custa nada [na loja](https://whop.com/kcu-estudio-8e1c/). As vendas estão em pausa por enquanto.
 
 ## Privacidade
 

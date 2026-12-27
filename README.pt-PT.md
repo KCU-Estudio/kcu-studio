@@ -10,7 +10,7 @@
 
 [![Descarregar para Windows](https://img.shields.io/badge/Descarregar_para_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![Ver os planos](https://img.shields.io/badge/Ver_os_planos-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Versão **1.9.13** (24/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
+Versão **1.9.14** (25/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
 
 [Guia](docs/guia.md) · [Novidades](CHANGELOG.pt-PT.md) · [Site](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -64,7 +64,7 @@ Tem também os **Cortes** (o melhor de um vídeo longo), o **Realizador** (da id
 | | |
 |---|---|
 | **Sistema** | Windows 11. Não há versão para Mac nem para Linux. |
-| **Uma chave de ativação** | Só para os planos pagos e para as 12 horas grátis do Completo. O plano Grátis não pede chave nem cartão. |
+| **Uma chave de ativação** | Só para as 12 horas grátis do Completo, para os 5 vídeos longos grátis por semana no Dark e para os planos pagos. Para os dois primeiros casos, a chave não custa nada. Nada mais no plano Grátis pede chave, e não é preciso cartão. |
 | **Placa gráfica** | Não é obrigatória para as legendas e a voz: com placa são mais rápidas, sem placa correm no processador, mais devagar. |
 | **Espaço em disco** | Conta com 10 GB livres. O instalador tem 0,6 MB e descarrega cerca de 1 GB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
 | **Língua da app** | Português de Portugal ou do Brasil, inglês, espanhol, francês, alemão, chinês, hindi, árabe, japonês ou russo. |
@@ -75,13 +75,13 @@ Tem também os **Cortes** (o melhor de um vídeo longo), o **Realizador** (da id
 
 | Plano | O que abre |
 |---|---|
-| **Grátis** | O Editor, o Pessoal e os Cortes (até 3 por vídeo). Sem chave, sem cartão e sem prazo. |
+| **Grátis** | O Editor, o Pessoal e os Cortes (até 3 por vídeo). Sem chave, sem cartão e sem prazo. Com a chave grátis da loja, também até 5 vídeos longos por semana no Dark. |
 | **Criador** | Tudo o que o Grátis tem, mais Cortes sem limite, vozes avançadas, legendas noutras línguas, publicação agendada e o «Trabalho». |
-| **Completo** | Tudo: também o Dark, o Copy & Paste e todas as músicas, sons, capas, transições e estilos. |
+| **Completo** | Tudo: também o Dark sem limite por semana, o Copy & Paste e todas as músicas, sons, capas, transições e estilos. |
 
-**Experimenta o Completo antes de pagar:** tens **12 horas de uso** grátis. O tempo só conta enquanto usas o Estúdio e tens **14 dias** para o gastar. Ao contrário do plano Grátis, precisa de uma chave de ativação, que não custa nada [na loja](https://whop.com/kcu-estudio-8e1c/).
+**Experimenta o Completo de graça:** tens **12 horas de uso**. O tempo só conta enquanto usas o Estúdio e tens **14 dias** para o gastar. Ao contrário do plano Grátis, precisa de uma chave de ativação, que não custa nada [na loja](https://whop.com/kcu-estudio-8e1c/).
 
-Se um plano pago acabar, voltas ao Grátis e o teu trabalho continua todo lá. Os preços estão só no [site](https://lab.gguerreiro232.com/estudio/#precos).
+Se um plano pago acabar, voltas ao Grátis e o teu trabalho continua todo lá. As vendas estão em pausa por agora.
 
 ## Privacidade
 
@@ -98,7 +98,7 @@ Se um plano pago acabar, voltas ao Grátis e o teu trabalho continua todo lá. O
 Não. É para Windows 11.
 
 **Quanto custa?**
-Há um plano Grátis. Os preços dos outros estão na [página do KCU Estúdio](https://lab.gguerreiro232.com/estudio/#precos).
+O plano Grátis não custa nada e não tem prazo. As vendas dos outros planos estão em pausa por agora.
 
 **Preciso de uma conta de IA?**
 O agente precisa de uma chave de IA tua: a do Gemini tem uma versão grátis. O assistente do Editor e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nada disto está incluído no preço. Para editar à mão não precisas de nenhuma. As legendas são feitas no teu PC.
@@ -106,8 +106,8 @@ O agente precisa de uma chave de IA tua: a do Gemini tem uma versão grátis. O 
 **Preciso de placa gráfica?**
 Não para as legendas e a voz: sem placa correm no processador, mais devagar.
 
-**Posso experimentar antes de pagar?**
-Sim. O plano Grátis não tem prazo, e o Completo tem 12 horas de uso grátis. Ver [Planos](#planos).
+**Posso experimentar o Completo de graça?**
+Sim. Tens 12 horas de uso, com uma chave grátis. O plano Grátis não tem prazo. Ver [Planos](#planos).
 
 **O Estúdio publica sozinho?**
 Só o que aprovaste, à hora que escolheste. Nada é publicado sem dizeres que sim.
@@ -116,6 +116,19 @@ Só o que aprovaste, à hora que escolheste. Nada é publicado sem dizeres que s
 Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
 
 ## O que há de novo
+
+### Versão 1.9.14 (25/12/2026)
+
+- No Dark, com a key grátis ou o plano Criador, fazes até 5 vídeos longos por semana, do tema ao vídeo final. Antes do primeiro, o Estúdio mostra o que envia para os contar e pede o teu sim. Com o Completo não há este limite. Trabalha com a tua IA: cada vídeo gasta do limite ou do saldo da tua conta.
+- No Editor, os vídeos longos ficaram mais fáceis: depois dos 10 minutos tudo fica no sítio, mesmo com centenas de cortes. «Acertar pelo som» acerta a gravação do ecrã com a da câmara, e «Cara no canto» põe a tua cara, pequena, por cima do ecrã.
+- No Editor, «Repetir ao longo do vídeo» mostra um anúncio ou um lembrete de tantos em tantos minutos, sem tapar os títulos. Em cada marca, «Regras de edição» guarda o ritmo dos cortes, os anúncios e o canto da cara.
+- As legendas acompanham o que fazes na linha do tempo: quando cortas, mudas a velocidade ou fechas espaços, saem as palavras cortadas, as outras ficam no sítio e as tuas correções mantêm-se.
+- Nos Cortes, vês quanto tempo o teu PC demora a escolher os momentos e, se for lento, ficas logo com uma escolha mais simples. Se usas a tua chave do Gemini, vês antes de começar o que é enviado à Google.
+- «Verificar o vídeo» avisa também quando a fala ficou cortada demais e quando aparece uma imagem solta por um instante.
+- Em «Dinheiro» › «Monetizar» tens 12 aulas por ordem, com o que fazer em cada uma, e as regras do YouTube para ganhar dinheiro, também as que mudam a 1 de fevereiro de 2027. Nenhuma aula promete ganhos.
+- No Dark, a narração sai na língua do filme sem mexeres em nada, mesmo sem chaves. Há quatro vozes novas: Andrew EN e Ava EN para inglês, Álvaro e Elvira para espanhol.
+- No Dark, «Ver a ser editado» mostra todas as cenas do vídeo longo, as pessoas desenhadas mexem-se bem e o vídeo pronto aparece logo em «Como fica». Podes pedir a narração mais lenta ou com outra voz, e as legendas já não deixam uma palavra sozinha no ecrã.
+- Duas ajudas novas para o teu assistente, em «Ferramentas»: «Vídeo longo para o YouTube» e «Diretor de miniaturas». Só entram quando as pedes.
 
 ### Versão 1.9.13 (24/12/2026)
 
@@ -127,11 +140,6 @@ Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.
 - No Editor, em «Legendas», escreve uma vez os nomes e as marcas que usas: o Editor, os Cortes e o Pessoal passam a ouvi-los melhor. As palavras com dúvida ficam assinaladas, para as confirmares antes de traduzir. Traduzir pede o plano Criador ou o Completo.
 - As legendas já não inventam frases nos momentos sem fala e, no Pessoal, saem na língua em que falas. Em chinês e japonês, as palavras, os nomes e os números ficam inteiros.
 - Em monitores grandes e em 4K, o Estúdio e o Editor aparecem maiores e leem-se bem. Em portáteis pequenos, o vídeo já não fica tapado e os botões principais estão sempre à vista.
-
-### Versão 1.9.12 (23/12/2026)
-
-- No Pessoal, descarregar as legendas volta a funcionar. Só se faz uma vez; depois funcionam no teu PC, sem Internet e sem custos.
-- «Cancelar» nas tarefas do Editor volta a funcionar: podes parar uma exportação a meio ou tirar um trabalho da fila.
 
 As versões anteriores estão nas [novidades](CHANGELOG.pt-PT.md).
 

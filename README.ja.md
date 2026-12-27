@@ -14,7 +14,7 @@
 
 > これは短縮版です。完全なガイドは[英語版](README.md)と[ポルトガル語版](README.pt-PT.md)にあります。アプリは日本語を含む10言語に対応しています。
 
-**[🌐 ウェブサイト](https://lab.gguerreiro232.com/estudio/)** · **[🛒 プランを見る](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ インストーラー](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
+**[🌐 ウェブサイト](https://lab.gguerreiro232.com/estudio/)** · **[📋 プランを見る](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ インストーラー](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
 ![完成した動画を開いたKCU EstúdioのEditor](docs/editor-montado.webp)
 
@@ -48,11 +48,11 @@
 
 | プラン | 使えるもの |
 |---|---|
-| **無料（Grátis）** | Editor、パーソナル、カット（Cortes、動画1本につき3本まで）。アクティベーションキーもカードも不要で、期限もありません。 |
+| **無料（Grátis）** | Editor、パーソナル、カット（Cortes、動画1本につき3本まで）。アクティベーションキーもカードも不要で、期限もありません。ショップの無料キーがあれば、Darkで長尺動画も週に5本まで作れます。 |
 | **Criador** | 無料プランのすべてに加えて、本数無制限のカット、高度な音声、ほかの言語の字幕、予約投稿。 |
-| **Completo** | すべて。Dark、Copy & Paste、すべての音楽、効果音、カバー、トランジション、スタイルも使えます。 |
+| **Completo** | すべて。週の上限なしのDark、Copy & Paste、すべての音楽、効果音、カバー、トランジション、スタイルも使えます。 |
 
-Completoを無料で試すこともできます。**12時間分の利用**を**14日間**のうちに使えます。お試しにはアクティベーションキーが必要で、[ショップ](https://whop.com/kcu-estudio-8e1c/)で無料で入手できます。価格は[ウェブサイト](https://lab.gguerreiro232.com/estudio/#precos)だけに掲載しています。
+Completoを無料で試すこともできます。**12時間分の利用**を**14日間**のうちに使えます。お試しにはアクティベーションキーが必要で、[ショップ](https://whop.com/kcu-estudio-8e1c/)で無料で入手できます。現在、販売を一時停止しています。
 
 ## プライバシー
 

@@ -10,7 +10,7 @@
 
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![See the plans](https://img.shields.io/badge/See_the_plans-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Version **1.9.13** (24 Dec 2026) · Windows 11 · 10 languages · beta · free plan, no card
+Version **1.9.14** (25 Dec 2026) · Windows 11 · 10 languages · beta · free plan, no card
 
 [Guide](docs/guide.md) · [What is new](CHANGELOG.md) · [Website](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -64,7 +64,7 @@ First time? [See the first launch](docs/guide.md#the-first-launch).
 | | |
 |---|---|
 | **System** | Windows 11. There is no version for Mac or Linux. |
-| **An activation key** | Only for the paid plans and for the 12 free hours of Complete (Completo). The Free (Grátis) plan does not ask for a key or a card. |
+| **An activation key** | Only for the 12 free hours of Complete (Completo), for the 5 free long videos a week in Dark and for the paid plans. For the first two, the key costs nothing. Nothing else in the Free (Grátis) plan asks for a key, and no card is needed. |
 | **Graphics card** | Not required for captions and voice: with a card they are faster, without one they run on the processor, more slowly. |
 | **Disk space** | Count on 10 GB free. The installer is 0.6 MB and downloads about 1 GB. Captions on the PC are another 486 MB, and only when you press the button. |
 | **App language** | Portuguese (Portugal and Brazil), English, Spanish, French, German, Chinese, Hindi, Arabic, Japanese or Russian. |
@@ -75,13 +75,13 @@ First time? [See the first launch](docs/guide.md#the-first-launch).
 
 | Plan | What it opens |
 |---|---|
-| **Free (Grátis)** | The Editor, Personal and Clips (up to 3 per video). No activation key, no card and no time limit. |
+| **Free (Grátis)** | The Editor, Personal and Clips (up to 3 per video). No activation key, no card and no time limit. With the free key from the shop, also up to 5 long videos a week in Dark. |
 | **Creator (Criador)** | Everything Free has, plus unlimited Clips, advanced voices, captions in other languages, scheduled publishing and Team (Trabalho). |
-| **Complete (Completo)** | Everything: also Dark, Copy & Paste and all the music, sounds, covers, transitions and styles. |
+| **Complete (Completo)** | Everything: also Dark with no weekly limit, Copy & Paste and all the music, sounds, covers, transitions and styles. |
 
-**Try Complete (Completo) before you pay:** you get **12 hours of use**, free. The time only counts while you use the Studio and you have **14 days** to spend it. Unlike the Free plan, this trial needs an activation key, which costs nothing [in the shop](https://whop.com/kcu-estudio-8e1c/).
+**Try Complete (Completo) for free:** you get **12 hours of use**. The time only counts while you use the Studio and you have **14 days** to spend it. Unlike the Free plan, this trial needs an activation key, which costs nothing [in the shop](https://whop.com/kcu-estudio-8e1c/).
 
-If a paid plan ends, you go back to Free and all your work is still there. Prices are only on the [website](https://lab.gguerreiro232.com/estudio/#precos).
+If a paid plan ends, you go back to Free and all your work is still there. Sales are paused for now.
 
 ## Privacy
 
@@ -98,7 +98,7 @@ If a paid plan ends, you go back to Free and all your work is still there. Price
 No. It is for Windows 11.
 
 **How much does it cost?**
-There is a Free plan. The prices of the others are on the [KCU Estúdio page](https://lab.gguerreiro232.com/estudio/#precos).
+The Free plan costs nothing and has no time limit. Sales of the other plans are paused for now.
 
 **Do I need an AI account?**
 The agent needs an AI key of your own: the Gemini one has a free version. The Editor assistant and some features, such as creating music, need a paid Claude account (Pro or Max). Neither is included in the price. Editing by hand needs none. The captions are made on your PC.
@@ -106,8 +106,8 @@ The agent needs an AI key of your own: the Gemini one has a free version. The Ed
 **Do I need a graphics card?**
 Not for captions and voice: without a card they run on the processor, more slowly.
 
-**Can I try it before paying?**
-Yes. The Free plan has no time limit, and Complete has 12 hours of free use. See [Plans](#plans).
+**Can I try Complete for free?**
+Yes. You get 12 hours of use, with a free key. The Free plan has no time limit. See [Plans](#plans).
 
 **Does the Studio publish by itself?**
 Only what you approved, at the time you chose. Nothing is published without you saying yes.
@@ -116,6 +116,19 @@ Only what you approved, at the time you chose. Nothing is published without you 
 No. One part is open to the community: the [video styles](https://github.com/KCU-Estudio/kcu-estudio-comunidade).
 
 ## What is new
+
+### Version 1.9.14 (25 Dec 2026)
+
+- In Dark, with the free key or the Criador plan, you make up to 5 long videos a week, from topic to finished video. Before the first one, the Studio shows what it sends to count them and asks for your OK. With Completo there is no such limit. It works with your own AI: each video uses some of your account's limit or balance.
+- In the Editor, long videos are easier: past 10 minutes everything stays in place, even with hundreds of cuts. “Sync by sound” lines up your screen recording with the camera one, and “Face in the corner” puts your face, small, over the screen.
+- In the Editor, “Repeat along the video” shows an ad or a reminder every few minutes without covering the titles. For each brand, “Editing rules” keeps the pace of the cuts, the ads and the corner for your face.
+- Captions follow what you do on the timeline: when you cut, change the speed or close gaps, the words you cut go away, the others stay in place and your corrections are kept.
+- In Clips, you see how long your PC takes to choose the moments and, if it is slow, you can go straight for a simpler choice. If you use your own Gemini key, you see what is sent to Google before you start.
+- “Check the video” now also warns you when the speech is cut too much and when a stray image shows up for an instant.
+- In “Money” › “Monetise” you have 12 lessons in order, with what to do in each one, and YouTube's rules for earning money, including the ones that change on 1 February 2027. No lesson promises earnings.
+- In Dark, the narration comes out in the film’s language without you changing anything, even without keys. There are four new voices: Andrew EN and Ava EN for English, Álvaro and Elvira for Spanish.
+- In Dark, “Watch it being edited” shows every scene of the long video, drawn people move properly and the finished video appears right away in “How it looks”. You can ask for slower narration or another voice, and subtitles no longer leave a single word alone on screen.
+- Two new helpers for your assistant, in “Tools”: “Long YouTube video” and “Thumbnail director”. They only step in when you ask for them.
 
 ### Version 1.9.13 (24 Dec 2026)
 
@@ -127,11 +140,6 @@ No. One part is open to the community: the [video styles](https://github.com/KCU
 - In the Editor, under “Captions”, write the names and brands you use once: the Editor, Clips and Personal then hear them better. Uncertain words are marked so you can confirm them before translating. Translating needs the Criador or Completo plan.
 - Captions no longer make up sentences when nobody is speaking and, in Personal, they come out in the language you speak. In Chinese and Japanese, words, names and numbers stay whole.
 - On large monitors and in 4K, the Studio and the Editor appear bigger and are easy to read. On small laptops, the video is no longer covered and the main buttons are always in view.
-
-### Version 1.9.12 (23 Dec 2026)
-
-- In Personal, downloading the captions works again. You only do this once; then they work on your PC, offline and at no cost.
-- “Cancel” in the Editor's tasks works again: you can stop an export halfway or take a job out of the queue.
 
 Earlier versions are in the [changelog](CHANGELOG.md).
 

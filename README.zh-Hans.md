@@ -14,7 +14,7 @@
 
 > 这是简短版。完整指南有[英文](README.md)和[葡萄牙文](README.pt-PT.md)两种。应用支持 10 种语言，包括简体中文。
 
-**[🌐 网站](https://lab.gguerreiro232.com/estudio/)** · **[🛒 查看方案](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ 安装程序](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
+**[🌐 网站](https://lab.gguerreiro232.com/estudio/)** · **[📋 查看方案](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ 安装程序](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
 ![KCU Estúdio 的 Editor，里面是一个完成的视频](docs/editor-montado.webp)
 
@@ -48,11 +48,11 @@
 
 | 方案 | 包含的内容 |
 |---|---|
-| **免费（Grátis）** | Editor、个人和片段（Cortes，每个视频最多 3 个）。不需要激活密钥，不需要银行卡，也没有时间限制。 |
+| **免费（Grátis）** | Editor、个人和片段（Cortes，每个视频最多 3 个）。不需要激活密钥，不需要银行卡，也没有时间限制。有了商店里的免费密钥，每周还可以在 Dark 里制作最多 5 个长视频。 |
 | **Criador** | 免费方案的全部内容，加上不限数量的片段、高级配音、其他语言的字幕和定时发布。 |
-| **Completo** | 全部功能：还有 Dark、Copy & Paste，以及所有音乐、音效、封面、转场和风格。 |
+| **Completo** | 全部功能：还有不限每周数量的 Dark、Copy & Paste，以及所有音乐、音效、封面、转场和风格。 |
 
-你也可以免费试用 Completo：**12 小时使用时间**，在 **14 天**内用完。试用需要激活密钥，可以[在商店](https://whop.com/kcu-estudio-8e1c/)免费获取。价格只在[网站](https://lab.gguerreiro232.com/estudio/#precos)上。
+你也可以免费试用 Completo：**12 小时使用时间**，在 **14 天**内用完。试用需要激活密钥，可以[在商店](https://whop.com/kcu-estudio-8e1c/)免费获取。目前暂停销售。
 
 ## 隐私
 

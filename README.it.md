@@ -14,7 +14,7 @@
 
 > Questa è la versione breve. La guida completa è in [inglese](README.md) e in [portoghese](README.pt-PT.md). L'app è in 10 lingue, tra cui inglese, spagnolo e francese; non è disponibile in italiano.
 
-**[🌐 Sito web](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Vedi i piani](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Programma di installazione](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
+**[🌐 Sito web](https://lab.gguerreiro232.com/estudio/)** · **[📋 Vedi i piani](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Programma di installazione](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
 ![L'Editor di KCU Estúdio con un video montato](docs/editor-montado.webp)
 
@@ -48,11 +48,11 @@ Un'applicazione per Windows che porta un video dall'idea al file pronto da pubbl
 
 | Piano | Cosa apre |
 |---|---|
-| **Grátis (gratuito)** | L'Editor, Pessoal e Cortes (fino a 3 clip per video). Senza chiave di attivazione, senza carta e senza scadenza. |
+| **Grátis (gratuito)** | L'Editor, Pessoal e Cortes (fino a 3 clip per video). Senza chiave di attivazione, senza carta e senza scadenza. Con la chiave gratuita del negozio, anche fino a 5 video lunghi a settimana in Dark. |
 | **Criador** | Tutto ciò che c'è nel piano gratuito, più Cortes senza limiti, voci avanzate, sottotitoli in altre lingue e pubblicazione programmata. |
-| **Completo** | Tutto: anche Dark, Copy & Paste e tutte le musiche, i suoni, le copertine, le transizioni e gli stili. |
+| **Completo** | Tutto: anche Dark senza limite settimanale, Copy & Paste e tutte le musiche, i suoni, le copertine, le transizioni e gli stili. |
 
-Puoi anche provare Completo gratis: **12 ore di uso**, da consumare entro **14 giorni**. Questa prova richiede una chiave di attivazione, che non costa nulla [nel negozio](https://whop.com/kcu-estudio-8e1c/). I prezzi sono solo sul [sito web](https://lab.gguerreiro232.com/estudio/#precos).
+Puoi anche provare Completo gratis: **12 ore di uso**, da consumare entro **14 giorni**. Questa prova richiede una chiave di attivazione, che non costa nulla [nel negozio](https://whop.com/kcu-estudio-8e1c/). Le vendite sono in pausa per ora.
 
 ## Privacy
 

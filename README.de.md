@@ -14,7 +14,7 @@
 
 > Das ist die Kurzfassung. Die vollständige Anleitung gibt es auf [Englisch](README.md) und [Portugiesisch](README.pt-PT.md). Die App gibt es auf Deutsch und in 9 weiteren Sprachen.
 
-**[🌐 Website](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Tarife ansehen](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Installationsprogramm](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
+**[🌐 Website](https://lab.gguerreiro232.com/estudio/)** · **[📋 Tarife ansehen](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Installationsprogramm](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
 ![Der Editor von KCU Estúdio mit einem fertigen Video](docs/editor-montado.webp)
 
@@ -48,11 +48,11 @@ Eine Windows-Anwendung, die ein Video von der Idee bis zur fertigen Datei bringt
 
 | Tarif | Was er freischaltet |
 |---|---|
-| **Grátis (kostenlos)** | Der Editor, Pessoal und Cortes (bis zu 3 Clips pro Video). Ohne Aktivierungsschlüssel, ohne Karte und ohne Zeitlimit. |
+| **Grátis (kostenlos)** | Der Editor, Pessoal und Cortes (bis zu 3 Clips pro Video). Ohne Aktivierungsschlüssel, ohne Karte und ohne Zeitlimit. Mit dem kostenlosen Schlüssel aus dem Shop auch bis zu 5 lange Videos pro Woche in Dark. |
 | **Criador** | Alles aus dem kostenlosen Tarif, dazu unbegrenzte Cortes, erweiterte Stimmen, Untertitel in anderen Sprachen und geplante Veröffentlichung. |
-| **Completo** | Alles: auch Dark, Copy & Paste und sämtliche Musik, Sounds, Cover, Übergänge und Stile. |
+| **Completo** | Alles: auch Dark ohne Wochenlimit, Copy & Paste und sämtliche Musik, Sounds, Cover, Übergänge und Stile. |
 
-Du kannst Completo auch kostenlos testen: **12 Stunden Nutzung**, einzulösen innerhalb von **14 Tagen**. Dafür brauchst du einen Aktivierungsschlüssel, den du kostenlos [im Shop](https://whop.com/kcu-estudio-8e1c/) bekommst. Preise stehen nur auf der [Website](https://lab.gguerreiro232.com/estudio/#precos).
+Du kannst Completo auch kostenlos testen: **12 Stunden Nutzung**, einzulösen innerhalb von **14 Tagen**. Dafür brauchst du einen Aktivierungsschlüssel, den du kostenlos [im Shop](https://whop.com/kcu-estudio-8e1c/) bekommst. Der Verkauf pausiert vorerst.
 
 ## Datenschutz
 

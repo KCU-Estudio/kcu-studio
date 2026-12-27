@@ -14,7 +14,7 @@
 
 > Ceci est la version courte. Le guide complet est en [anglais](README.md) et en [portugais](README.pt-PT.md). L'application existe en français et dans 9 autres langues.
 
-**[🌐 Site web](https://lab.gguerreiro232.com/estudio/)** · **[🛒 Voir les offres](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Installateur](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
+**[🌐 Site web](https://lab.gguerreiro232.com/estudio/)** · **[📋 Voir les offres](https://lab.gguerreiro232.com/estudio/#precos)** · **[⬇️ Installateur](https://github.com/KCU-Estudio/kcu-studio/releases/latest)**
 
 ![L'Éditeur de KCU Estúdio avec une vidéo montée](docs/editor-montado.webp)
 
@@ -48,11 +48,11 @@ Une application Windows qui mène une vidéo de l'idée au fichier prêt à publ
 
 | Offre | Ce qu'elle ouvre |
 |---|---|
-| **Grátis (gratuit)** | L'Éditeur, Pessoal et Cortes (jusqu'à 3 extraits par vidéo). Sans clé d'activation, sans carte et sans limite de temps. |
+| **Grátis (gratuit)** | L'Éditeur, Pessoal et Cortes (jusqu'à 3 extraits par vidéo). Sans clé d'activation, sans carte et sans limite de temps. Avec la clé gratuite de la boutique, aussi jusqu'à 5 vidéos longues par semaine dans Dark. |
 | **Criador** | Tout ce qu'offre la version gratuite, plus Cortes sans limite, voix avancées, sous-titres dans d'autres langues et publication programmée. |
-| **Completo** | Tout : aussi Dark, Copy & Paste et toutes les musiques, sons, couvertures, transitions et styles. |
+| **Completo** | Tout : aussi Dark sans limite par semaine, Copy & Paste et toutes les musiques, sons, couvertures, transitions et styles. |
 
-Tu peux aussi essayer Completo gratuitement : **12 heures d'utilisation**, à consommer en **14 jours**. Cet essai demande une clé d'activation, gratuite [dans la boutique](https://whop.com/kcu-estudio-8e1c/). Les prix sont uniquement sur le [site web](https://lab.gguerreiro232.com/estudio/#precos).
+Tu peux aussi essayer Completo gratuitement : **12 heures d'utilisation**, à consommer en **14 jours**. Cet essai demande une clé d'activation, gratuite [dans la boutique](https://whop.com/kcu-estudio-8e1c/). Les ventes sont en pause pour le moment.
 
 ## Confidentialité
 
