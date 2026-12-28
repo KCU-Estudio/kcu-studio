@@ -12,7 +12,7 @@ body:
     attributes:
       label: Versão do Estúdio / Studio version
       description: Está em Conta › Sobre. / It is in Account › About.
-      placeholder: "1.9.14"
+      placeholder: "1.9.15"
     validations:
       required: true
   - type: input

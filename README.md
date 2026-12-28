@@ -10,7 +10,7 @@
 
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![See the plans](https://img.shields.io/badge/See_the_plans-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Version **1.9.14** (25 Dec 2026) · Windows 11 · 10 languages · beta · free plan, no card
+Version **1.9.15** (27 Dec 2026) · Windows 11 · 10 languages · beta · free plan, no card
 
 [Guide](docs/guide.md) · [What is new](CHANGELOG.md) · [Website](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -68,7 +68,7 @@ First time? [See the first launch](docs/guide.md#the-first-launch).
 | **Graphics card** | Not required for captions and voice: with a card they are faster, without one they run on the processor, more slowly. |
 | **Disk space** | Count on 10 GB free. The installer is 0.6 MB and downloads about 1 GB. Captions on the PC are another 486 MB, and only when you press the button. |
 | **App language** | Portuguese (Portugal and Brazil), English, Spanish, French, German, Chinese, Hindi, Arabic, Japanese or Russian. |
-| **AI account** | The agent needs an AI key of your own: the Gemini one has a free version. The Editor assistant and some features, such as creating music, need a paid Claude account (Pro or Max). Neither is included in the price. Editing by hand needs none. |
+| **AI account** | The agent needs an AI key of your own: the Gemini one has a free version. The Editor assistant, in its usual mode, and some features, such as creating music, need a paid Claude account (Pro or Max). In the “No cost” and “Only on this PC” modes (since 1.9.15), the assistant works without Claude. Neither is included in the price. Editing by hand needs none. |
 | **Internet** | To install, activate the key, research channels, publish and talk to the agent. Captions and the voices marked "on the PC" work without Internet once downloaded. |
 
 ## Plans
@@ -101,7 +101,7 @@ No. It is for Windows 11.
 The Free plan costs nothing and has no time limit. Sales of the other plans are paused for now.
 
 **Do I need an AI account?**
-The agent needs an AI key of your own: the Gemini one has a free version. The Editor assistant and some features, such as creating music, need a paid Claude account (Pro or Max). Neither is included in the price. Editing by hand needs none. The captions are made on your PC.
+The agent needs an AI key of your own: the Gemini one has a free version. The Editor assistant, in its usual mode, and some features, such as creating music, need a paid Claude account (Pro or Max). In the “No cost” and “Only on this PC” modes (since 1.9.15), the assistant works without Claude. Neither is included in the price. Editing by hand needs none. The captions are made on your PC.
 
 **Do I need a graphics card?**
 Not for captions and voice: without a card they run on the processor, more slowly.
@@ -117,6 +117,27 @@ No. One part is open to the community: the [video styles](https://github.com/KCU
 
 ## What is new
 
+### Version 1.9.15 (27 Dec 2026)
+
+- Choose which AI the Studio may use: “Advanced”, as before; “No cost”; “Only on this PC”; or “Mixed”, which asks before using a service that may be paid. It is in “Account & links” › “Tools”, under “AI engine”.
+- In long Dark videos you can now use your own script: paste it into the new film and the voice says it word for word. The AI only touches it if you allow it, and the original is always kept.
+- In long Dark videos you can also use your own narration: choose a sound or video file, up to 2 hours, and the film follows your voice. If a word was misheard, you correct just that one, without recording again.
+- In the “No cost” and “Only on this PC” modes, the Editor's assistant works without Claude. Ask it, for example, to remove the pauses and raise the voice: it shows what will change and only touches the video when you press “Apply”.
+- In those modes, the assistant, the clips, the chapters and the Director can use a model on your PC. In “No cost”, they can also use your free Gemini key or, except for clips, your Groq key, once you confirm under “AI engine” that it is free. The Director's edit is simpler and the music comes from the Studio's free list.
+- In long Dark videos, turn on “Also use free images and footage” and the Studio looks for CC0 or public domain photos and footage for the scenes. You can replace or remove each one, and at the end the credits are ready for the video description.
+- In “Check the video”, the “Fix and compare” button fixes, on a copy, whatever has a sure fix and shows you the difference. Your video only changes if you approve.
+- In the Editor, cutting by text now also cuts the picture when you have separated the sound from the video, and the clips that follow stay in sync. If a track is locked, it cuts only the sound and tells you.
+- If the Director stops halfway through the voices, “Continue” only makes the missing ones or the ones you changed.
+- For community styles and templates, you can see when there is a newer version or when they are no longer there. The ones you have remain yours and keep working.
+- From this version on, if you open a project made in a newer version of the Studio, the Editor warns you and touches nothing, so it does not get damaged.
+- “Adapt measurements” treats a height in feet and inches, such as 6 ft 2 in, as a single measurement. And notices no longer cover the agent in smaller windows.
+- With an NVIDIA card, “Performance” mode also speeds up exports in the Editor. At the highest quality, or if the card fails, the video is made on the processor.
+- The agent now has a “YouTube creator”: it helps with the title, thumbnail, opening and retention, reviews the video before you deliver it and learns from each channel's results.
+- In the Editor, “Prepare for the world” has a new “After” tab: it saves what each approved video teaches to your own files, with the questions ready for support, shows the published video's numbers and tells you what you can improve in the next one.
+- In the Editor, “Prepare for the world” opens right away, even with long videos. For titles and descriptions it now reads parts of the whole video, from start to finish, and it writes the description when you have none.
+- Captions no longer split “6.3”, “80%” or hyphenated words like “well-known”.
+- If your recording is 60 fps and the video was going to export at 30, the Studio tells you when you export and you can switch right there. The article, questions and lesson made from the video can now be created in Portuguese too, in “Prepare for the world” › “Spin-offs”.
+
 ### Version 1.9.14 (25 Dec 2026)
 
 - In Dark, with the free key or the Criador plan, you make up to 5 long videos a week, from topic to finished video. Before the first one, the Studio shows what it sends to count them and asks for your OK. With Completo there is no such limit. It works with your own AI: each video uses some of your account's limit or balance.
@@ -129,17 +150,6 @@ No. One part is open to the community: the [video styles](https://github.com/KCU
 - In Dark, the narration comes out in the film’s language without you changing anything, even without keys. There are four new voices: Andrew EN and Ava EN for English, Álvaro and Elvira for Spanish.
 - In Dark, “Watch it being edited” shows every scene of the long video, drawn people move properly and the finished video appears right away in “How it looks”. You can ask for slower narration or another voice, and subtitles no longer leave a single word alone on screen.
 - Two new helpers for your assistant, in “Tools”: “Long YouTube video” and “Thumbnail director”. They only step in when you ask for them.
-
-### Version 1.9.13 (24 Dec 2026)
-
-- Write a conversation and give each character a voice: the narration comes out as a dialogue, with the right captions, and changing one line doesn't mean redoing the others. It's in the “Voice” window (Ctrl K), under “Record”, and in “Narration”, in the Editor.
-- The Editor and Copy & Paste now take videos up to 4 GB and, if the disk is full, tell you how many GB you need. Phone and 4K videos edit smoothly and come out with the right colors and the picture in step with the sound. Copy & Paste comes with the Completo plan.
-- Your first video is easier: in the Editor and in Personal, the Studio says what's missing and takes you to the finished video. If you export with nothing on the timeline, it explains what to do instead of giving you a black video.
-- In “Channel numbers”, “See retention and watch time” shows where people stop watching each YouTube video and how many subscribers you gained. It only reads the channels you authorize, and the numbers stay on your PC.
-- The Studio suggests the best times for your Shorts based on your own channel's videos. Nothing changes unless you press “Use these times”. And Shorts scheduled for after the clocks change go out at the right time. Scheduling posts needs the Criador or Completo plan.
-- In the Editor, under “Captions”, write the names and brands you use once: the Editor, Clips and Personal then hear them better. Uncertain words are marked so you can confirm them before translating. Translating needs the Criador or Completo plan.
-- Captions no longer make up sentences when nobody is speaking and, in Personal, they come out in the language you speak. In Chinese and Japanese, words, names and numbers stay whole.
-- On large monitors and in 4K, the Studio and the Editor appear bigger and are easy to read. On small laptops, the video is no longer covered and the main buttons are always in view.
 
 Earlier versions are in the [changelog](CHANGELOG.md).
 

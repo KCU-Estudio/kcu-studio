@@ -36,7 +36,7 @@ Um aplicativo para Windows que leva um vídeo da ideia ao arquivo pronto para pu
 | **Sistema** | Windows 11. Não há versão para Mac nem para Linux. |
 | **Disco** | 10 GB livres. O instalador tem 0,6 MB e baixa cerca de 1 GB. |
 | **Placa de vídeo** | Opcional: com ela, legendas e vozes ficam mais rápidas. |
-| **Conta de IA** | O agente precisa de uma chave de IA sua; a do Gemini tem uma versão grátis. O assistente do Editor e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nada disso está incluído no preço. |
+| **Conta de IA** | O agente precisa de uma chave de IA sua; a do Gemini tem uma versão grátis. O assistente do Editor, no modo habitual, e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nos modos «Sem custos» e «Só neste PC» (desde a 1.9.15), o assistente trabalha sem o Claude. Nada disso está incluído no preço. |
 
 ## Instalar
 

@@ -14,14 +14,14 @@ What each part does and how to use it. The app speaks English and 9 other langua
 - [The assistant and your AI account](#the-assistant-and-your-ai-account)
 - [Publishing and channels](#publishing-and-channels)
 - [Money](#money)
-- [What is new in 1.9.14](#what-is-new-in-1914)
+- [What is new in 1.9.15](#what-is-new-in-1915)
 - [When something does not work](#when-something-does-not-work)
 
 ## The first launch
 
 1. **Set up your Studio.** You say what videos you want to make and go straight into the right studio.
 2. **Error reports, notices and YouTube.** The same screen asks one step at a time. Nothing is sent unless you turn it on.
-3. **The AI account.** The agent needs an AI key of your own; the Gemini one has a free version. The Editor assistant needs a paid Claude account (Pro or Max). Service keys are kept in **Conta & ligações › Chaves privadas** (Account & links › Private keys).
+3. **The AI account.** The agent needs an AI key of your own; the Gemini one has a free version. The Editor assistant, in its usual mode, needs a paid Claude account (Pro or Max); in the “No cost” and “Only on this PC” modes it does not. Service keys are kept in **Conta & ligações › Chaves privadas** (Account & links › Private keys).
 4. **The first video.** Home shows the «Para começar» (To get started) block, with the studio steps to begin with.
 
 On every page there is a **?** in the corner: it explains what that page is for in three lines and gives a tip.
@@ -110,6 +110,12 @@ You can also use **«Diz ao agente o que queres»** (Tell the agent what you wan
 
 With the free key or the Creator (Criador) plan, you make up to **5 long videos a week**, from topic to finished video (since 1.9.14). Before the first one, the Studio shows what it sends to count them and asks for your OK. With Complete (Completo) there is no such limit.
 
+Since 1.9.15, in long videos:
+
+- **Your script:** paste it into the new film and the voice says it word for word. The AI only touches it if you allow it.
+- **Your narration:** choose a sound or video file, up to 2 hours, and the film follows your voice. If a word was misheard, you correct just that one.
+- **Also use free images and footage:** the Studio looks for CC0 or public domain photos and footage for the scenes. You can replace or remove each one, and the credits are ready for the description.
+
 ![Creating a film in Dark](dark-criar.webp)
 
 **How to use it**
@@ -182,10 +188,10 @@ Six templates that put the video together in one click: **Reels/TikTok, YouTube 
 
 ### More tools in the Editor
 
-- **Prepare for the world** (Preparar para o mundo): choose the languages and get chapters, titles, descriptions, captions and dubbing to review and approve.
+- **Prepare for the world** (Preparar para o mundo): choose the languages and get chapters, titles, descriptions, captions and dubbing to review and approve. Since 1.9.15, the **After** (Depois) tab shows the published video's numbers and tells you what you can improve in the next one.
 - **Audio › Create music** (Áudio › Criar música): describe the mood and choose from 15 seconds to 3 minutes. Instrumental only, and it uses your Claude account.
 - **Speech pace** (Ritmo da fala): slows down only where you talk fast. You listen to before and after.
-- **Check the video** (Verificar o vídeo) and **Versions of this video** (Versões deste vídeo): see what is worth fixing and compare versions before you export. Since 1.9.14 it also warns you when the speech is cut too much and when a stray image shows up for an instant.
+- **Check the video** (Verificar o vídeo) and **Versions of this video** (Versões deste vídeo): see what is worth fixing and compare versions before you export. Since 1.9.14 it also warns you when the speech is cut too much and when a stray image shows up for an instant. Since 1.9.15, **Fix and compare** (Corrigir e comparar) fixes a copy and shows you the difference: your video only changes if you approve.
 - **Prepare delivery** (Preparar entrega) and **Project for another editor (in testing)**, next to Export: gather the files with the right names, or carry on in Premiere or DaVinci Resolve. Titles, transitions and effects are left out.
 - **A voice for each character** (since 1.9.13), in **Narration** (Narração): write a conversation and the narration comes out as a dialogue, with the right captions. Changing one line does not mean redoing the others.
 - **Names and brands** (since 1.9.13), in **Captions** (Legendas): write them once and the Editor, Clips and Personal hear them better. Uncertain words are marked so you can confirm them.
@@ -242,9 +248,10 @@ Since 1.9.14 you see how long your PC takes to choose the moments and, if it is 
 - **Two helpers you ask for** (since 1.9.14), in **Tools** (Ferramentas): **Long YouTube video** (Vídeo longo para o YouTube) and **Thumbnail director** (Diretor de miniaturas). They only step in when you ask for them.
 - **It has no limit on our side**, because it uses your own AI account.
 - **The agent** needs an AI key of your own. The Gemini one has a free version: create it in Google AI Studio and paste it in **Account & links › Private keys**. If you have Ollama on the PC, that works too, with no key.
-- **The Editor assistant** and some features, such as creating music, need a **paid Claude account (Pro or Max)**.
+- **AI engine** (Motor de IA, since 1.9.15), in **Account & links › Tools**: choose which AI the Studio may use. **Advanced**, as before; **No cost**; **Only on this PC**; or **Mixed**, which asks before using a service that may be paid.
+- **The Editor assistant**, in the usual mode, and some features, such as creating music, need a **paid Claude account (Pro or Max)**. In the “No cost” and “Only on this PC” modes, the assistant works without Claude: it shows what will change and only touches the video when you press “Apply”.
 - None of these accounts is included in the Studio's price.
-- What you ask is handled by your account's AI service.
+- What you ask is handled by the AI service you chose. In “Only on this PC”, no AI requests leave your PC.
 - **Another compatible AI service** (since 1.9.7): address, key and model, with «Testar ligação» (Test connection). The key stays only in your PC's vault and only goes to the address where you pasted it; on the Internet the address has to start with `https://`.
 
 ## Publishing and channels
@@ -266,9 +273,9 @@ Since 1.9.14 you see how long your PC takes to choose the moments and, if it is 
 | **Monetizar** (Monetise) | 12 lessons in order, with what to do in each one, and YouTube’s rules for earning money (since 1.9.14). No lesson promises earnings. |
 | **Desafios** (Challenges) | The challenge of the month. It has not started yet. |
 
-## What is new in 1.9.14
+## What is new in 1.9.15
 
-With the free key or the Criador plan, you make up to 5 long videos a week. And the Editor handles videos over 10 minutes, with your screen and camera synced by sound.
+Four modes for the AI, from the usual one to the one that lets no AI requests leave your PC. And, in long Dark videos, your script said word for word or your own narration.
 
 Everything that changed: [changelog](../CHANGELOG.md).
 

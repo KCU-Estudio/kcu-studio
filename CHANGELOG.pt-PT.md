@@ -2,6 +2,27 @@
 
 [English](CHANGELOG.md) · **Português (Portugal)**
 
+## Versão 1.9.15 (27/12/2026)
+
+- Escolhe que IA o Estúdio pode usar: «Avançado», como até aqui; «Sem custos»; «Só neste PC»; ou «Misto», que pergunta antes de usar um serviço que pode ser pago. Está em «Conta & ligações» › «Ferramentas», em «Motor de IA».
+- Nos vídeos longos do Dark, já podes usar o teu guião: cola-o no filme novo e a voz di-lo tal e qual. A IA só lhe mexe se tu deixares, e o original fica sempre guardado.
+- Nos vídeos longos do Dark, também podes usar a tua narração: escolhe um ficheiro de som ou de vídeo, até 2 horas, e o filme segue a tua voz. Se uma palavra foi mal ouvida, corriges só essa, sem gravares outra vez.
+- Nos modos «Sem custos» e «Só neste PC», o assistente do Editor trabalha sem o Claude. Pede, por exemplo, para tirar as pausas e subir a voz: ele mostra o que vai mudar e só mexe no vídeo quando carregas em «Aplicar».
+- Nesses modos, o assistente, os cortes, os capítulos e o Realizador podem usar um modelo no teu PC. Em «Sem custos», também a tua chave grátis do Gemini ou, menos nos cortes, do Groq, depois de confirmares em «Motor de IA» que é grátis. A montagem do Realizador é mais simples e a música vem da lista livre do Estúdio.
+- Nos vídeos longos do Dark, liga «Usar também imagens e filmagens livres» e o Estúdio procura fotografias e filmagens CC0 ou de domínio público para as cenas. Trocas ou tiras cada uma e, no fim, os créditos ficam prontos para a descrição do vídeo.
+- Em «Verificar o vídeo», o botão «Corrigir e comparar» corrige numa cópia o que tem correção certa e mostra-te a diferença. O teu vídeo só muda se aprovares.
+- No Editor, cortar pelo texto corta também a imagem quando separaste o som do vídeo, e os clipes seguintes continuam certos. Se uma faixa estiver bloqueada, corta só o som e avisa-te.
+- Se o Realizador parar a meio das vozes, «Continuar» só faz as que faltam ou as que mudaste.
+- Nos estilos e moldes da comunidade, vês quando há uma versão mais nova ou quando já não estão lá. Os que tens continuam teus e a funcionar.
+- A partir desta versão, se abrires um projeto feito numa versão mais nova do Estúdio, o Editor avisa e não mexe em nada, para não o estragar.
+- «Adaptar medidas» trata uma altura em pés e polegadas, como 6 ft 2 in, como uma medida só. E os avisos já não tapam o agente em janelas mais pequenas.
+- Com uma placa NVIDIA, o modo «Desempenho» também acelera a exportação do Editor. Na qualidade mais alta, ou se a placa falhar, o vídeo faz-se no processador.
+- O agente ganhou um «Criador de YouTube»: ajuda no título, na miniatura, no arranque e na retenção, revê o vídeo antes de o entregares e aprende com os resultados de cada canal.
+- No Editor, «Preparar para o mundo» ganhou o separador «Depois»: guarda em ficheiros teus o que cada vídeo aprovado ensina, com as perguntas prontas para o suporte, mostra os números do vídeo publicado e diz-te o que podes melhorar no seguinte.
+- No Editor, «Preparar para o mundo» abre logo, mesmo com vídeos compridos. Para os títulos e as descrições passa a ler partes do vídeo todo, do princípio ao fim, e escreve a descrição quando não tens nenhuma.
+- As legendas já não separam «6,3», «80%» nem palavras com hífen, como «vou-vos».
+- Se a tua gravação tem 60 fps e o vídeo ia sair a 30, o Estúdio avisa-te ao exportar e mudas ali mesmo. O artigo, as perguntas e a aula tirados do vídeo já se fazem também em português, em «Preparar para o mundo» › «Derivados».
+
 ## Versão 1.9.14 (25/12/2026)
 
 - No Dark, com a key grátis ou o plano Criador, fazes até 5 vídeos longos por semana, do tema ao vídeo final. Antes do primeiro, o Estúdio mostra o que envia para os contar e pede o teu sim. Com o Completo não há este limite. Trabalha com a tua IA: cada vídeo gasta do limite ou do saldo da tua conta.

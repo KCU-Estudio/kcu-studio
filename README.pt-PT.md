@@ -10,7 +10,7 @@
 
 [![Descarregar para Windows](https://img.shields.io/badge/Descarregar_para_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![Ver os planos](https://img.shields.io/badge/Ver_os_planos-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Versão **1.9.14** (25/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
+Versão **1.9.15** (27/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
 
 [Guia](docs/guia.md) · [Novidades](CHANGELOG.pt-PT.md) · [Site](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -68,7 +68,7 @@ Tem também os **Cortes** (o melhor de um vídeo longo), o **Realizador** (da id
 | **Placa gráfica** | Não é obrigatória para as legendas e a voz: com placa são mais rápidas, sem placa correm no processador, mais devagar. |
 | **Espaço em disco** | Conta com 10 GB livres. O instalador tem 0,6 MB e descarrega cerca de 1 GB. As legendas no PC são mais 486 MB, e só quando carregas no botão. |
 | **Língua da app** | Português de Portugal ou do Brasil, inglês, espanhol, francês, alemão, chinês, hindi, árabe, japonês ou russo. |
-| **Conta de IA** | O agente precisa de uma chave de IA tua: a do Gemini tem uma versão grátis. O assistente do Editor e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nada disto está incluído no preço. Para editar à mão não precisas de nenhuma. |
+| **Conta de IA** | O agente precisa de uma chave de IA tua: a do Gemini tem uma versão grátis. O assistente do Editor, no modo habitual, e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nos modos «Sem custos» e «Só neste PC» (desde a 1.9.15), o assistente trabalha sem o Claude. Nada disto está incluído no preço. Para editar à mão não precisas de nenhuma. |
 | **Internet** | Para instalar, ativar a chave, pesquisar canais, publicar e falar com o agente. As legendas e as vozes «no PC» funcionam sem Internet depois de descarregadas. |
 
 ## Planos
@@ -101,7 +101,7 @@ Não. É para Windows 11.
 O plano Grátis não custa nada e não tem prazo. As vendas dos outros planos estão em pausa por agora.
 
 **Preciso de uma conta de IA?**
-O agente precisa de uma chave de IA tua: a do Gemini tem uma versão grátis. O assistente do Editor e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nada disto está incluído no preço. Para editar à mão não precisas de nenhuma. As legendas são feitas no teu PC.
+O agente precisa de uma chave de IA tua: a do Gemini tem uma versão grátis. O assistente do Editor, no modo habitual, e algumas funções, como criar música, precisam de uma conta Claude paga (Pro ou Max). Nos modos «Sem custos» e «Só neste PC» (desde a 1.9.15), o assistente trabalha sem o Claude. Nada disto está incluído no preço. Para editar à mão não precisas de nenhuma. As legendas são feitas no teu PC.
 
 **Preciso de placa gráfica?**
 Não para as legendas e a voz: sem placa correm no processador, mais devagar.
@@ -117,6 +117,27 @@ Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.
 
 ## O que há de novo
 
+### Versão 1.9.15 (27/12/2026)
+
+- Escolhe que IA o Estúdio pode usar: «Avançado», como até aqui; «Sem custos»; «Só neste PC»; ou «Misto», que pergunta antes de usar um serviço que pode ser pago. Está em «Conta & ligações» › «Ferramentas», em «Motor de IA».
+- Nos vídeos longos do Dark, já podes usar o teu guião: cola-o no filme novo e a voz di-lo tal e qual. A IA só lhe mexe se tu deixares, e o original fica sempre guardado.
+- Nos vídeos longos do Dark, também podes usar a tua narração: escolhe um ficheiro de som ou de vídeo, até 2 horas, e o filme segue a tua voz. Se uma palavra foi mal ouvida, corriges só essa, sem gravares outra vez.
+- Nos modos «Sem custos» e «Só neste PC», o assistente do Editor trabalha sem o Claude. Pede, por exemplo, para tirar as pausas e subir a voz: ele mostra o que vai mudar e só mexe no vídeo quando carregas em «Aplicar».
+- Nesses modos, o assistente, os cortes, os capítulos e o Realizador podem usar um modelo no teu PC. Em «Sem custos», também a tua chave grátis do Gemini ou, menos nos cortes, do Groq, depois de confirmares em «Motor de IA» que é grátis. A montagem do Realizador é mais simples e a música vem da lista livre do Estúdio.
+- Nos vídeos longos do Dark, liga «Usar também imagens e filmagens livres» e o Estúdio procura fotografias e filmagens CC0 ou de domínio público para as cenas. Trocas ou tiras cada uma e, no fim, os créditos ficam prontos para a descrição do vídeo.
+- Em «Verificar o vídeo», o botão «Corrigir e comparar» corrige numa cópia o que tem correção certa e mostra-te a diferença. O teu vídeo só muda se aprovares.
+- No Editor, cortar pelo texto corta também a imagem quando separaste o som do vídeo, e os clipes seguintes continuam certos. Se uma faixa estiver bloqueada, corta só o som e avisa-te.
+- Se o Realizador parar a meio das vozes, «Continuar» só faz as que faltam ou as que mudaste.
+- Nos estilos e moldes da comunidade, vês quando há uma versão mais nova ou quando já não estão lá. Os que tens continuam teus e a funcionar.
+- A partir desta versão, se abrires um projeto feito numa versão mais nova do Estúdio, o Editor avisa e não mexe em nada, para não o estragar.
+- «Adaptar medidas» trata uma altura em pés e polegadas, como 6 ft 2 in, como uma medida só. E os avisos já não tapam o agente em janelas mais pequenas.
+- Com uma placa NVIDIA, o modo «Desempenho» também acelera a exportação do Editor. Na qualidade mais alta, ou se a placa falhar, o vídeo faz-se no processador.
+- O agente ganhou um «Criador de YouTube»: ajuda no título, na miniatura, no arranque e na retenção, revê o vídeo antes de o entregares e aprende com os resultados de cada canal.
+- No Editor, «Preparar para o mundo» ganhou o separador «Depois»: guarda em ficheiros teus o que cada vídeo aprovado ensina, com as perguntas prontas para o suporte, mostra os números do vídeo publicado e diz-te o que podes melhorar no seguinte.
+- No Editor, «Preparar para o mundo» abre logo, mesmo com vídeos compridos. Para os títulos e as descrições passa a ler partes do vídeo todo, do princípio ao fim, e escreve a descrição quando não tens nenhuma.
+- As legendas já não separam «6,3», «80%» nem palavras com hífen, como «vou-vos».
+- Se a tua gravação tem 60 fps e o vídeo ia sair a 30, o Estúdio avisa-te ao exportar e mudas ali mesmo. O artigo, as perguntas e a aula tirados do vídeo já se fazem também em português, em «Preparar para o mundo» › «Derivados».
+
 ### Versão 1.9.14 (25/12/2026)
 
 - No Dark, com a key grátis ou o plano Criador, fazes até 5 vídeos longos por semana, do tema ao vídeo final. Antes do primeiro, o Estúdio mostra o que envia para os contar e pede o teu sim. Com o Completo não há este limite. Trabalha com a tua IA: cada vídeo gasta do limite ou do saldo da tua conta.
@@ -129,17 +150,6 @@ Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.
 - No Dark, a narração sai na língua do filme sem mexeres em nada, mesmo sem chaves. Há quatro vozes novas: Andrew EN e Ava EN para inglês, Álvaro e Elvira para espanhol.
 - No Dark, «Ver a ser editado» mostra todas as cenas do vídeo longo, as pessoas desenhadas mexem-se bem e o vídeo pronto aparece logo em «Como fica». Podes pedir a narração mais lenta ou com outra voz, e as legendas já não deixam uma palavra sozinha no ecrã.
 - Duas ajudas novas para o teu assistente, em «Ferramentas»: «Vídeo longo para o YouTube» e «Diretor de miniaturas». Só entram quando as pedes.
-
-### Versão 1.9.13 (24/12/2026)
-
-- Escreve uma conversa e dá uma voz a cada personagem: a narração sai em diálogo, com as legendas certas, e mudar uma fala não obriga a refazer as outras. Está na janela «Voz» (Ctrl K), em «Gravar», e em «Narração», no Editor.
-- O Editor e o Copy & Paste já aceitam vídeos até 4 GB e, se o disco estiver cheio, dizem quantos GB são precisos. Os do telemóvel e em 4K editam-se com fluidez e saem com as cores certas e a imagem a par do som. O Copy & Paste vem com o plano Completo.
-- O primeiro vídeo ficou mais fácil: no Editor e no Pessoal, o Estúdio diz o que falta e leva-te ao vídeo pronto. Se exportares sem nada na linha do tempo, explica o que fazer em vez de te dar um vídeo preto.
-- Em «Números dos canais», «Ver retenção e tempo de visualização» mostra em que parte as pessoas deixam de ver cada vídeo do YouTube e quantos subscritores ganhaste. Só lê os canais que autorizares, e os números ficam no teu PC.
-- O Estúdio sugere as melhores horas para os teus Shorts a partir dos vídeos do teu próprio canal. Nada muda sem carregares em «Usar estas horas». E os agendados para depois da mudança da hora saem à hora certa. Agendar a publicação pede o plano Criador ou o Completo.
-- No Editor, em «Legendas», escreve uma vez os nomes e as marcas que usas: o Editor, os Cortes e o Pessoal passam a ouvi-los melhor. As palavras com dúvida ficam assinaladas, para as confirmares antes de traduzir. Traduzir pede o plano Criador ou o Completo.
-- As legendas já não inventam frases nos momentos sem fala e, no Pessoal, saem na língua em que falas. Em chinês e japonês, as palavras, os nomes e os números ficam inteiros.
-- Em monitores grandes e em 4K, o Estúdio e o Editor aparecem maiores e leem-se bem. Em portáteis pequenos, o vídeo já não fica tapado e os botões principais estão sempre à vista.
 
 As versões anteriores estão nas [novidades](CHANGELOG.pt-PT.md).
 

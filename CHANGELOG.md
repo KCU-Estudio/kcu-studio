@@ -2,6 +2,27 @@
 
 **English** · [Português (Portugal)](CHANGELOG.pt-PT.md)
 
+## Version 1.9.15 (27 Dec 2026)
+
+- Choose which AI the Studio may use: “Advanced”, as before; “No cost”; “Only on this PC”; or “Mixed”, which asks before using a service that may be paid. It is in “Account & links” › “Tools”, under “AI engine”.
+- In long Dark videos you can now use your own script: paste it into the new film and the voice says it word for word. The AI only touches it if you allow it, and the original is always kept.
+- In long Dark videos you can also use your own narration: choose a sound or video file, up to 2 hours, and the film follows your voice. If a word was misheard, you correct just that one, without recording again.
+- In the “No cost” and “Only on this PC” modes, the Editor's assistant works without Claude. Ask it, for example, to remove the pauses and raise the voice: it shows what will change and only touches the video when you press “Apply”.
+- In those modes, the assistant, the clips, the chapters and the Director can use a model on your PC. In “No cost”, they can also use your free Gemini key or, except for clips, your Groq key, once you confirm under “AI engine” that it is free. The Director's edit is simpler and the music comes from the Studio's free list.
+- In long Dark videos, turn on “Also use free images and footage” and the Studio looks for CC0 or public domain photos and footage for the scenes. You can replace or remove each one, and at the end the credits are ready for the video description.
+- In “Check the video”, the “Fix and compare” button fixes, on a copy, whatever has a sure fix and shows you the difference. Your video only changes if you approve.
+- In the Editor, cutting by text now also cuts the picture when you have separated the sound from the video, and the clips that follow stay in sync. If a track is locked, it cuts only the sound and tells you.
+- If the Director stops halfway through the voices, “Continue” only makes the missing ones or the ones you changed.
+- For community styles and templates, you can see when there is a newer version or when they are no longer there. The ones you have remain yours and keep working.
+- From this version on, if you open a project made in a newer version of the Studio, the Editor warns you and touches nothing, so it does not get damaged.
+- “Adapt measurements” treats a height in feet and inches, such as 6 ft 2 in, as a single measurement. And notices no longer cover the agent in smaller windows.
+- With an NVIDIA card, “Performance” mode also speeds up exports in the Editor. At the highest quality, or if the card fails, the video is made on the processor.
+- The agent now has a “YouTube creator”: it helps with the title, thumbnail, opening and retention, reviews the video before you deliver it and learns from each channel's results.
+- In the Editor, “Prepare for the world” has a new “After” tab: it saves what each approved video teaches to your own files, with the questions ready for support, shows the published video's numbers and tells you what you can improve in the next one.
+- In the Editor, “Prepare for the world” opens right away, even with long videos. For titles and descriptions it now reads parts of the whole video, from start to finish, and it writes the description when you have none.
+- Captions no longer split “6.3”, “80%” or hyphenated words like “well-known”.
+- If your recording is 60 fps and the video was going to export at 30, the Studio tells you when you export and you can switch right there. The article, questions and lesson made from the video can now be created in Portuguese too, in “Prepare for the world” › “Spin-offs”.
+
 ## Version 1.9.14 (25 Dec 2026)
 
 - In Dark, with the free key or the Criador plan, you make up to 5 long videos a week, from topic to finished video. Before the first one, the Studio shows what it sends to count them and asks for your OK. With Completo there is no such limit. It works with your own AI: each video uses some of your account's limit or balance.

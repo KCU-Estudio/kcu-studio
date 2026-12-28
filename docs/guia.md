@@ -14,14 +14,14 @@ O que cada parte faz e como se usa.
 - [O assistente e a tua conta de IA](#o-assistente-e-a-tua-conta-de-ia)
 - [Publicar e canais](#publicar-e-canais)
 - [Dinheiro](#dinheiro)
-- [O que há de novo na 1.9.14](#o-que-há-de-novo-na-1914)
+- [O que há de novo na 1.9.15](#o-que-há-de-novo-na-1915)
 - [Quando algo não funciona](#quando-algo-não-funciona)
 
 ## A primeira abertura
 
 1. **Prepara o teu Estúdio.** A língua da app escolhe-se no instalador e muda-se em **Conta & ligações › Aparência › Língua**. Dizes que vídeos queres fazer e entras logo no estúdio certo.
 2. **Relatórios de erros, avisos e YouTube.** O mesmo ecrã pergunta um passo de cada vez. Nada é enviado sem o ligares.
-3. **A conta de IA.** O agente precisa de uma chave de IA tua; a do Gemini tem uma versão grátis. O assistente do Editor precisa de uma conta Claude paga (Pro ou Max). As chaves de serviços guardam-se em **Conta & ligações › Chaves privadas**.
+3. **A conta de IA.** O agente precisa de uma chave de IA tua; a do Gemini tem uma versão grátis. O assistente do Editor, no modo habitual, precisa de uma conta Claude paga (Pro ou Max); nos modos «Sem custos» e «Só neste PC», não. As chaves de serviços guardam-se em **Conta & ligações › Chaves privadas**.
 4. **O primeiro vídeo.** O Início mostra o bloco «Para começar», com os passos do estúdio por onde começas.
 
 Em cada página há um **?** no canto: explica para que serve essa página em três linhas e dá uma dica.
@@ -110,6 +110,12 @@ Também podes usar **«Diz ao agente o que queres»**, no Pessoal, no Copy & Pas
 
 Com a chave grátis ou o plano Criador, fazes até **5 vídeos longos por semana**, do tema ao vídeo final (desde a 1.9.14). Antes do primeiro, o Estúdio mostra o que envia para os contar e pede o teu sim. Com o Completo não há este limite.
 
+Desde a 1.9.15, nos vídeos longos:
+
+- **O teu guião:** cola-o no filme novo e a voz di-lo tal e qual. A IA só lhe mexe se tu deixares.
+- **A tua narração:** escolhe um ficheiro de som ou de vídeo, até 2 horas, e o filme segue a tua voz. Se uma palavra foi mal ouvida, corriges só essa.
+- **«Usar também imagens e filmagens livres»:** o Estúdio procura fotografias e filmagens CC0 ou de domínio público para as cenas. Trocas ou tiras cada uma, e os créditos ficam prontos para a descrição.
+
 ![Criar um filme no Dark](dark-criar.webp)
 
 **Como se usa**
@@ -182,10 +188,10 @@ Seis modelos que montam o vídeo num clique: **Reels/TikTok, Intro de YouTube, P
 
 ### Mais ferramentas do Editor
 
-- **«Preparar para o mundo»:** escolhes as línguas e recebes capítulos, títulos, descrições, legendas e dobragem para rever e aprovar.
+- **«Preparar para o mundo»:** escolhes as línguas e recebes capítulos, títulos, descrições, legendas e dobragem para rever e aprovar. Desde a 1.9.15, o separador **«Depois»** mostra os números do vídeo publicado e diz-te o que podes melhorar no seguinte.
 - **«Áudio» › «Criar música»:** descreves o ambiente e escolhes de 15 segundos a 3 minutos. É só instrumental e usa a tua conta Claude.
 - **«Ritmo da fala»:** abranda só onde falas depressa. Ouves o antes e o depois.
-- **«Verificar o vídeo»** e **«Versões deste vídeo»:** vês o que convém corrigir e comparas versões antes de exportar. Desde a 1.9.14 avisa também quando a fala ficou cortada demais e quando aparece uma imagem solta por um instante.
+- **«Verificar o vídeo»** e **«Versões deste vídeo»:** vês o que convém corrigir e comparas versões antes de exportar. Desde a 1.9.14 avisa também quando a fala ficou cortada demais e quando aparece uma imagem solta por um instante. Desde a 1.9.15, **«Corrigir e comparar»** corrige numa cópia e mostra-te a diferença: o teu vídeo só muda se aprovares.
 - **«Preparar entrega»** e **«Projeto para outro editor (em teste)»**, ao pé do «Exportar»: juntas os ficheiros com nomes certos ou continuas no Premiere ou no DaVinci Resolve. Títulos, transições e efeitos ficam de fora.
 - **Uma voz por personagem** (desde a 1.9.13), em **«Narração»**: escreves uma conversa e a narração sai em diálogo, com as legendas certas. Mudar uma fala não obriga a refazer as outras.
 - **Nomes e marcas** (desde a 1.9.13), em **«Legendas»**: escreve-los uma vez e o Editor, os Cortes e o Pessoal passam a ouvi-los melhor. As palavras com dúvida ficam assinaladas, para as confirmares.
@@ -242,9 +248,10 @@ Desde a 1.9.14 vês quanto tempo o teu PC demora a escolher os momentos e, se fo
 - **Duas ajudas a pedido** (desde a 1.9.14), em **Ferramentas**: **«Vídeo longo para o YouTube»** e **«Diretor de miniaturas»**. Só entram quando as pedes.
 - **Não tem limite do nosso lado**, porque usa a tua própria conta de IA.
 - **O agente** precisa de uma chave de IA tua. A do Gemini tem uma versão grátis: cria-a no Google AI Studio e cola-a em **Conta & ligações › Chaves privadas**. Se tens o Ollama no PC, também serve, sem chave.
-- **O assistente do Editor** e algumas funções, como criar música, precisam de uma conta **Claude paga (Pro ou Max)**.
+- **«Motor de IA»** (desde a 1.9.15), em **Conta & ligações › Ferramentas**: escolhes que IA o Estúdio pode usar. **«Avançado»**, como até aqui; **«Sem custos»**; **«Só neste PC»**; ou **«Misto»**, que pergunta antes de usar um serviço que pode ser pago.
+- **O assistente do Editor**, no modo habitual, e algumas funções, como criar música, precisam de uma conta **Claude paga (Pro ou Max)**. Nos modos «Sem custos» e «Só neste PC», o assistente trabalha sem o Claude: mostra o que vai mudar e só mexe no vídeo quando carregas em «Aplicar».
 - Nenhuma destas contas está incluída no preço do Estúdio.
-- O que pedes é tratado pelo serviço de IA da tua conta.
+- O que pedes é tratado pelo serviço de IA que escolheste. Em «Só neste PC», nenhum pedido de IA sai do teu PC.
 - **Outro serviço de IA compatível** (desde a 1.9.7): endereço, chave e modelo, com «Testar ligação». A chave fica só no cofre do teu PC e só vai para o endereço onde a colaste; na Internet o endereço tem de começar por `https://`.
 
 ## Publicar e canais
@@ -266,9 +273,9 @@ Desde a 1.9.14 vês quanto tempo o teu PC demora a escolher os momentos e, se fo
 | **Monetizar** | 12 aulas por ordem, com o que fazer em cada uma, e as regras do YouTube para ganhar dinheiro (desde a 1.9.14). Nenhuma aula promete ganhos. |
 | **Desafios** | O desafio do mês. Ainda não começou. |
 
-## O que há de novo na 1.9.14
+## O que há de novo na 1.9.15
 
-Com a key grátis ou o plano Criador, fazes até 5 vídeos longos por semana. E o Editor aguenta vídeos de mais de 10 minutos, com o ecrã e a câmara acertados pelo som.
+Quatro modos para a IA, do habitual ao que não deixa sair pedidos de IA do teu PC. E, nos vídeos longos do Dark, o teu guião dito tal e qual ou a tua própria narração.
 
 Tudo o que mudou: [novidades](../CHANGELOG.pt-PT.md).
 
