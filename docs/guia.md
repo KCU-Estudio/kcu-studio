@@ -14,7 +14,7 @@ O que cada parte faz e como se usa.
 - [O assistente e a tua conta de IA](#o-assistente-e-a-tua-conta-de-ia)
 - [Publicar e canais](#publicar-e-canais)
 - [Dinheiro](#dinheiro)
-- [O que há de novo na 1.9.15](#o-que-há-de-novo-na-1915)
+- [O que há de novo na 1.9.16](#o-que-há-de-novo-na-1916)
 - [Quando algo não funciona](#quando-algo-não-funciona)
 
 ## A primeira abertura
@@ -273,9 +273,9 @@ Desde a 1.9.14 vês quanto tempo o teu PC demora a escolher os momentos e, se fo
 | **Monetizar** | 12 aulas por ordem, com o que fazer em cada uma, e as regras do YouTube para ganhar dinheiro (desde a 1.9.14). Nenhuma aula promete ganhos. |
 | **Desafios** | O desafio do mês. Ainda não começou. |
 
-## O que há de novo na 1.9.15
+## O que há de novo na 1.9.16
 
-Quatro modos para a IA, do habitual ao que não deixa sair pedidos de IA do teu PC. E, nos vídeos longos do Dark, o teu guião dito tal e qual ou a tua própria narração.
+Sempre que dá, cada corte começa e acaba onde a frase começa e acaba. E a instalação aguenta melhor uma Internet lenta ou que falha a meio.
 
 Tudo o que mudou: [novidades](../CHANGELOG.pt-PT.md).
 

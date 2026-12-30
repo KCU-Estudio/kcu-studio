@@ -2,6 +2,14 @@
 
 **English** · [Português (Portugal)](CHANGELOG.pt-PT.md)
 
+## Version 1.9.16 (30 Dec 2026)
+
+- In Clips, each clip starts and ends on a full sentence whenever possible, even when the speaker pauses midway.
+- With very large videos, such as 4K recordings of several GB, the Studio no longer gives up after 5 minutes of extracting the sound: the larger the file, the longer it waits.
+- In the Editor, under “Prepare for the world” › “Thumbnails”, you can make the thumbnail with ChatGPT if you have OpenAI's Codex app on this PC. You describe the scene and add up to 3 images; the thumbnail only changes when you press “Use this”. The request goes to your ChatGPT account and counts towards its limit.
+- This version's installer tries again when the Internet drops or is slow, and reuses what it had already downloaded.
+- Repairing an installation now also finds Studio libraries with missing or incomplete files, and installs them again. At the end, it only says it repaired the ones that are working properly.
+
 ## Version 1.9.15 (27 Dec 2026)
 
 - Choose which AI the Studio may use: “Advanced”, as before; “No cost”; “Only on this PC”; or “Mixed”, which asks before using a service that may be paid. It is in “Account & links” › “Tools”, under “AI engine”.

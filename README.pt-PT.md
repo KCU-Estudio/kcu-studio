@@ -10,7 +10,7 @@
 
 [![Descarregar para Windows](https://img.shields.io/badge/Descarregar_para_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![Ver os planos](https://img.shields.io/badge/Ver_os_planos-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Versão **1.9.15** (27/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
+Versão **1.9.16** (30/12/2026) · Windows 11 · 10 línguas · beta · plano grátis, sem cartão
 
 [Guia](docs/guia.md) · [Novidades](CHANGELOG.pt-PT.md) · [Site](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -117,6 +117,14 @@ Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.
 
 ## O que há de novo
 
+### Versão 1.9.16 (30/12/2026)
+
+- Nos Cortes, cada corte começa e acaba em frase inteira sempre que dá, mesmo quando quem fala faz uma pausa a meio.
+- Com vídeos muito grandes, como gravações 4K de vários GB, o Estúdio já não desiste ao fim de 5 minutos a tirar o som: quanto maior o ficheiro, mais tempo espera.
+- No Editor, em «Preparar para o mundo» › «Miniaturas», podes fazer a miniatura com o ChatGPT se tiveres o programa Codex, da OpenAI, neste PC. Descreves a cena e juntas até 3 imagens; a miniatura só muda quando carregas em «Usar esta». O pedido vai para a tua conta do ChatGPT e conta para o limite dela.
+- O instalador desta versão volta a tentar quando a Internet falha ou está lenta, e aproveita o que já tinha descarregado.
+- Reparar uma instalação passa a encontrar também as bibliotecas do Estúdio com ficheiros em falta ou incompletos, e volta a instalá-las. No fim, só diz que reparou as que ficaram boas.
+
 ### Versão 1.9.15 (27/12/2026)
 
 - Escolhe que IA o Estúdio pode usar: «Avançado», como até aqui; «Sem custos»; «Só neste PC»; ou «Misto», que pergunta antes de usar um serviço que pode ser pago. Está em «Conta & ligações» › «Ferramentas», em «Motor de IA».
@@ -137,19 +145,6 @@ Não. Há uma parte aberta à comunidade: os [estilos de vídeo](https://github.
 - No Editor, «Preparar para o mundo» abre logo, mesmo com vídeos compridos. Para os títulos e as descrições passa a ler partes do vídeo todo, do princípio ao fim, e escreve a descrição quando não tens nenhuma.
 - As legendas já não separam «6,3», «80%» nem palavras com hífen, como «vou-vos».
 - Se a tua gravação tem 60 fps e o vídeo ia sair a 30, o Estúdio avisa-te ao exportar e mudas ali mesmo. O artigo, as perguntas e a aula tirados do vídeo já se fazem também em português, em «Preparar para o mundo» › «Derivados».
-
-### Versão 1.9.14 (25/12/2026)
-
-- No Dark, com a key grátis ou o plano Criador, fazes até 5 vídeos longos por semana, do tema ao vídeo final. Antes do primeiro, o Estúdio mostra o que envia para os contar e pede o teu sim. Com o Completo não há este limite. Trabalha com a tua IA: cada vídeo gasta do limite ou do saldo da tua conta.
-- No Editor, os vídeos longos ficaram mais fáceis: depois dos 10 minutos tudo fica no sítio, mesmo com centenas de cortes. «Acertar pelo som» acerta a gravação do ecrã com a da câmara, e «Cara no canto» põe a tua cara, pequena, por cima do ecrã.
-- No Editor, «Repetir ao longo do vídeo» mostra um anúncio ou um lembrete de tantos em tantos minutos, sem tapar os títulos. Em cada marca, «Regras de edição» guarda o ritmo dos cortes, os anúncios e o canto da cara.
-- As legendas acompanham o que fazes na linha do tempo: quando cortas, mudas a velocidade ou fechas espaços, saem as palavras cortadas, as outras ficam no sítio e as tuas correções mantêm-se.
-- Nos Cortes, vês quanto tempo o teu PC demora a escolher os momentos e, se for lento, ficas logo com uma escolha mais simples. Se usas a tua chave do Gemini, vês antes de começar o que é enviado à Google.
-- «Verificar o vídeo» avisa também quando a fala ficou cortada demais e quando aparece uma imagem solta por um instante.
-- Em «Dinheiro» › «Monetizar» tens 12 aulas por ordem, com o que fazer em cada uma, e as regras do YouTube para ganhar dinheiro, também as que mudam a 1 de fevereiro de 2027. Nenhuma aula promete ganhos.
-- No Dark, a narração sai na língua do filme sem mexeres em nada, mesmo sem chaves. Há quatro vozes novas: Andrew EN e Ava EN para inglês, Álvaro e Elvira para espanhol.
-- No Dark, «Ver a ser editado» mostra todas as cenas do vídeo longo, as pessoas desenhadas mexem-se bem e o vídeo pronto aparece logo em «Como fica». Podes pedir a narração mais lenta ou com outra voz, e as legendas já não deixam uma palavra sozinha no ecrã.
-- Duas ajudas novas para o teu assistente, em «Ferramentas»: «Vídeo longo para o YouTube» e «Diretor de miniaturas». Só entram quando as pedes.
 
 As versões anteriores estão nas [novidades](CHANGELOG.pt-PT.md).
 

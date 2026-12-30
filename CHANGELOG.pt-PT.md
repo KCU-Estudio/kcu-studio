@@ -2,6 +2,14 @@
 
 [English](CHANGELOG.md) · **Português (Portugal)**
 
+## Versão 1.9.16 (30/12/2026)
+
+- Nos Cortes, cada corte começa e acaba em frase inteira sempre que dá, mesmo quando quem fala faz uma pausa a meio.
+- Com vídeos muito grandes, como gravações 4K de vários GB, o Estúdio já não desiste ao fim de 5 minutos a tirar o som: quanto maior o ficheiro, mais tempo espera.
+- No Editor, em «Preparar para o mundo» › «Miniaturas», podes fazer a miniatura com o ChatGPT se tiveres o programa Codex, da OpenAI, neste PC. Descreves a cena e juntas até 3 imagens; a miniatura só muda quando carregas em «Usar esta». O pedido vai para a tua conta do ChatGPT e conta para o limite dela.
+- O instalador desta versão volta a tentar quando a Internet falha ou está lenta, e aproveita o que já tinha descarregado.
+- Reparar uma instalação passa a encontrar também as bibliotecas do Estúdio com ficheiros em falta ou incompletos, e volta a instalá-las. No fim, só diz que reparou as que ficaram boas.
+
 ## Versão 1.9.15 (27/12/2026)
 
 - Escolhe que IA o Estúdio pode usar: «Avançado», como até aqui; «Sem custos»; «Só neste PC»; ou «Misto», que pergunta antes de usar um serviço que pode ser pago. Está em «Conta & ligações» › «Ferramentas», em «Motor de IA».

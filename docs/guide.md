@@ -14,7 +14,7 @@ What each part does and how to use it. The app speaks English and 9 other langua
 - [The assistant and your AI account](#the-assistant-and-your-ai-account)
 - [Publishing and channels](#publishing-and-channels)
 - [Money](#money)
-- [What is new in 1.9.15](#what-is-new-in-1915)
+- [What is new in 1.9.16](#what-is-new-in-1916)
 - [When something does not work](#when-something-does-not-work)
 
 ## The first launch
@@ -273,9 +273,9 @@ Since 1.9.14 you see how long your PC takes to choose the moments and, if it is 
 | **Monetizar** (Monetise) | 12 lessons in order, with what to do in each one, and YouTube’s rules for earning money (since 1.9.14). No lesson promises earnings. |
 | **Desafios** (Challenges) | The challenge of the month. It has not started yet. |
 
-## What is new in 1.9.15
+## What is new in 1.9.16
 
-Four modes for the AI, from the usual one to the one that lets no AI requests leave your PC. And, in long Dark videos, your script said word for word or your own narration.
+Whenever possible, each clip starts and ends where the sentence does. And the installation copes better with a slow Internet connection or one that drops halfway.
 
 Everything that changed: [changelog](../CHANGELOG.md).
 

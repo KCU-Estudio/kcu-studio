@@ -10,7 +10,7 @@
 
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-E2B04A?style=for-the-badge)](https://github.com/KCU-Estudio/kcu-studio/releases/latest) [![See the plans](https://img.shields.io/badge/See_the_plans-151515?style=for-the-badge)](https://lab.gguerreiro232.com/estudio/#precos) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PB48nVT9Ze)
 
-Version **1.9.15** (27 Dec 2026) · Windows 11 · 10 languages · beta · free plan, no card
+Version **1.9.16** (30 Dec 2026) · Windows 11 · 10 languages · beta · free plan, no card
 
 [Guide](docs/guide.md) · [What is new](CHANGELOG.md) · [Website](https://lab.gguerreiro232.com/estudio/) · [YouTube](https://www.youtube.com/@KCUuLab)
 
@@ -117,6 +117,14 @@ No. One part is open to the community: the [video styles](https://github.com/KCU
 
 ## What is new
 
+### Version 1.9.16 (30 Dec 2026)
+
+- In Clips, each clip starts and ends on a full sentence whenever possible, even when the speaker pauses midway.
+- With very large videos, such as 4K recordings of several GB, the Studio no longer gives up after 5 minutes of extracting the sound: the larger the file, the longer it waits.
+- In the Editor, under “Prepare for the world” › “Thumbnails”, you can make the thumbnail with ChatGPT if you have OpenAI's Codex app on this PC. You describe the scene and add up to 3 images; the thumbnail only changes when you press “Use this”. The request goes to your ChatGPT account and counts towards its limit.
+- This version's installer tries again when the Internet drops or is slow, and reuses what it had already downloaded.
+- Repairing an installation now also finds Studio libraries with missing or incomplete files, and installs them again. At the end, it only says it repaired the ones that are working properly.
+
 ### Version 1.9.15 (27 Dec 2026)
 
 - Choose which AI the Studio may use: “Advanced”, as before; “No cost”; “Only on this PC”; or “Mixed”, which asks before using a service that may be paid. It is in “Account & links” › “Tools”, under “AI engine”.
@@ -137,19 +145,6 @@ No. One part is open to the community: the [video styles](https://github.com/KCU
 - In the Editor, “Prepare for the world” opens right away, even with long videos. For titles and descriptions it now reads parts of the whole video, from start to finish, and it writes the description when you have none.
 - Captions no longer split “6.3”, “80%” or hyphenated words like “well-known”.
 - If your recording is 60 fps and the video was going to export at 30, the Studio tells you when you export and you can switch right there. The article, questions and lesson made from the video can now be created in Portuguese too, in “Prepare for the world” › “Spin-offs”.
-
-### Version 1.9.14 (25 Dec 2026)
-
-- In Dark, with the free key or the Criador plan, you make up to 5 long videos a week, from topic to finished video. Before the first one, the Studio shows what it sends to count them and asks for your OK. With Completo there is no such limit. It works with your own AI: each video uses some of your account's limit or balance.
-- In the Editor, long videos are easier: past 10 minutes everything stays in place, even with hundreds of cuts. “Sync by sound” lines up your screen recording with the camera one, and “Face in the corner” puts your face, small, over the screen.
-- In the Editor, “Repeat along the video” shows an ad or a reminder every few minutes without covering the titles. For each brand, “Editing rules” keeps the pace of the cuts, the ads and the corner for your face.
-- Captions follow what you do on the timeline: when you cut, change the speed or close gaps, the words you cut go away, the others stay in place and your corrections are kept.
-- In Clips, you see how long your PC takes to choose the moments and, if it is slow, you can go straight for a simpler choice. If you use your own Gemini key, you see what is sent to Google before you start.
-- “Check the video” now also warns you when the speech is cut too much and when a stray image shows up for an instant.
-- In “Money” › “Monetise” you have 12 lessons in order, with what to do in each one, and YouTube's rules for earning money, including the ones that change on 1 February 2027. No lesson promises earnings.
-- In Dark, the narration comes out in the film’s language without you changing anything, even without keys. There are four new voices: Andrew EN and Ava EN for English, Álvaro and Elvira for Spanish.
-- In Dark, “Watch it being edited” shows every scene of the long video, drawn people move properly and the finished video appears right away in “How it looks”. You can ask for slower narration or another voice, and subtitles no longer leave a single word alone on screen.
-- Two new helpers for your assistant, in “Tools”: “Long YouTube video” and “Thumbnail director”. They only step in when you ask for them.
 
 Earlier versions are in the [changelog](CHANGELOG.md).
 
